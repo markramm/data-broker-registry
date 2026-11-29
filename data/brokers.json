@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.17",
-  "content_hash": "sha256:9649cf87902187efbc0a65f681e4b84885d920c3c5424f8642d8122f686e49bc",
+  "dataset_version": "0.1.18",
+  "content_hash": "sha256:d25e7218e59e8673114d808eee775325349c3e79b11268927b0e7bd54b06fd62",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 496,
+  "authored_count": 499,
   "backlog_count": 89,
-  "total_known": 585,
-  "unverified_count": 459,
+  "total_known": 588,
+  "unverified_count": 462,
   "tiers": {
-   "guided": 272,
-   "assisted": 152,
-   "auto": 72
+   "guided": 273,
+   "assisted": 153,
+   "auto": 73
   },
   "priorities": {
    "crucial": 124,
-   "high": 157,
-   "standard": 215
+   "high": 158,
+   "standard": 217
   }
  },
  "brokers": [
@@ -7669,6 +7669,37 @@
    "link_status": "live"
   },
   {
+   "id": "salesintel-io",
+   "name": "SalesIntel Research, Inc.",
+   "domain": "salesintel.io",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://salesintel.io/opt-out/",
+   "opt_out_email": "support@salesintel.io",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "identity_check",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-29 by the daily maintainer from California's data broker registry (SalesIntel Research, Inc.; registry email support@salesintel.io, registry rights URL just the homepage). SalesIntel sells a database of professional contacts: name, title, work email, direct office phone and work mobile. Its 'Do not sell my information' page (salesintel.io/data-gathering-privacy/, rendered headless) says some records include a personal email or mobile number, which may be shared, including hashed, to build B2B advertising audiences. The privacy policy marks identifiers and professional information as sold to business clients. Real records on named people that include mobile numbers make this high priority, not standard. The opt-out page (salesintel.io/opt-out/; plain curl gets HTTP 403, a headless browser gets HTTP 200) lists View / Hide / Delete-Do Not Sell / Change requests. It says 'please use our form' and 'feel free to email us at any time at: support@salesintel.io', and that SalesIntel must verify your identity. The form itself didn't render in a headless browser, so its fields and any CAPTCHA are unknown. That's why this entry routes through the email address, which both the opt-out page and the privacy policy give (the policy: 'To submit a deletion request, contact us at support@salesintel.io'). The privacy policy also lists the contact form at salesintel.io/contact-us/ and postal mail to 8614 Westwood Center Dr, Suite 460, Vienna, VA 22182. The data-gathering page names a Data Protection Officer contact as well. No phone line for privacy requests was found. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Email support@salesintel.io with the subject \"Delete my data / Do not sell\". Say you are exercising your right to have your record deleted and to opt out of the sale or sharing of your personal information (CCPA, or GDPR if you are in the EU/UK).\n2. Include your full name and every email address SalesIntel might hold for you: work addresses, past employers' addresses, and any personal address. Also list any phone numbers you want removed, and your current or past employer, so they can find all your records.\n3. SalesIntel says it must verify your identity before acting. Reply to any verification email it sends.\n4. Alternatively, use the request form at https://salesintel.io/opt-out/ (\"Make a request regarding your data\"), choosing \"Delete / Do Not Sell My Data\". Keep a copy of your request and any reply.",
+   "link_status": "unknown"
+  },
+  {
    "id": "seamless-ai",
    "name": "Seamless.AI",
    "domain": "seamless.ai",
@@ -10737,6 +10768,39 @@
    "link_status": "live"
   },
   {
+   "id": "erepublic-com",
+   "name": "e.Republic, LLC",
+   "domain": "erepublic.com",
+   "category": "b2b_media_data",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://erepublic.my.salesforce-sites.com/PrivacyRequest/",
+   "opt_out_email": "privacy@erepublic.com",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "phone",
+    "email",
+    "address",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-29 by the daily maintainer from California's data broker registry (e.Republic, LLC; registry email privacy@erepublic.com, registry rights URL https://erepublic.my.salesforce-sites.com/PrivacyRequest/). e.Republic publishes Government Technology, Governing and related public-sector media and runs events. It is registered as a data broker, presumably for its audience and contact data on public-sector and education employees. That's business-professional data, not consumer people-search, so priority is standard. The request page loaded directly (HTTP 200, Salesforce Sites page titled 'Privacy Request'). It offers 'Opt-out of the sale of my information', 'Request a copy', 'Erase', 'Correct' and 'Limit the use of my sensitive personal information'. Required fields: request type, first name, last name, phone, email, organization, address line 1, city, state and zip; address line 2 and comments are optional. You must accept a declaration under penalty of perjury that you are the consumer concerned. The page warns that the CCPA applies to California residents only. Organization is recorded as 'other' in required_fields. It loads Google reCAPTCHA v3 (api.js?render=..., grecaptcha.execute on submit, hidden token field) with no visible widget, so captcha is false and the tier is assisted, the same call as swordfish-ai. No ID upload or email confirmation step is shown on the page; what happens after submission is unknown, so verification is null. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://erepublic.my.salesforce-sites.com/PrivacyRequest/ (e.Republic's privacy request form).\n2. Under \"What would you like to do?\", choose \"Opt-out of the sale of my information\". To have your record removed too, submit a second request choosing \"Erase my personal information\".\n3. Fill in the required fields: first and last name, phone, email, organization (your current or most recent employer, e.g. the agency or school you work for), address, city, state and zip. Use the email and work details e.Republic is likely to hold.\n4. Tick the declaration that you are the person the request is about, and submit.\n5. Questions or follow-ups go to privacy@erepublic.com. The form says its CCPA rights apply to California residents; others can still ask by email.",
+   "link_status": "unknown"
+  },
+  {
    "id": "earlywarning-com",
    "name": "Early Warning Services, Llc",
    "domain": "earlywarning.com",
@@ -10881,6 +10945,36 @@
    "notes": "listmatch.com 301-redirects to listmatch.co. WebFetch on the live listmatch.co/privacy page confirmed the company is an email-marketing/lead-generation list broker and lists an opt-out email at dataprivacy@listmatch.com (subject line 'CCPA Opt-out'), matching the legacy CSV exactly. Page also mentions a 'Do Not Sell My Info' link and a self-service portal, but the email channel is the simplest confirmed path -> tier auto. Page states the company 'as of 2024 exited consumer data sales' in some regions but still operates the list business and privacy request channel. Not independently re-rendered by a human; last_verified left null.",
    "instructions_md": "1. Email dataprivacy@listmatch.com with the subject line \"CCPA Opt-out.\"\n2. In the body, include your full name, mailing address, and the email address associated with any listing you believe ListMatch holds, plus a statement that you are requesting deletion/opt-out of the sale of your personal information under the CCPA.\n3. Expect a request for additional verifying information if ListMatch cannot confirm your identity from what you provided.\n4. Watch for a confirmation reply; ListMatch states it acts on requests within the timeframe required by California law.\n5. If you don't hear back within a few weeks, you can also look for the \"Do Not Sell My Info\" link on listmatch.co's homepage or the self-service form at https://www.listmatch.co/privacy as a second channel.",
    "link_status": "live"
+  },
+  {
+   "id": "enlyft-com",
+   "name": "Enlyft, Inc.",
+   "domain": "enlyft.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://enlyft.com/tech/check-email",
+   "opt_out_email": "privacy@enlyft.com",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-29 by the daily maintainer from California's data broker registry (Enlyft Inc.; registry rights URLs https://enlyft.com/tech/check-email and https://enlyft.com/privacy-policy). Enlyft sells B2B account and technographic intelligence plus a contact directory (business emails and phone numbers) to subscribers and resellers. The data is about business professionals, not a consumer people-search product, so priority is standard. The privacy policy (Cloudflare challenge to plain curl; rendered headless, last updated October 8, 2025) says to check whether you're in the data, or opt out of processing, on its 'Verify Information' page, and to send privacy requests to privacy@enlyft.com. It also says Enlyft must be able to verify that you are the person concerned. The policy links that page as enlyft.com/privacy/check-email, which returned a Cloudflare challenge (HTTP 403) to the headless browser. The registry's URL, enlyft.com/tech/check-email, loads (HTTP 200) and shows 'Check if your contact information is present in Enlyft': one required Email Address field and a visible Google reCAPTCHA v2 checkbox (size=normal). It says that if your details are in the database you get an email with confirmation and next steps; if they aren't, Enlyft won't contact you. The visible CAPTCHA plus the email round trip make this guided. The policy says Enlyft doesn't sell or share data for cross-context behavioral advertising, but the registration and the subscriber/reseller model mean the opt-out of processing is still the relevant route. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://enlyft.com/tech/check-email (\"Check if your contact information is present in Enlyft\").\n2. Enter the email address you want checked. Use your work email, since Enlyft's directory is built from business contacts. Solve the reCAPTCHA and submit.\n3. If your address is in Enlyft's database, it emails you a confirmation with instructions for your request. Reply asking for deletion of your record and an opt-out of processing, including the profiling opt-out its privacy policy describes. If you get nothing, Enlyft says your address isn't in its data.\n4. Repeat for each work or past-employer email address you have used.\n5. You can also email privacy@enlyft.com directly with your name, the email addresses and phone numbers to remove, and your request. Enlyft says it will verify you are the person concerned before acting.",
+   "link_status": "unknown"
   },
   {
    "id": "entelo-com",
