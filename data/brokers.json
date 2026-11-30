@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.17",
-  "content_hash": "sha256:9649cf87902187efbc0a65f681e4b84885d920c3c5424f8642d8122f686e49bc",
+  "dataset_version": "0.1.18",
+  "content_hash": "sha256:d6276304f28dddaace3e648285944e0b32302d6f53af6961f26f2961b722480d",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 496,
+  "authored_count": 499,
   "backlog_count": 89,
-  "total_known": 585,
-  "unverified_count": 459,
+  "total_known": 588,
+  "unverified_count": 462,
   "tiers": {
-   "guided": 272,
+   "guided": 273,
    "assisted": 152,
-   "auto": 72
+   "auto": 74
   },
   "priorities": {
    "crucial": 124,
-   "high": 157,
-   "standard": 215
+   "high": 158,
+   "standard": 217
   }
  },
  "brokers": [
@@ -5676,6 +5676,37 @@
    "link_status": "bot-blocked"
   },
   {
+   "id": "enrichlayer-com",
+   "name": "Enrich Layer",
+   "domain": "enrichlayer.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://enrichlayer.com/privacy-policy",
+   "opt_out_email": "privacy@enrichlayer.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "Enrich Layer says it will verify your identity before acting on a request and may ask for more information.",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-30 by the daily maintainer from California's data broker registry (Vertical Int, Inc., DBA Enrich Layer; registry contact privacy@enrichlayer.com; rights URL https://enrichlayer.com/privacy-policy). Enrich Layer sells data-enrichment APIs that return professional profiles and 'verified contact information including email addresses and phone numbers for professionals worldwide'. Its privacy policy (fetched, HTTP 200) says its databases include people who never used the service, built from public sources, professional networking platforms and licensed data from other brokers. Because it covers personal emails and phones, priority is high. Section 9 lists CCPA rights (know, delete, opt out of sale/sharing, correct). It says to exercise them by email at privacy@enrichlayer.com (the address is hidden behind Cloudflare email protection on the page and was decoded from it; it matches the registry) or by mail to 61G Avenida de Orinda, Orinda, CA 94563. It mentions a possible future portal or web form, but none is linked. Identity verification may be requested. A plain email with no form or login gives tier auto. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Email privacy@enrichlayer.com with the subject \"CCPA request: delete and do not sell\".\n2. Ask Enrich Layer to delete all personal data it holds about you and to stop selling or sharing it. Include your full name and every email address (work and personal) and phone number it might hold, so it can find all your records.\n3. If you have one, add the URL of your professional networking profile. Enrich Layer builds its records from those profiles.\n4. Enrich Layer says it will verify your identity before acting. Reply to any follow-up email it sends, and keep a copy of your request.\n5. If email fails, you can mail the same request to Vertical Int, Inc., 61G Avenida de Orinda, Orinda, CA 94563.",
+   "link_status": "unknown"
+  },
+  {
    "id": "equifax-com",
    "name": "Equifax Information Services LLC",
    "domain": "equifax.com",
@@ -11030,6 +11061,38 @@
    "link_status": "live"
   },
   {
+   "id": "famousbirthdays-com",
+   "name": "Famous Birthdays",
+   "domain": "famousbirthdays.com",
+   "category": "other",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://www.famousbirthdays.com/contact",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "Famous Birthdays says it will verify CCPA requests under California law before acting.",
+   "required_fields": [
+    "full_name",
+    "email",
+    "listing_url"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-30 by the daily maintainer from California's data broker registry (Famous Birthdays LLC; registry contact privacy@famousbirthdays.com; rights URL https://www.famousbirthdays.com/privacy/). Famous Birthdays is a consumer site that publishes profiles of people it considers celebrities, many of them social-media creators. Its privacy policy (fetched, HTTP 200) says 'Famous Birthdays Pro' sells reports about profiled people (profile URL, ranking and similar) to companies for casting and sponsorship. It says profiled people may contact it to opt out of inclusion in Pro, and that it doesn't sell data on profiled people under 16. CCPA requests (know, delete, opt out, correct) go through the same contact page. Visitors' ad-tracking 'sharing' can be stopped with Global Privacy Control or the footer 'Do Not Sell' privacy-manager link. The contact page (https://www.famousbirthdays.com/contact, fetched, HTTP 200) is a form with name, email, 'Is this related to an existing Famous Birthdays URL?' (No/Yes plus a URL field) and comments. It ends with a visible Google reCAPTCHA checkbox widget, lazy-loaded on first interaction, so captcha is true and the tier is guided. The registry email privacy@famousbirthdays.com does not appear on the privacy or contact pages, so it is not used as the route. This matters only to people with a profile on the site, so priority is standard. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. If you have a profile, find it on famousbirthdays.com and copy its URL.\n2. Go to https://www.famousbirthdays.com/contact.\n3. Enter your name and email. For \"Is this related to an existing Famous Birthdays URL?\" choose Yes and paste your profile URL.\n4. In Comments, say you are making a CCPA request. Ask Famous Birthdays to exclude you from Famous Birthdays Pro and stop selling your information. If you want it, also ask them to delete the personal information on your profile.\n5. Complete the \"I'm not a robot\" CAPTCHA and submit. Famous Birthdays says it will verify the request before acting, so watch your email for follow-up.\n6. Separately, to stop ad-tracking \"sharing\" as a visitor, turn on Global Privacy Control in your browser or use the \"Do Not Sell\" link in the site footer.",
+   "link_status": "unknown"
+  },
+  {
    "id": "fifty-io",
    "name": "Fifty Technology Ltd",
    "domain": "fifty.io",
@@ -14353,6 +14416,37 @@
    "source": "dbw+tcp-research",
    "notes": "legalleads.com (WHOIS: registered 2023, GoDaddy) 301-redirects live to thelegalleads.com (WHOIS: registered 2019, GoDaddy) -- same operating company, 'The Legal Leads,' a legal lead-generation broker that sells live-transfer consumer leads (auto accidents, workers' comp, employment, mass tort) to law firms. Domain assigned as legalleads.com so the entry is keyed to that domain even though the live site resolves at thelegalleads.com. WebFetch on thelegalleads.com's privacy policy found a 'California Shine the Light' disclosure (not full CCPA) covering third-party direct-marketing opt-outs: opt-out via email to info.privacypolicy@thelegalleads.com or postal mail (Attn: Privacy, 18093 Prairie Avenue, Torrance, CA 90504), requiring name, email, mailing address, and explicit opt-out language, processed within 30 days. No CAPTCHA or ID upload mentioned. The legacy CSV's privacy@legalleads.com was not corroborated by the live site's policy, which lists info.privacypolicy@thelegalleads.com instead; used the corroborated address. legal_basis is [none] rather than [ccpa] since the disclosed process is Shine the Light, not a CCPA sale opt-out. last_verified left null.",
    "instructions_md": "1. Compose an email to info.privacypolicy@thelegalleads.com (the privacy contact for The Legal Leads, which now operates its site at thelegalleads.com).\n2. State that you are requesting to opt out of having your personal information disclosed to third parties for direct-marketing purposes, and include your full name, email address, and mailing address as the policy requires.\n3. Send the request and expect processing within about 30 days per the company's stated policy.\n4. If you prefer postal mail, send a written request to: The Legal Leads, Attn: Privacy, 18093 Prairie Avenue, Torrance, CA 90504.\n5. You can also call 1-800-397-4011 if you want to confirm receipt of your request.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "theswarm-com",
+   "name": "The Swarm",
+   "domain": "theswarm.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.theswarm.com/privacy",
+   "opt_out_email": "privacy@theswarm.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "The Swarm says it must be able to reasonably verify that you are the person whose data it holds before it responds.",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-11-30 by the daily maintainer from California's data broker registry (Swarm Holdings, Inc.; rights URL https://www.theswarm.com/privacy). The registry lists the contact as 'privcy@theswarm.com', which looks like a typo: the privacy policy (fetched, HTTP 200) says privacy@theswarm.com throughout. The Swarm is a 'relationship intelligence' platform that maps professional networks for investors and sales teams. Its CCPA disclosure says it may sell, and has sold in the last 12 months, categories of personal information including California Customer Records data, so this is a real people-data broker. It is B2B and professional-profile focused, so priority is standard. For CCPA requests the policy says to email privacy@theswarm.com. Its 'Do Not Sell or Share' section also links a Data Subject Access Request form at https://dsr.trustsuperset.com/?orgId=0ed646d6-b843-4222-b209-cd97ff3f8b73 (also the footer 'Do Not Sell' link). That form is rendered by JavaScript, and a plain fetch got only an empty shell (HTTP 200), so its fields and any CAPTCHA are unknown. The email route is the documented, confirmable one, so method email and tier auto. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Email privacy@theswarm.com with the subject \"CCPA request: delete and do not sell or share\".\n2. Ask The Swarm to delete the personal information it holds about you and to stop selling or sharing it. Include your full name, the email addresses and phone numbers it may hold, and your current or past employers, so it can find your profile.\n3. The Swarm says it must reasonably verify your identity before it responds. Answer any follow-up it sends. It says it responds within 45 days.\n4. Another option is the footer \"Do Not Sell\" link on theswarm.com, which opens a third-party request form (Superset). We couldn't see that form's fields in an automated fetch, so check what it asks for before you rely on it.",
    "link_status": "unknown"
   },
   {
