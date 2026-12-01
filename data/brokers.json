@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.17",
-  "content_hash": "sha256:9649cf87902187efbc0a65f681e4b84885d920c3c5424f8642d8122f686e49bc",
+  "dataset_version": "0.1.18",
+  "content_hash": "sha256:365497e95fabe3e1bce4745d749262d087e6cfe0d7688d0bd86eb498dc986822",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 496,
+  "authored_count": 499,
   "backlog_count": 89,
-  "total_known": 585,
-  "unverified_count": 459,
+  "total_known": 588,
+  "unverified_count": 462,
   "tiers": {
-   "guided": 272,
+   "guided": 275,
    "assisted": 152,
    "auto": 72
   },
   "priorities": {
    "crucial": 124,
-   "high": 157,
+   "high": 160,
    "standard": 215
   }
  },
@@ -3856,6 +3856,39 @@
    "link_status": "live"
   },
   {
+   "id": "adstradata-com",
+   "name": "Adstra",
+   "domain": "adstradata.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583",
+   "opt_out_email": "privacy.officer@adstradata.com",
+   "phone": "1-800-252-5478",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (Adstra, LLC). Maintainer research 2026-12-01: fetched https://www.adstradata.com/privacy-policy/ (HTTP 200, updated 2026-09-15). It says Adstra collects PII for direct-mail and digital marketing, licenses audience data to third parties, and names Adsquare and Amazon as buyers. The site footer link 'Do Not Sell My Personal Information' goes to OneTrust webform f54a1b10. Rendered headless, that form is titled 'Do Not Sell or Share My Personal Information Request'. It requires first and last name, email, phone number, country, street address, city, state and ZIP, and shows a visible OneTrust image CAPTCHA (captcha.onetrust.com botdetect). Caution: the policy's in-text California 'opt out / know / delete' links go to a different webform (f4d95cf7), which is Adstra's Authorized Agent Portal, not a consumer form. Use the footer form. The policy also describes a two-step identity check before access or deletion. The phone number is the toll-free line in that form's footer. Nothing was submitted, so the follow-up verification step is not confirmed. last_verified left null.",
+   "instructions_md": "1. Go to Adstra's \"Do Not Sell or Share My Personal Information\" form at https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583. It is also the \"Do Not Sell My Personal Information\" link in the footer of adstradata.com. Don't use the \"Authorized Agent Portal\" form linked inside the privacy policy text unless you are filing for someone else.\n2. Fill in your first and last name, email, phone number, country and full postal address. Use the name and address that marketers mail you at, because that is what Adstra's direct-mail files match on.\n3. Type the characters from the CAPTCHA image and submit.\n4. Watch your email for a verification message from Adstra or OneTrust and complete it. The policy says identity is verified in two steps.\n5. If the form doesn't work, email privacy.officer@adstradata.com and ask Adstra to stop selling or sharing your personal information under the CCPA. Include the same name, address and email.",
+   "link_status": "unknown"
+  },
+  {
    "id": "advancedbackgroundchecks-com",
    "name": "Advanced Background Checks",
    "domain": "advancedbackgroundchecks.com",
@@ -4231,6 +4264,38 @@
    "notes": "WebFetch confirmed Arity (an Allstate subsidiary; telematics/mobility-data company collecting driving behavior and location data via mobile apps and connected cars, used for insurance risk-scoring and advertising) states 'We do not sell personal information for monetary value' while still offering an opt-out of targeted-advertising 'sharing' at arity.com/yourprivacychoices/ and a CA notice-at-collection page. The opt-out form itself matches records via hashed email address or phone number, or a mobile ad ID (MAID) via the DAA AppChoices app; language references 'verifying your name and email address' for some requests. No SSN/gov-ID/CAPTCHA/fee found in the fetched text. Because it's a webform without CAPTCHA or ID gating, classified assisted rather than guided. last_verified left null -- process reconstructed from fetched privacy-choices/notice-at-collection pages, not a live end-to-end run of the form.",
    "instructions_md": "1. Go to Arity's privacy choices page at https://arity.com/yourprivacychoices/.\n2. Follow the form's instructions to opt out of targeted-advertising data sharing, providing your email address and/or phone number so Arity can match your record (it uses hashed versions of these, not raw values, to find your profile).\n3. If you want to opt out at the mobile-device level (advertising ID used by apps that share data with Arity), use the Digital Advertising Alliance's AppChoices app instead, following Arity's linked instructions.\n4. Alternatively, email privacy@arity.com or call 1-800-654-1412 to request opt-out or deletion directly.\n5. If a request is denied, Arity provides a separate appeals webform -- check the privacy choices page for the current link.",
    "link_status": "live"
+  },
+  {
+   "id": "atdata-com",
+   "name": "AtData",
+   "domain": "atdata.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://instantdata.atdata.com/optout",
+   "opt_out_email": "privacy@atdata.com",
+   "phone": "833-293-0973",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (AtData, LLC, email-address data and identity linking). Maintainer research 2026-12-01: rendered https://atdata.com/privacy-policy/ (updated 2026-08-18). It says AtData gets consumer data from customers and third-party data suppliers, and sells or shares identifiers including name, postal address, email and phone to data compilers, consumer data resellers and advertisers. Its 2025 CCPA metrics list 467,307 opt-out requests. 'How to exercise your rights' points to the opt-out page, a separate privacy-rights form, privacy@atdata.com, phone 833-293-0973, or mail. The registry lists privacy_support@atdata.com; the policy uses privacy@atdata.com. https://instantdata.atdata.com/optout (HTTP 200) is titled 'AtData Opt-Out Requests'. It covers sale, targeted-advertising sharing, profiling and direct marketing, and asks for email, first and last name, street address, city, state, country and ZIP, with every field marked required. Above the submit button it says 'Solve the puzzle below to submit your opt-out request' and loads a WAF CAPTCHA puzzle (opt_out_captcha script). The policy says verification needs at least full name and email. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to AtData's opt-out page at https://instantdata.atdata.com/optout (also linked as \"Do Not Sell Or Share My Personal Information\" in the atdata.com footer).\n2. Enter your email address, first and last name, street address, city, state, country and ZIP code. AtData's data is keyed on email addresses, so submit once for each email address you use.\n3. Solve the puzzle CAPTCHA shown above the submit button, then submit.\n4. If AtData emails you to verify the request, complete that step. Their CCPA metrics show requests are denied when verification isn't returned.\n5. To delete your data or get a copy of it, use the separate privacy-rights form linked from the opt-out page. You can also email privacy@atdata.com or call 833-293-0973.",
+   "link_status": "unknown"
   },
   {
    "id": "bbdirect-com",
@@ -4664,6 +4729,36 @@
    "source": "dbw+tcp-research",
    "notes": "Confirms the prior pass's finding that catalina.com is a JS-rendered site that resists straightforward fetching, but this pass got further. Catalina is a genuine data broker: it describes itself as decoding shopper behavior from 'one of the world's largest sources of deterministic purchase data' and selling 'custom or syndicated segments' of consumer purchase data to CPG brands, retailers, and pharma companies (confirmed via WebFetch of catalina.com homepage). The site's /legal page is built on a framework (Coldsnap) that server-renders some accordion content but loads the actual Privacy Notice via a OneTrust 'otnotice' div populated client-side -- so no fixed CCPA opt-out webform URL could be confirmed despite fetching the raw HTML directly with curl (bypassing the WebFetch tool's own JS-blindness). What WAS confirmed in the raw HTML: a Cookie Policy 'CONTACT US' section stating 'If you have any privacy concerns, please contact us by e-mail at privacyteam@catalina.com or dpo@catalina.com' (dpo@catalina.com is scoped to EU/UK inquiries per the same text), and a reference that 'For US privacy inquiries please refer to Your Privacy Rights' which links to a OneTrust portal (app.onetrust.com/#yourprivacyrights_sec_5) whose exact behavior/URL for this specific tenant could not be verified. Given the confirmed, non-EU-scoped privacyteam@catalina.com contact and CCPA legal basis (US company, sells purchase data, California consumers covered), used method:email with that address rather than leaving the entry entirely unresolved -- but tier is guided (not auto) because the process is not a documented plain email opt-out with known required fields, it's a general privacy-concerns inbox of unconfirmed process. opt_out_url left as a <verify:> placeholder since the real CCPA-specific webform could not be located; last_verified null per placeholder rule.",
    "instructions_md": "1. Email privacyteam@catalina.com and state that you are a California resident (or otherwise covered by applicable state privacy law) requesting to opt out of the sale/sharing of your personal information and/or requesting access to or deletion of the purchase/loyalty data Catalina holds about you.\n2. Include your full name and the email address(es)/loyalty program(s) you believe Catalina's retail partners may have associated with your purchase history, since Catalina aggregates data through retailer loyalty programs rather than direct signup.\n3. If you don't get a response, check the \"Your Privacy Choices\" / \"Your Privacy Rights\" link in the footer of catalina.com/legal, which routes through a OneTrust privacy-rights portal -- this may offer a formal webform alternative to email.\n4. Note that because Catalina receives your data indirectly through retailer partners (grocery/pharmacy loyalty programs), you may also need to check opt-out options directly with those retailers to fully stop new data from reaching Catalina.\n5. Retain a copy of your request and any confirmation email for your records, since this process is not independently verified against a live, rendered opt-out page.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "choreograph-com",
+   "name": "Choreograph",
+   "domain": "choreograph.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "portal",
+   "opt_out_url": "https://amer-cpp.choreograph.com/manage-your-data/do-not-sell",
+   "opt_out_email": "datagovernance@choreograph.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (Choreograph LLC, WPP's data company). Maintainer research 2026-12-01: the choreograph.com homepage (HTTP 200) links to https://amer-cpp.choreograph.com/manage-your-data/do-not-sell. Rendered headless, that 'Manage Your Data' page asks for country and then state. With United States / California selected, it shows four options: 'do not sell my personal information', 'opt out' (stop collection on this device), 'limit use of sensitive data', and 'delete and opt out'. The page says to submit separately for each email address, device or browser. No CAPTCHA was on the page before any option was chosen. The buttons were not clicked, because they may submit a request. So what each one asks for (probably an email address, given the alias wording) is not confirmed, and required_fields is a best guess. The email is the registry's contact address. method portal and tier guided reflect the multi-step selector and the unconfirmed later steps. last_verified left null.",
+   "instructions_md": "1. Go to Choreograph's \"Manage Your Data\" page at https://amer-cpp.choreograph.com/manage-your-data/do-not-sell.\n2. Select your country of residence and then your state.\n3. Choose \"do not sell or share my personal information\". To remove the data Choreograph already holds, also choose \"delete and opt out\", and choose \"limit use of sensitive data\" if it is offered.\n4. Fill in what each option asks for, probably your email address, and follow any verification email. Choreograph says to submit separately for each email address, device or browser you use.\n5. If the portal doesn't work for you, email datagovernance@choreograph.com and ask Choreograph to stop selling or sharing your personal information and delete it, citing the CCPA.",
    "link_status": "unknown"
   },
   {
