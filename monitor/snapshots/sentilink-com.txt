@@ -142,16 +142,16 @@ ID Complete
 CIP Match & Watchlists
 Facets
 Intercept
-Use cases
-Deposit accounts
-Credit cards & lending
-Auto lending
+Industries
+Banking and credit unions
+Credit cards and lending
 Buy now, pay later
-Property technology
 Insurance
-Utilities and retail energy
-Public sector
 Telecommunications
+Utilities and retail energy
+Real estate and property technology
+Auto lending
+Public sector
 Company
 Our expertise
 Careers
@@ -177,16 +177,16 @@ ID Complete
 CIP Match & Watchlists
 Facets
 Intercept
-Use cases
-Deposit accounts
-Credit cards & lending
-Auto lending
+Industries
+Banking and credit unions
+Credit cards and lending
 Buy now, pay later
-Property technology
 Insurance
-Utilities and retail energy
-Public sector
 Telecommunications
+Utilities and retail energy
+Real estate and property technology
+Auto lending
+Public sector
 Company
 Our expertise
 Careers

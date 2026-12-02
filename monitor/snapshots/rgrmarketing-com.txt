@@ -52,6 +52,7 @@ Lead Type*
 Select Lead Type
 Solar Leads
 Mortgage Leads
+Home Improvement Leads: HVAC
 Home Improvement Leads: Windows
 Home Improvement Leads: Roofing
 Home Improvement Leads: Siding

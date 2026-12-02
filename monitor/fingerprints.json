@@ -111,6 +111,63 @@
    "status": 0,
    "url": "https://www.4cinsights.com/submit-ccpa-request/"
   },
+  "5x5data-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacy.5x5data.com/5x5/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:09763fd927c50f798e1e9e7f6aaefecf04b1bfdd231e195ec20f409eaefd3ca2",
+   "text_lines": 1,
+   "title": "Opt Out - 5x5 Data",
+   "url": "https://privacy.5x5data.com/5x5/opt-out",
+   "vendors": []
+  },
+  "6sense-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacy.6sense.com/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:484ea6151023dc06c56a47bfaec5b02740ee93bfbf9933185b0bea238dff7644",
+   "text_lines": 1,
+   "title": "Privacy Request Center | DataGrail",
+   "url": "https://privacy.6sense.com/",
+   "vendors": [
+    "datagrail"
+   ]
+  },
+  "abovedata-io": {
+   "captcha": false,
+   "fields": [
+    "company:text",
+    "country:text",
+    "email:email",
+    "firstName:text",
+    "lastName:text",
+    "requests:checkbox",
+    "requests:checkbox",
+    "requests:checkbox",
+    "requests:checkbox"
+   ],
+   "final_url": "https://www.abovedata.io/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:621aff62f1398869fc30f2d3ca65d172e9449908bb5fe03aebe631cb534de012",
+   "text_lines": 20,
+   "title": "Opt Out of Targeted Advertising — Above Data",
+   "url": "https://www.abovedata.io/opt-out",
+   "vendors": []
+  },
   "accudata-com": {
    "captcha": true,
    "fields": [
@@ -192,6 +249,35 @@
    "text_lines": 95,
    "title": "Your Privacy Rights by State - LexisNexis Risk Solutions Consumer Disclosure",
    "url": "https://consumer.risk.lexisnexis.com/california",
+   "vendors": []
+  },
+  "achcoop-com": {
+   "captcha": false,
+   "fields": [
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "Select your request:checkbox",
+    "Select your request:checkbox",
+    "Select your request:checkbox",
+    "Select your request:checkbox",
+    "Select your request:checkbox",
+    "Select your request:checkbox",
+    "Select your request:checkbox"
+   ],
+   "final_url": "https://www.achcoop.com/do-not-sell-my-personal-info",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:bffeeefe7f01fff8f6d5568b74cd30518975a2da5e4c73367552e02b9b10c691",
+   "text_lines": 28,
+   "title": "DNSMPI | ACH, Address Clearing House",
+   "url": "https://www.achcoop.com/do-not-sell-my-personal-info",
    "vendors": []
   },
   "acquiredirect-com": {
@@ -284,6 +370,23 @@
    "status": 0,
    "url": "https://www.adrearubin.com/privacy-policy/"
   },
+  "adstradata-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:75c5e5aa664a1b403569fd0078f621b4cd4f34989775b20996e0ae6884cdbcd9",
+   "text_lines": 1,
+   "title": "Privacy Web Form",
+   "url": "https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "advanced-people-search-com": {
    "captcha": false,
    "fields": [],
@@ -322,29 +425,34 @@
     "onetrust"
    ]
   },
-  "alescodata-com": {
+  "aidentified-com": {
    "captcha": false,
-   "fields": [
-    "hide_toolbar_duration:radio",
-    "hide_toolbar_duration:radio",
-    "hide_toolbar_duration:radio",
-    "onetap-box-adhd-friendly-mode:checkbox",
-    "onetap-box-blindness-mode:checkbox",
-    "onetap-box-epilepsy-safe-mode:checkbox",
-    "onetap-box-seizure-safe-profile:checkbox",
-    "onetap-box-vision-impaired-mode:checkbox",
-    "skip-content-select:select"
-   ],
-   "final_url": "https://alescodata.com/privacy-center/",
+   "fields": [],
+   "final_url": "https://www.aidentified.com/delete-my-data",
    "home_redirect": false,
-   "last_changed": "2026-11-02",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:5c89297e8c83c1ed3cbf80426a3e8812386d5425cf52a581cad0e3d8f96a4930",
-   "text_lines": 11,
-   "title": "Privacy Center - Alesco Data",
-   "url": "https://alescodata.com/opt-out-request/",
+   "text_hash": "sha256:d1fe5fa622f075d079ec0a74b00adfad54e2c4dc70274257918bd99e75254523",
+   "text_lines": 4,
+   "title": "Delete My Data",
+   "url": "https://www.aidentified.com/delete-my-data",
+   "vendors": []
+  },
+  "alescodata-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://unsubscribe.stirista.com/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:367f98478366786d0b28facb28a2087b4a02ee44d476a1bc7ddfb465fb95e500",
+   "text_lines": 2,
+   "title": "Stirista Unsubscribe",
+   "url": "https://unsubscribe.stirista.com/",
    "vendors": []
   },
   "allantgroup-com": {
@@ -407,13 +515,27 @@
    "home_redirect": false,
    "last_changed": "2026-11-07",
    "offsite": false,
-   "pending": "bot-blocked",
    "state": "live",
    "status": 200,
    "text_hash": "sha256:32889a1cf3c102098302cc6182c3c2a9966dd373568c61a8fdc92867f6786d02",
    "text_lines": 18,
    "title": "AllPeople Privacy Policy",
    "url": "https://allpeople.com/privacy",
+   "vendors": []
+  },
+  "altairdata-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://datacloudhome.atlassian.net/servicedesk/customer/portal/12",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:df3851130c025c4409c2956ce810dc8ca02de64231ee6df294f050fb362fa330",
+   "text_lines": 20,
+   "title": "Jira Service Management",
+   "url": "https://datacloudhome.atlassian.net/servicedesk/customer/portal/12",
    "vendors": []
   },
   "americaphonebook-com": {
@@ -450,6 +572,21 @@
    "vendors": [
     "onetrust"
    ]
+  },
+  "amplemarket-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://amplemarket.portal.usepylon.com/forms/privacy-request-form",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:37e12d0fac7dca1a38121583487ff5e7c1056ac447f9b2c63bb28e1b6375fb50",
+   "text_lines": 1,
+   "title": "Pylon",
+   "url": "https://amplemarket.portal.usepylon.com/forms/privacy-request-form",
+   "vendors": []
   },
   "amrent-com": {
    "captcha": false,
@@ -500,9 +637,6 @@
     "Zip:text"
    ],
    "final_url": "https://ecom2.anchorcomputer.com/privacyrequest",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-26",
    "offsite": false,
@@ -587,10 +721,13 @@
   "apollointeractive-com": {
    "captcha": true,
    "fields": [
+    "*:tel",
     "*:text",
-    "address:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
     "attest:checkbox",
-    "city:text",
     "data-request:radio",
     "data-request:radio",
     "data-request:radio",
@@ -601,7 +738,6 @@
     "first_name:text",
     "info_update:textarea",
     "last_name:text",
-    "last_name:text",
     "message:textarea",
     "photo_id:file",
     "repauth:radio",
@@ -611,14 +747,9 @@
     "repauth_last_name:text",
     "repauth_photo_id:file",
     "selected_state:select",
-    "state:text",
-    "telephone:tel",
-    "zipcode:tel"
+    "telephone:tel"
    ],
    "final_url": "https://www.apollointeractive.com/data-rights.php",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -803,16 +934,66 @@
    "vendors": []
   },
   "assurance-com": {
-   "last_changed": "2026-10-23",
-   "state": "broken",
-   "status": 404,
-   "url": "https://assurance.com/ccpa-opt-out"
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.prudential.com/links/privacy-center/data-requests.html",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:358c6f13099943c3f04bb872082d5aa0a6b7905e7ca56856fdbeecaddebbc9a3",
+   "text_lines": 51,
+   "title": "Request data | Prudential Financial",
+   "url": "https://www.prudential.com/links/privacy-center/data-requests.html",
+   "vendors": [
+    "onetrust"
+   ]
+  },
+  "atdata-com": {
+   "captcha": false,
+   "fields": [
+    "opt_out[city]:text",
+    "opt_out[country_code]:select",
+    "opt_out[email]:email",
+    "opt_out[first_name]:text",
+    "opt_out[last_name]:text",
+    "opt_out[state]:text",
+    "opt_out[street]:text",
+    "opt_out[zip]:text"
+   ],
+   "final_url": "https://instantdata.atdata.com/optout",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:c1a07cd7ccbd6ce6b6babcf19e2ba87ec3f9056a0421c9fd9837752bc4e73eac",
+   "text_lines": 268,
+   "title": "InstantData",
+   "url": "https://instantdata.atdata.com/optout",
+   "vendors": []
   },
   "audienceacuity-com": {
    "last_changed": "2026-10-14",
    "state": "broken",
    "status": 404,
    "url": "https://audienceacuity.com/opt-out-of-database/"
+  },
+  "audiencemix-net": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.audiencemix.net/do-not-sell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:04fd3d447aab8aa794049388c208c80a78b11965fe2f835f72d653e85285ae92",
+   "text_lines": 1,
+   "title": "AudienceMix — Curated audiences. One flat CPM.",
+   "url": "https://www.audiencemix.net/do-not-sell",
+   "vendors": []
   },
   "audientco-com": {
    "last_changed": "2026-10-14",
@@ -833,6 +1014,23 @@
    "text_lines": 40,
    "title": "Do Not Share My Personal Information Request",
    "url": "https://www.automotivemastermind.com/do-not-sell-or-share-my-personal-information-request/",
+   "vendors": [
+    "onetrust"
+   ]
+  },
+  "autoweb-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal.onetrust.com/webform/27aa5d67-8136-4a08-ae4b-9860992e2375/f84362ef-6901-4a8c-9a52-e7b06dbb4e6b",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:75c5e5aa664a1b403569fd0078f621b4cd4f34989775b20996e0ae6884cdbcd9",
+   "text_lines": 1,
+   "title": "Privacy Web Form",
+   "url": "https://privacyportal.onetrust.com/webform/27aa5d67-8136-4a08-ae4b-9860992e2375/f84362ef-6901-4a8c-9a52-e7b06dbb4e6b",
    "vendors": [
     "onetrust"
    ]
@@ -864,6 +1062,23 @@
    "status": 500,
    "url": "https://www.backgroundsonline.com/privacy-policy"
   },
+  "batchleads-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/37b7cf37-7f45-4cac-9ee1-ef6d0ae4f9f2",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:29eeb1d35079b7190cccc859716c053e9411f0d1d8e6a6a18bd5901c7ed64bf7",
+   "text_lines": 1,
+   "title": "Privacy Request",
+   "url": "https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/37b7cf37-7f45-4cac-9ee1-ef6d0ae4f9f2",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "bbdirect-com": {
    "captcha": false,
    "fields": [],
@@ -881,17 +1096,60 @@
   },
   "bdo-com": {
    "captcha": false,
-   "fields": [],
-   "final_url": "https://www.bdo.com/do-not-sell-my-personal-information",
+   "fields": [
+    "Address:textarea",
+    "AuthorizationType:radio",
+    "AuthorizationType:radio",
+    "AuthorizedRequestorEmail:email",
+    "AuthorizedRequestorName:text",
+    "City:text",
+    "Country:select",
+    "Email:email",
+    "FirstName:text",
+    "LastName:text",
+    "MiddleName:text",
+    "PhoneNumber:tel",
+    "RequestType:radio",
+    "RequestType:radio",
+    "RequestType:radio",
+    "RequestType:radio",
+    "State:select",
+    "StreetAddress:text",
+    "ZipCode:text"
+   ],
+   "final_url": "https://form.bdo.com/",
    "home_redirect": false,
-   "last_changed": "2026-10-15",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:18993fad305b0452a619ac5cfb3da69b2b73f228c74ebe730dec862fc0707787",
-   "text_lines": 4,
-   "title": "Do Not Sell My Personal Information Request Form | BDO",
-   "url": "https://www.bdo.com/do-not-sell-my-personal-information",
+   "text_hash": "sha256:943ee0bd17c009043e140ba4aa5786d3a797ce6d5819e5c0a753bf0a3821d8ec",
+   "text_lines": 98,
+   "title": "Home - FormEngine",
+   "url": "https://form.bdo.com/",
+   "vendors": []
+  },
+  "becausal-com": {
+   "captcha": false,
+   "fields": [
+    "Opt-Out-Email:email",
+    "Opt-Out-First-name:text",
+    "Opt-Out-Last-name:text",
+    "Opt-Out-State:select",
+    "Opt-out-Type:radio",
+    "Opt-out-Type:radio",
+    "spdta-toggle:checkbox"
+   ],
+   "final_url": "https://www.becausal.com/personal-information",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:7fe9ce102bf49531b8a395f5547e81d9efc995c892237e321e3d164942c7fb04",
+   "text_lines": 7,
+   "title": "Personal Information",
+   "url": "https://www.becausal.com/personal-information",
    "vendors": []
   },
   "beenverified-com": {
@@ -922,6 +1180,28 @@
    "state": "broken",
    "status": 404,
    "url": "https://www.bigdbm.com/privacy.html"
+  },
+  "biscred-com": {
+   "captcha": false,
+   "fields": [
+    "collection_comp-lbpjuop7:select",
+    "collection_comp-mvzbym3x:select",
+    "country-of residence:text",
+    "email:email",
+    "first-name:text",
+    "last-name:text"
+   ],
+   "final_url": "https://www.biscred.com/do-not-sell-my-information",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:1aed64a2bfcde07fede91d8667490a6d5c4ae47176d7fa78516845cdcf93899e",
+   "text_lines": 17,
+   "title": "Do Not Sell or Share My Information | Biscred",
+   "url": "https://www.biscred.com/do-not-sell-my-information",
+   "vendors": []
   },
   "bisi-com": {
    "captcha": false,
@@ -1072,7 +1352,6 @@
    ],
    "final_url": "https://survey.alchemer.com/s3/8534043/Do-Not-Sell-Request",
    "flags": [
-    "page loads a CAPTCHA but entry says captcha: false",
     "opt-out URL now lands on another site: survey.alchemer.com"
    ],
    "home_redirect": false,
@@ -1106,6 +1385,83 @@
    "text_lines": 132,
    "title": "Privacy Policy – Carney Direct",
    "url": "https://www.carneydirect.com/privacy-policy/",
+   "vendors": []
+  },
+  "catalist-us": {
+   "captcha": true,
+   "fields": [
+    "input_105:select",
+    "input_111:select",
+    "input_117:text",
+    "input_118:text",
+    "input_119:select",
+    "input_120:select",
+    "input_122:select",
+    "input_123:select",
+    "input_124:select",
+    "input_127:select",
+    "input_128:radio",
+    "input_128:radio",
+    "input_129:file",
+    "input_131:select",
+    "input_132:select",
+    "input_133:select",
+    "input_134:select",
+    "input_135:select",
+    "input_136:select",
+    "input_137:select",
+    "input_138:tel",
+    "input_139:select",
+    "input_140:select",
+    "input_141:select",
+    "input_142:select",
+    "input_143:select",
+    "input_144.1:text",
+    "input_145.1:checkbox",
+    "input_146.1:checkbox",
+    "input_148:text",
+    "input_36.1:checkbox",
+    "input_44:radio",
+    "input_44:radio",
+    "input_46:select",
+    "input_61:text",
+    "input_62:text",
+    "input_63:text",
+    "input_64:text",
+    "input_69:text",
+    "input_70:text",
+    "input_71:text",
+    "input_72:text",
+    "input_74:select",
+    "input_75:select",
+    "input_76:text",
+    "input_77:text",
+    "input_79:email",
+    "input_80:tel",
+    "input_82:text",
+    "input_84:text",
+    "input_85:text",
+    "input_86:text",
+    "input_87:text",
+    "input_89:text",
+    "input_90:text",
+    "input_91:text",
+    "input_92:text",
+    "input_94:text",
+    "input_95:email",
+    "input_96:tel",
+    "s:search"
+   ],
+   "final_url": "https://catalist.us/your-privacy-choices/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:db09c20e3b3629901c9242a0773890712de0644fc89cb317a57d4f83962a9dd0",
+   "text_lines": 242,
+   "title": "Your Privacy Choices | Privacy Preference Center by Catalist",
+   "url": "https://catalist.us/your-privacy-choices/",
    "vendors": []
   },
   "cellphoneregistry-com": {
@@ -1169,6 +1525,53 @@
    "text_lines": 9,
    "title": "Opt-Out (Remove My Information) | CheckPeople.com",
    "url": "https://checkpeople.com/opt-out",
+   "vendors": []
+  },
+  "checksecrets-com": {
+   "captcha": false,
+   "fields": [
+    "agent_authorization:file",
+    "contact_email:email",
+    "is_agent:checkbox",
+    "optout_email:email",
+    "optout_phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "subject_city:text",
+    "subject_dob_day:select",
+    "subject_dob_month:select",
+    "subject_dob_year:select",
+    "subject_first:text",
+    "subject_last:text",
+    "subject_middle:text",
+    "subject_state:select",
+    "subject_zip:text"
+   ],
+   "final_url": "https://www.checksecrets.com/api/helper/optOutLight/search",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:20aff5d961c0aa347521a2ad064ac494c55a0061cea8b18dbc263d8dc5f96b3f",
+   "text_lines": 72,
+   "title": "CheckSecrets",
+   "url": "https://www.checksecrets.com/api/helper/optOutLight/search",
+   "vendors": []
+  },
+  "choreograph-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://amer-cpp.choreograph.com/manage-your-data/do-not-sell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:47d2a515ef2f05b87d688656286a61e4f743da4b878684c7654969db17711c40",
+   "text_lines": 1,
+   "title": "Loading...",
+   "url": "https://amer-cpp.choreograph.com/manage-your-data/do-not-sell",
    "vendors": []
   },
   "cicreports-com": {
@@ -1309,6 +1712,23 @@
    "url": "https://clearbit.com/ccpa-opt-out",
    "vendors": []
   },
+  "clearview-ai": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.clearview.ai/privacy-and-requests",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:3c8dd733de8e9e62f83087d7ab1dce21f5a0086cad9d4d31ffbeec92dd0c545a",
+   "text_lines": 150,
+   "title": "Privacy & Requests | Clearview AI",
+   "url": "https://www.clearview.ai/privacy-and-requests",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "clickagy-com": {
    "captcha": false,
    "fields": [],
@@ -1396,6 +1816,21 @@
    "url": "https://www.edvisors.com/your-privacy-choices/",
    "vendors": []
   },
+  "commonroom-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://app.commonroom.io/remove-my-info",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:3b35cadcf221df01ad57f02b829c9a837779ca47cb73fc453e2773bdb0202230",
+   "text_lines": 1,
+   "title": "Common Room",
+   "url": "https://app.commonroom.io/remove-my-info",
+   "vendors": []
+  },
   "compactlists-com": {
    "captcha": true,
    "fields": [
@@ -1453,19 +1888,15 @@
     "zip[]:text"
    ],
    "final_url": "https://privacy.deepsync.com/request/opt-out",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false",
-    "opt-out URL now lands on another site: privacy.deepsync.com"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
+   "last_changed": "2026-12-02",
+   "offsite": false,
    "state": "live",
    "status": 200,
    "text_hash": "sha256:7e16a80f553ca89d0219f29a174274c4f90e7161c56a6965fe5482b91b0f8ac4",
    "text_lines": 383,
    "title": "Do Not Sell My Personal Information, Deep Sync",
-   "url": "http://privacy.compactlists.com/request/opt-out",
+   "url": "https://privacy.deepsync.com/request/opt-out",
    "vendors": []
   },
   "completemailinglists-com": {
@@ -1520,6 +1951,23 @@
    "title": "ServiceFirst",
    "url": "https://firstam.service-now.com/x_farf2_dp_request_ci_opt_out.do",
    "vendors": []
+  },
+  "consumercanvas-net": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal-eu.onetrust.com/webform/07a2e8c2-346a-4f58-865f-0d56c9baaff5/e6013ecc-3719-4f58-adb1-5121ea4797f8",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:53e40f8c98f47ea209daac961a4b98561c06bff45b183fe0e6659d0ac1e56fa6",
+   "text_lines": 1,
+   "title": "Consumer Canvas Privacy Rights Portal",
+   "url": "https://privacyportal-eu.onetrust.com/webform/07a2e8c2-346a-4f58-865f-0d56c9baaff5/e6013ecc-3719-4f58-adb1-5121ea4797f8",
+   "vendors": [
+    "onetrust"
+   ]
   },
   "contactout-com": {
    "captcha": true,
@@ -1620,6 +2068,58 @@
    "url": "https://privacy.crsspxl.com/optout",
    "vendors": []
   },
+  "cuebiq-com": {
+   "captcha": true,
+   "fields": [
+    "input_10:text",
+    "input_13:file",
+    "input_1:text",
+    "input_3:radio",
+    "input_3:radio",
+    "input_3:radio",
+    "input_3:text",
+    "input_4:email",
+    "input_4:text",
+    "input_5:email",
+    "input_6:tel",
+    "input_7:select",
+    "input_8:text",
+    "input_9.1:checkbox",
+    "input_9.2:checkbox",
+    "s:text"
+   ],
+   "final_url": "https://cuebiq.com/privacy-request/",
+   "flags": [
+    "page loads a CAPTCHA but entry says captcha: false"
+   ],
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:5e260c098513f4b7d4503a9d679947c68b46152f7eaa996aa207b08e74d7244d",
+   "text_lines": 78,
+   "title": "Privacy Request | Cuebiq Group, LLC",
+   "url": "https://cuebiq.com/privacy-request/",
+   "vendors": [
+    "trustarc"
+   ]
+  },
+  "customers-ai": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://app.mobilemonkey.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:22fd91247abaa3150f663c632685d1612f14f0aa094cd662f6c447122c265a49",
+   "text_lines": 1,
+   "title": "Turn Klaviyo Into a Profit Machine with CustomersAI Identity Resolution",
+   "url": "https://app.mobilemonkey.com/opt-out",
+   "vendors": []
+  },
   "cyberbackgroundchecks-com": {
    "last_changed": "2026-10-14",
    "state": "bot-blocked",
@@ -1641,6 +2141,21 @@
    "url": "https://www.cyndx.com/California-Do-Not-Track/",
    "vendors": []
   },
+  "data247-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.data247.com/privacy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ec96bd100ebdff61473b36357f4c97db712d4a1e06af32558bec1537142924e2",
+   "text_lines": 136,
+   "title": "Read our Privacy Policy",
+   "url": "https://www.data247.com/privacy",
+   "vendors": []
+  },
   "databaseusa-com": {
    "captcha": false,
    "fields": [
@@ -1659,6 +2174,61 @@
    "title": "cpa opt-out | DatabaseUSA.com",
    "url": "https://privacycompliance.biz/other-dbusa/",
    "vendors": []
+  },
+  "datadecisionsgroup-com": {
+   "last_changed": "2026-12-02",
+   "state": "bot-blocked",
+   "status": 403,
+   "url": "https://datadecisionsgroup.com/preferences/"
+  },
+  "datadesk-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://datadesk.io/help/do-not-sell-my-personal-info",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text_lines": 0,
+   "title": "",
+   "url": "https://datadesk.io/help/do-not-sell-my-personal-info",
+   "vendors": []
+  },
+  "datafy-com": {
+   "captcha": true,
+   "fields": [
+    "action:radio",
+    "action:radio",
+    "action:radio",
+    "action:radio",
+    "action:radio",
+    "additional-request-notes:textarea",
+    "country:select",
+    "first-name:text",
+    "last-name:text",
+    "mobile-device-advertising-id:text",
+    "primary-email-address:email",
+    "requester:radio",
+    "requester:radio",
+    "secondaryEmail:checkbox",
+    "signature:text",
+    "state:select"
+   ],
+   "final_url": "https://www.datafy.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:d3de8e6f595477c0d3b4286d7a665f609a47a068319ec0d6c5868b3aab47f819",
+   "text_lines": 300,
+   "title": "Datafy - Personal Data Rights Request",
+   "url": "https://www.datafy.com/opt-out",
+   "vendors": [
+    "osano"
+   ]
   },
   "datalinedata-com": {
    "captcha": false,
@@ -1689,6 +2259,12 @@
    "title": "Do Not Sell My Information - Dataline",
    "url": "https://datalinedata.com/do-not-sell-my-information/",
    "vendors": []
+  },
+  "datamangroup-com": {
+   "last_changed": "2026-12-02",
+   "state": "bot-blocked",
+   "status": 403,
+   "url": "https://www.datamangroup.com/privacy-request-form/"
   },
   "datapartners-com": {
    "captcha": false,
@@ -1729,6 +2305,21 @@
    "url": "https://www.datonics.com/privacy/privacy-choices",
    "vendors": []
   },
+  "dealmachine-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyrequest.dealmachine.com/remove",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:9f9f3d87bd6a1f05b10ab37a6fb73caee2becf10b1b788c39526565b02b14bb6",
+   "text_lines": 1,
+   "title": "DealMachine Privacy Portal",
+   "url": "https://privacyrequest.dealmachine.com/remove",
+   "vendors": []
+  },
   "deathrecords-org": {
    "captcha": false,
    "fields": [],
@@ -1767,9 +2358,6 @@
     "Opt-out-Last-Name:text"
    ],
    "final_url": "https://www.decisionlinks.com/legal-pages/your-privacy-choices",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -1899,9 +2487,6 @@
     "ctl00$wrap$txtZip:text"
    ],
    "final_url": "https://www.directmail.com/mail_preference/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -1912,6 +2497,23 @@
    "title": "National Do Not Mail List - Get Rid of Junk Mail - DirectMail.com",
    "url": "http://www.directmail.com/directory/mail_preference/",
    "vendors": []
+  },
+  "disqus-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://disqus.com/data-sharing-settings/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:0a2177135a5a9ce9db40a96d4cf54d7e6b6a3b6d1ee2a974c1fa829c85d2acf6",
+   "text_lines": 1,
+   "title": "Disqus Data Sharing Settings",
+   "url": "https://disqus.com/data-sharing-settings/",
+   "vendors": [
+    "osano"
+   ]
   },
   "divorcerecords-org": {
    "last_changed": "2026-10-14",
@@ -1972,6 +2574,21 @@
    "vendors": [
     "onetrust"
    ]
+  },
+  "donorbureau-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://donorbureau.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:16ae6be8c670c8c32dadca257cb43fdbfd93d0303217d705385c0120248d94de",
+   "text_lines": 2,
+   "title": "Opt Out: Remove Your Contact Information | Donor Bureau",
+   "url": "https://donorbureau.com/opt-out",
+   "vendors": []
   },
   "donotcall-gov": {
    "captcha": false,
@@ -2059,6 +2676,30 @@
    "url": "https://www.edvisors.com/third-party-opt-out/",
    "vendors": []
   },
+  "elocal-com": {
+   "captcha": false,
+   "fields": [
+    "ccpa_opt_out[city]:text",
+    "ccpa_opt_out[email]:email",
+    "ccpa_opt_out[first_name]:text",
+    "ccpa_opt_out[last_name]:text",
+    "ccpa_opt_out[sell_information]:checkbox",
+    "ccpa_opt_out[state]:select",
+    "ccpa_opt_out[street_address]:text",
+    "ccpa_opt_out[zip_code]:number"
+   ],
+   "final_url": "https://www.elocal.com/ccpa/opt_outs/new",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:365ecf2c3942cb62c9c6af46d06006989255a41d4af554ead337220609ff5a92",
+   "text_lines": 67,
+   "title": "eLocal | Live Local, Search Local",
+   "url": "https://www.elocal.com/ccpa/opt_outs/new",
+   "vendors": []
+  },
   "eltoro-com": {
    "captcha": false,
    "fields": [],
@@ -2093,6 +2734,38 @@
    "state": "bot-blocked",
    "status": 403,
    "url": "https://www.enformion.com/opt-out/"
+  },
+  "enlyft-com": {
+   "captcha": true,
+   "fields": [
+    "email:email"
+   ],
+   "final_url": "https://enlyft.com/tech/check-email",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:9f5ee2b9b2e01b9fb954c94f12820ea89b3a167bf9cb453ffb203b03e94bedce",
+   "text_lines": 10,
+   "title": "Check Email",
+   "url": "https://enlyft.com/tech/check-email",
+   "vendors": []
+  },
+  "enrichlayer-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://enrichlayer.com/privacy-policy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e5499481393bcb7c2e7e1d44465fd36b299371bdbd138b743da774521616497e",
+   "text_lines": 219,
+   "title": "Privacy Policy - Enrich Layer | Enrich Layer",
+   "url": "https://enrichlayer.com/privacy-policy",
+   "vendors": []
   },
   "eprodirect-com": {
    "captcha": true,
@@ -2154,6 +2827,77 @@
    "url": "https://myprivacy.equifax.com/opt-in-opt-out/personal-info/",
    "vendors": []
   },
+  "erepublic-com": {
+   "captcha": false,
+   "fields": [
+    "formLoadTime:input",
+    "j_id0:j_id2:j_id3:j_id31:HomeAddressHP:text",
+    "j_id0:j_id2:j_id3:j_id31:checkbox:checkbox",
+    "j_id0:j_id2:j_id3:j_id31:j_id36:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id38:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id40:tel",
+    "j_id0:j_id2:j_id3:j_id31:j_id42:email",
+    "j_id0:j_id2:j_id3:j_id31:j_id44:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id46:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id48:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id50:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id54:text",
+    "j_id0:j_id2:j_id3:j_id31:j_id56:textarea",
+    "j_id0:j_id2:j_id3:j_id31:state:select",
+    "j_id0:j_id2:j_id3:j_id31:type:select"
+   ],
+   "final_url": "https://erepublic.my.salesforce-sites.com/PrivacyRequest/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:44f5eb896ea93a6b105e51ad04325d7e4a82f34ef2939813cbd9f29c20ac1c91",
+   "text_lines": 106,
+   "title": "Privacy Request",
+   "url": "https://erepublic.my.salesforce-sites.com/PrivacyRequest/",
+   "vendors": []
+  },
+  "evertrue-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.evertrue.com/privacy-policy/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:dbb75676bb1f0cbeba25fee1e182d55c032f4b4682c7ae21c7335f34b6b22e13",
+   "text_lines": 155,
+   "title": "Privacy Policy | EverTrue",
+   "url": "https://www.evertrue.com/privacy-policy/",
+   "vendors": [
+    "trustarc"
+   ]
+  },
+  "exactcustomer-com": {
+   "captcha": true,
+   "fields": [
+    "email-325:email",
+    "email-445:email",
+    "tel-573:tel",
+    "text-476:text"
+   ],
+   "final_url": "https://exactcustomer.com/privacy-policy/",
+   "flags": [
+    "page loads a CAPTCHA but entry says captcha: false"
+   ],
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:8ded75e58823090379bdb482dbe10d7002b014215487d60ce5653b0e3fcb1fee",
+   "text_lines": 30,
+   "title": "Exact Customer",
+   "url": "https://exactcustomer.com/privacy-policy/",
+   "vendors": []
+  },
   "exactdata-com": {
    "captcha": true,
    "fields": [
@@ -2174,9 +2918,6 @@
     "s:search"
    ],
    "final_url": "https://www.data-axle.com/privacy-rights-request/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-26",
    "offsite": false,
@@ -2209,6 +2950,21 @@
    "text_lines": 106,
    "title": "Privacy Policy at Experian.com",
    "url": "https://www.experian.com/privacy/opting_out_preapproved_offers.html",
+   "vendors": []
+  },
+  "explorium-ai": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.explorium.ai/do-not-sell-my-personal-info/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:47e7e7e5022545590c86e690e28c82524b68a3410b1476cd9cdf1bc7be86529b",
+   "text_lines": 24,
+   "title": "DO NOT SELL OR SHARE MY PERSONAL INFORMATION - Explorium",
+   "url": "https://www.explorium.ai/do-not-sell-my-personal-info/",
    "vendors": []
   },
   "eyeota-com": {
@@ -2253,6 +3009,28 @@
    "state": "bot-blocked",
    "status": 403,
    "url": "https://www.familytreenow.com/optout"
+  },
+  "famousbirthdays-com": {
+   "captcha": true,
+   "fields": [
+    "comments:textarea",
+    "email:text",
+    "name:text",
+    "q:search",
+    "url:text",
+    "url_select:select"
+   ],
+   "final_url": "https://www.famousbirthdays.com/contact",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:c0966f6abb6071375472df5e54740b070d90ec092beceb82fd2f43d32f73c0a0",
+   "text_lines": 14,
+   "title": "Contact Us | Famous Birthdays",
+   "url": "https://www.famousbirthdays.com/contact",
+   "vendors": []
   },
   "faraday-io": {
    "captcha": false,
@@ -2302,54 +3080,79 @@
    "url": "https://www.fastpeoplesearch.com/optout",
    "vendors": []
   },
+  "fetch-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://preferences.fetch.com/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:484ea6151023dc06c56a47bfaec5b02740ee93bfbf9933185b0bea238dff7644",
+   "text_lines": 1,
+   "title": "Privacy Request Center | DataGrail",
+   "url": "https://preferences.fetch.com/",
+   "vendors": [
+    "datagrail"
+   ]
+  },
   "fetcher-ai": {
    "captcha": false,
    "fields": [],
-   "final_url": "https://juicebox.ai/blog/juicebox-acquires-fetcher-assets",
-   "flags": [
-    "opt-out URL now lands on another site: juicebox.ai"
-   ],
+   "final_url": "https://juicebox.ai/privacy-center",
    "home_redirect": false,
-   "last_changed": "2026-11-21",
-   "offsite": true,
+   "last_changed": "2026-12-02",
+   "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:0ad0e5757dffcc7b6202e838cba66f5b5f327cb46277179e8ac377f5eb6f3670",
-   "text_lines": 196,
-   "title": "Juicebox Acquires Fetcher's Assets | Juicebox",
-   "url": "https://app.fetcher.ai/opt-out",
+   "text_hash": "sha256:cf120dcd90396838ba45f20c6381ad2be31d036bb8e5167c8f7a0b031e46b740",
+   "text_lines": 197,
+   "title": "Privacy Center: Manage Data | Juicebox",
+   "url": "https://juicebox.ai/privacy-center",
    "vendors": [
     "osano"
    ]
   },
-  "fhamortgagefinder-com": {
+  "fi-navigator-com": {
    "captcha": false,
    "fields": [
-    "address:text",
-    "city:text",
-    "email_address:text",
-    "exclude_sensitive_info:radio",
-    "exclude_sensitive_info:radio",
-    "exclude_sensitive_info:radio",
-    "exclude_sensitive_info_elaborate:textarea",
-    "first_name:text",
-    "last_name:text",
-    "phone_number:text",
-    "state:text",
-    "year_of_birth:text",
-    "zip_code:text"
+    "s:text"
    ],
-   "final_url": "https://www.fhamortgagefinder.com/CCPArequest.php",
+   "final_url": "https://www.fi-navigator.com/remove/",
    "home_redirect": false,
-   "last_changed": "2026-11-17",
-   "misses": 2,
+   "last_changed": "2026-12-02",
    "offsite": false,
-   "state": "broken",
-   "status": 404,
-   "text_hash": "sha256:1c13dc9ecb107209e93305fc41b039b30eccbc0965689d4c6a2817712a5acebc",
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e278bdfd1e8bb58ea5f5f79382fa926d9085a7d0ccfb90d3ef338f8c01e3f997",
    "text_lines": 27,
-   "title": "CCPA Consumer Request Page",
-   "url": "https://www.fhamortgagefinder.com/CCPArequest.php",
+   "title": "Request to Remove Your Information | FI Navigator",
+   "url": "https://www.fi-navigator.com/remove/",
+   "vendors": []
+  },
+  "findem-ai": {
+   "captcha": false,
+   "fields": [
+    "Email-Address:email",
+    "First-Name:text",
+    "Last-Name:text",
+    "Other-comments:text",
+    "Request-type:select",
+    "company-website:text",
+    "company-website:text",
+    "email:email"
+   ],
+   "final_url": "https://www.findem.ai/privacy-rights",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:f867162bfd375ad6c7ec382a54723b33136451e84a33353e9e36b2367b4558e9",
+   "text_lines": 21,
+   "title": "Privacy Rights and Data Requests | Findem",
+   "url": "https://www.findem.ai/privacy-rights",
    "vendors": []
   },
   "firstorion-com": {
@@ -2396,9 +3199,6 @@
     "opt_out_request[street_address]:text"
    ],
    "final_url": "https://www.fmadata.com/opt-out-requests/new",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -2408,6 +3208,64 @@
    "text_lines": 30,
    "title": "FMAdata",
    "url": "https://www.fmadata.com/opt-out-requests/new",
+   "vendors": []
+  },
+  "focus-usa-com": {
+   "captcha": false,
+   "fields": [
+    "*:text",
+    "cmplz-functional-optout:checkbox",
+    "cmplz-marketing-optout:checkbox",
+    "cmplz-preferences-optout:checkbox",
+    "cmplz-statistics-optout:checkbox",
+    "wpforms[fields][10][primary]:email",
+    "wpforms[fields][10][secondary]:email",
+    "wpforms[fields][12]:select",
+    "wpforms[fields][13]:text",
+    "wpforms[fields][14]:text",
+    "wpforms[fields][15]:text",
+    "wpforms[fields][16]:text",
+    "wpforms[fields][17]:text",
+    "wpforms[fields][1]:text",
+    "wpforms[fields][26]:radio",
+    "wpforms[fields][26]:radio",
+    "wpforms[fields][27]:tel",
+    "wpforms[fields][28]:tel",
+    "wpforms[fields][30][]:checkbox",
+    "wpforms[fields][30][]:checkbox",
+    "wpforms[fields][30][]:checkbox",
+    "wpforms[fields][30][]:checkbox",
+    "wpforms[fields][40][primary]:email",
+    "wpforms[fields][40][secondary]:email",
+    "wpforms[fields][41][primary]:email",
+    "wpforms[fields][41][secondary]:email",
+    "wpforms[fields][5][a]:text"
+   ],
+   "final_url": "https://www.focus-usa.com/your-privacy-choices/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:d1d1a869a5d7e635cb9055703dcf1c1e9fe24b5363f90fa457e1ad8eb38b5a6f",
+   "text_lines": 126,
+   "title": "Your Privacy Choices | Focus USA",
+   "url": "https://www.focus-usa.com/your-privacy-choices/",
+   "vendors": []
+  },
+  "fogdatascience-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.fogdatascience.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:053cca15b26cabc57d03bfc8b0673656ff1615d8b246ca7553b0be59d44cc146",
+   "text_lines": 53,
+   "title": "Privacy Choices & Opt-Out | Fog Data Science — FOG DATA SCIENCE",
+   "url": "https://www.fogdatascience.com/opt-out",
    "vendors": []
   },
   "forddirect-com": {
@@ -2435,18 +3293,15 @@
     "q:text"
    ],
    "final_url": "https://app.foursquare.com/data-requests",
-   "flags": [
-    "opt-out URL now lands on another site: app.foursquare.com"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
+   "last_changed": "2026-12-02",
+   "offsite": false,
    "state": "live",
    "status": 200,
    "text_hash": "sha256:6955b09071c4fe2b32ac128b953b17f424944658b7d52c9192a0bd9553c1a38b",
    "text_lines": 49,
    "title": "Data Rights - Foursquare",
-   "url": "https://foursquare.com/data-requests",
+   "url": "https://app.foursquare.com/data-requests",
    "vendors": []
   },
   "freepeopledirectory-com": {
@@ -2475,14 +3330,17 @@
   "fullcontact-com": {
    "captcha": false,
    "fields": [],
-   "final_url": "https://platform.fullcontact.com/your-privacy-choices",
+   "final_url": "https://app.fullcontact.com/your-privacy-choices",
+   "flags": [
+    "opt-out URL now lands on another site: app.fullcontact.com"
+   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": false,
+   "last_changed": "2026-12-02",
+   "offsite": true,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:4c4eb3a668fc8063789e9a3e5c1a999df24401e8c129f96036312db2902068fd",
-   "text_lines": 1,
+   "text_hash": "sha256:3850c22e1e67921578f2b436bec85681bc09c4741c5a4382e55937597877bf08",
+   "text_lines": 5,
    "title": "FullContact Platform",
    "url": "https://platform.fullcontact.com/your-privacy-choices",
    "vendors": []
@@ -2501,16 +3359,31 @@
     "website:text",
     "zip:text"
    ],
-   "final_url": "https://fushiamedia.com/request-delete",
+   "final_url": "https://fushiamedia.com/request/delete",
    "home_redirect": false,
-   "last_changed": "2026-11-01",
+   "last_changed": "2026-12-02",
    "offsite": false,
-   "state": "broken",
-   "status": 404,
-   "text_hash": "sha256:d0e4f83920a9608b7ebb542e2dcd996ffe1f5716992ff353e0dd2e7c4210a6c9",
-   "text_lines": 19,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:1d3fd593141e2cdf5233018892ce8cc2c858524cab3874d4f3f6833acb36d8b2",
+   "text_lines": 21,
    "title": "Fuchsia Media - Smarter Data Solutions",
-   "url": "https://fushiamedia.com/request-delete",
+   "url": "https://fushiamedia.com/request/delete",
+   "vendors": []
+  },
+  "gm-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.gm.com/consumer-privacy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:0ac8b75fde342c3764023677669633d665e0ea4f11709f504921db03dcd422d7",
+   "text_lines": 2,
+   "title": "U.S. Consumer Privacy Request Form | General Motors",
+   "url": "https://www.gm.com/consumer-privacy",
    "vendors": []
   },
   "governmentregistry-org": {
@@ -2528,7 +3401,7 @@
    "final_url": "https://www.governmentregistry.org/opt-out",
    "home_redirect": false,
    "last_changed": "2026-10-14",
-   "misses": 46,
+   "misses": 47,
    "offsite": false,
    "state": "live",
    "status": 200,
@@ -2573,6 +3446,21 @@
    "text_lines": 21,
    "title": "U.S. States Privacy Rights - GroundTruth",
    "url": "https://www.groundtruth.com/privacy-rights/",
+   "vendors": []
+  },
+  "growthcode-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.growthcode.io/do-not-sell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:95d8e33d531af51bf196936e46c1245a02a63332426efb7b780300422309cdb1",
+   "text_lines": 47,
+   "title": "Do Not Sell or Share My Personal Information — GrowthCode | GrowthCode",
+   "url": "https://www.growthcode.io/do-not-sell",
    "vendors": []
   },
   "gumgum-com": {
@@ -2658,6 +3546,23 @@
    "url": "https://www.hartehanks.com/privacy/preferences",
    "vendors": []
   },
+  "health-union-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal.onetrust.com/webform/c402d2db-7536-4212-a23d-ed4a33c1b3b2/e3aec736-7c0a-4313-a3e7-132ff601397a",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:75c5e5aa664a1b403569fd0078f621b4cd4f34989775b20996e0ae6884cdbcd9",
+   "text_lines": 1,
+   "title": "Privacy Web Form",
+   "url": "https://privacyportal.onetrust.com/webform/c402d2db-7536-4212-a23d-ed4a33c1b3b2/e3aec736-7c0a-4313-a3e7-132ff601397a",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "hellofyllo-com": {
    "captcha": false,
    "fields": [],
@@ -2742,9 +3647,6 @@
     "form_fields[privtrue]:text"
    ],
    "final_url": "https://homeownersmarketingservices.com/list-removal-request-new/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-06",
    "offsite": false,
@@ -2826,9 +3728,6 @@
     "res_address:checkbox"
    ],
    "final_url": "https://consumer.risk.lexisnexis.com/request#california",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -2838,6 +3737,31 @@
    "text_lines": 262,
    "title": "Order Your Report Online - LexisNexis Risk Solutions Consumer Disclosure",
    "url": "https://consumer.risk.lexisnexis.com/request#california",
+   "vendors": []
+  },
+  "idatabasesolutions-com": {
+   "captcha": false,
+   "fields": [
+    "city:text",
+    "delete-info-about-me[]:checkbox",
+    "email:email",
+    "fname:text",
+    "lname:text",
+    "postal-code:text",
+    "provide-info-about-me[]:checkbox",
+    "state:text",
+    "street:text"
+   ],
+   "final_url": "https://idatabasesolutions.com/personal-information-request-all-other-states/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:bdabcde3ef95b463aae60c7612840f019cb7ace4c9677923fb400674f8c59dba",
+   "text_lines": 35,
+   "title": "Personal Information Request All Other States - Innovative Database Solutions",
+   "url": "https://idatabasesolutions.com/personal-information-request-all-other-states/",
    "vendors": []
   },
   "ididata-com": {
@@ -2865,9 +3789,6 @@
     "hplegalAgree:checkbox"
    ],
    "final_url": "https://www.ididata.com/do-not-sell-my-personal-information/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -2877,6 +3798,29 @@
    "text_lines": 238,
    "title": "Do Not Sell or Share My Personal Information - IDI",
    "url": "https://www.ididata.com/do-not-sell-my-personal-information/",
+   "vendors": []
+  },
+  "idm-us-com": {
+   "captcha": true,
+   "fields": [
+    "input_1:text",
+    "input_2:text",
+    "input_3:text",
+    "input_4:text",
+    "input_5:text",
+    "input_6:text",
+    "input_7:text"
+   ],
+   "final_url": "https://www.idm.us.com/do-not-sell-my-personal-information/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:4216d00ddd99f1337e8572c514adbe71fe632f6328ccac981a1cbaafdea30131",
+   "text_lines": 10,
+   "title": "",
+   "url": "https://www.idm.us.com/do-not-sell-my-personal-information/",
    "vendors": []
   },
   "infofree-com": {
@@ -2911,6 +3855,28 @@
    "text_lines": 374,
    "title": "Privacy Policy - Infopay.com",
    "url": "https://www.infopay.com/privacy",
+   "vendors": []
+  },
+  "information-com": {
+   "captcha": false,
+   "fields": [
+    "acknowledge:checkbox",
+    "city:text",
+    "firstName:text",
+    "lastName:text",
+    "requestorEmail:email",
+    "state:select"
+   ],
+   "final_url": "https://information.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:edcf246303326b799d8c18be04d027542ae7c9e20c6918772903021307e00903",
+   "text_lines": 11,
+   "title": "Opt-Out (Remove My Information) | Information.com",
+   "url": "https://information.com/opt-out",
    "vendors": []
   },
   "infortal-com": {
@@ -2956,18 +3922,15 @@
     "s:search"
    ],
    "final_url": "https://www.data-axle.com/privacy-rights-request/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-11-26",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:8c1c0e7dfefc7b133a0d7b4369dd0ae51bbb76e34d894011d64e8b59b7db4a82",
+   "text_hash": "sha256:c3d70eade4ec4e5ea73bd9fa2538b2bfa8b0e0b03e512d5b2fdb039a21f44ba0",
    "text_lines": 92,
    "title": "Consumer Privacy Rights Request | Data Axle",
-   "url": "https://www.data-axle.com/do-not-sell-my-data/",
+   "url": "https://www.data-axle.com/privacy-rights-request/",
    "vendors": []
   },
   "infutor-com": {
@@ -3206,6 +4169,36 @@
     "google_forms"
    ]
   },
+  "keymarketingadvantage-com": {
+   "captcha": true,
+   "fields": [
+    "address:text",
+    "city:text",
+    "correct_my_personal_information:checkbox",
+    "delete_my_data:checkbox",
+    "do_not_sell_my_data:checkbox",
+    "do_not_use_my_data:checkbox",
+    "email:text",
+    "full_report_CA_resident:checkbox",
+    "last_name:text",
+    "message_form:textarea",
+    "name:text",
+    "phone:text",
+    "state:select",
+    "zip:text"
+   ],
+   "final_url": "https://keymarketingadvantage.com/do_not_sell_or_share_my_personal_information",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:732e27968561c9b7e934cb30435d53107b54b19e49235f2644228471b6565883",
+   "text_lines": 80,
+   "title": "KMA - Key Marketing Advantage",
+   "url": "https://keymarketingadvantage.com/do_not_sell_or_share_my_personal_information",
+   "vendors": []
+  },
   "keywordconnects-com": {
    "captcha": false,
    "fields": [],
@@ -3219,6 +4212,64 @@
    "text_lines": 138,
    "title": "Privacy Policy - Keyword ConnectsEmailFacebookInstagramLinkedInTwitter",
    "url": "https://www.keywordconnects.com/privacy-policy",
+   "vendors": []
+  },
+  "kidslivesafe-com": {
+   "captcha": true,
+   "fields": [
+    "*:text",
+    "States:select",
+    "age:select",
+    "city:text",
+    "customerId:text",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "email:email",
+    "firstName:text",
+    "requestType:select",
+    "zip:text"
+   ],
+   "final_url": "https://www.kidslivesafe.com/help-center/privacy-requests",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:334aef5c586a7c620d76e30a2c6758336d845b6be0d03a595df75e9826116f0a",
+   "text_lines": 173,
+   "title": "Personal Information Privacy Requests",
+   "url": "https://www.kidslivesafe.com/help-center/privacy-requests",
+   "vendors": []
+  },
+  "kindsight-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://go.kindsight.io/privacy-opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:370b6091b324bf432ccb8d71dc892ba36fab2d5348821cf48bed4a8944ee8a00",
+   "text_lines": 4,
+   "title": "Kindsight - Privacy Opt Out",
+   "url": "https://go.kindsight.io/privacy-opt-out",
+   "vendors": []
+  },
+  "kindskiptracing-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://kindskiptracing.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text_lines": 0,
+   "title": "",
+   "url": "https://kindskiptracing.com/opt-out",
    "vendors": []
   },
   "kingmarketinggroup-com": {
@@ -3299,9 +4350,6 @@
     "s:search"
    ],
    "final_url": "https://www.data-axle.com/privacy-rights-request/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-26",
    "offsite": false,
@@ -3364,17 +4412,19 @@
   "leadiq-com": {
    "captcha": false,
    "fields": [],
-   "final_url": "https://privacy.leadiq.com",
+   "final_url": "https://leadiq.com/request-removal",
    "home_redirect": false,
-   "last_changed": "2026-11-13",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:1a6278752334d8faf993181751264f7d0a42193817de7560fe96d5885bf47e6d",
-   "text_lines": 374,
-   "title": "LeadIQ | The Smart B2B Prospecting Platform",
-   "url": "https://privacy.leadiq.com",
-   "vendors": []
+   "text_hash": "sha256:956ffa3816209a62c8a6ae041eb76b238169e3d93b7a7b1cf0ce741915f165e5",
+   "text_lines": 23,
+   "title": "LeadIQ | Request Removal",
+   "url": "https://leadiq.com/request-removal",
+   "vendors": [
+    "typeform"
+   ]
   },
   "leadmemedia-com": {
    "captcha": false,
@@ -3483,18 +4533,15 @@
     "wpconsent_cookie[]:checkbox"
    ],
    "final_url": "https://www.liftbasedata.com/your-privacy-choices/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-24",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:6864346b592651effbb00c52f152a5abbe74068ebb99efe4c05d21bab8b45fbf",
+   "text_hash": "sha256:4eb62d43a700152da24cdef3084c2c5de01f5425e6ae418321611efbc76d4c3f",
    "text_lines": 145,
    "title": "Your Privacy Choices - About LiftBase Data",
-   "url": "https://www.liftbasedata.com/request-to-know/",
+   "url": "https://www.liftbasedata.com/your-privacy-choices/",
    "vendors": []
   },
   "lighthouselist-com": {
@@ -3542,6 +4589,29 @@
    "text_lines": 216,
    "title": "Privacy Policy – Little Brook Media",
    "url": "https://littlebrookmedia.com/privacy-policy",
+   "vendors": []
+  },
+  "livedatatechnologies-com": {
+   "captcha": true,
+   "fields": [
+    "Full-Name:text",
+    "Message:textarea",
+    "Postal-Address:text",
+    "Work-Email:email"
+   ],
+   "final_url": "https://www.livedatatech.com/opt-out",
+   "flags": [
+    "page loads a CAPTCHA but entry says captcha: false"
+   ],
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:fd8816abff537816f05ed1f5bc5037ce26a4b8b436e5042e380e19596a123a0f",
+   "text_lines": 11,
+   "title": "Optout — Live Data Technologies",
+   "url": "https://www.livedatatech.com/opt-out",
    "vendors": []
   },
   "liveintent-com": {
@@ -3644,6 +4714,61 @@
    "url": "https://locateplus.com/customers/privacy-policy/",
    "vendors": []
   },
+  "locatesmarter-com": {
+   "captcha": false,
+   "fields": [
+    "FormData.Address1:text",
+    "FormData.Address2:text",
+    "FormData.AgentAddress1:text",
+    "FormData.AgentCity:text",
+    "FormData.AgentEmail:text",
+    "FormData.AgentFirstName:text",
+    "FormData.AgentLastName:text",
+    "FormData.AgentState:select",
+    "FormData.AgentZipCode:text",
+    "FormData.City:text",
+    "FormData.Email:text",
+    "FormData.FirstName:text",
+    "FormData.IsAuthorizedAgent:checkbox",
+    "FormData.IsSelfRequest:checkbox",
+    "FormData.LastName:text",
+    "FormData.RequestToNotSell:checkbox",
+    "FormData.State:select",
+    "FormData.ZipCode:text"
+   ],
+   "final_url": "https://forms.locatesmarter.com/OptOutForm",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:b255ba47ce751f1eb06c1cfb5af79969d239210799bf0fae08d5b0bf8f7ed686",
+   "text_lines": 141,
+   "title": "",
+   "url": "https://forms.locatesmarter.com/OptOutForm",
+   "vendors": []
+  },
+  "logictree-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.data247.com/privacy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ec96bd100ebdff61473b36357f4c97db712d4a1e06af32558bec1537142924e2",
+   "text_lines": 136,
+   "title": "Read our Privacy Policy",
+   "url": "https://www.data247.com/privacy",
+   "vendors": []
+  },
+  "lookify-io": {
+   "last_changed": "2026-12-02",
+   "state": "bot-blocked",
+   "status": 403,
+   "url": "https://lookify.io/opt-out"
+  },
   "lotame-com": {
    "captcha": false,
    "fields": [
@@ -3687,6 +4812,21 @@
     "onetrust"
    ]
   },
+  "mailinglists-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://41b1vr.share-na2.hsforms.com/2mF48cI-GSjaSTP9FG8gkjA",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:1e32760b02a15b475ebf7687bac7e506a1d08045323e81e66c90b84a002d49c7",
+   "text_lines": 1,
+   "title": "Form",
+   "url": "https://41b1vr.share-na2.hsforms.com/2mF48cI-GSjaSTP9FG8gkjA",
+   "vendors": []
+  },
   "mapquest-com": {
    "captcha": false,
    "fields": [],
@@ -3703,21 +4843,6 @@
    "vendors": [
     "onetrust"
    ]
-  },
-  "mashpanel-com": {
-   "captcha": false,
-   "fields": [],
-   "final_url": "https://www.mashpanel.com/remove-listings/",
-   "home_redirect": false,
-   "last_changed": "2026-11-30",
-   "offsite": false,
-   "state": "broken",
-   "status": 404,
-   "text_hash": "sha256:97e89968fd3a2ddb0d49b05470f91040a4e518a4d07407974bcc878fe51b89f0",
-   "text_lines": 2,
-   "title": "One moment, please...Loader",
-   "url": "https://www.mashpanel.com/remove-listings/",
-   "vendors": []
   },
   "maxmind-com": {
    "captcha": false,
@@ -3810,20 +4935,19 @@
   "meredith-com": {
    "captcha": false,
    "fields": [],
-   "final_url": "https://www.people.inc/privacy-policy",
-   "flags": [
-    "opt-out URL now lands on another site: people.inc"
-   ],
+   "final_url": "https://www.people.inc/brands-privacy",
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
+   "last_changed": "2026-12-02",
+   "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:b0e67e6ad2bd51554347de523e053725cac8b661d65210e19382012b631939b0",
-   "text_lines": 46,
+   "text_hash": "sha256:dff8d29685ff8fb9298d67660a3534ab9a94ba159869ee458099f9690306ecb6",
+   "text_lines": 238,
    "title": "Privacy Policy | People Inc",
-   "url": "https://www.dotdashmeredith.com/privacy-policy",
-   "vendors": []
+   "url": "https://www.people.inc/brands-privacy",
+   "vendors": [
+    "onetrust"
+   ]
   },
   "meritdirect-com": {
    "captcha": false,
@@ -3858,6 +4982,21 @@
    "text_lines": 604,
    "title": "Privacy Policy",
    "url": "https://www.merkle.com/privacy",
+   "vendors": []
+  },
+  "missionwired-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://info.missionwired.com/coop-optout",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:178590bf36dec32350ac5c2dd68523350fa0be34c2d9cbdd9de0d4dd39e0475d",
+   "text_lines": 1,
+   "title": "Sale Opt-Out Webform June 2023",
+   "url": "https://info.missionwired.com/coop-optout",
    "vendors": []
   },
   "mlxp-com": {
@@ -3905,6 +5044,23 @@
    "url": "https://privacy-central.securiti.ai/#/dsr/1b319101-f00c-470f-a7f0-26aa81f057b8",
    "vendors": []
   },
+  "modigie-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal.onetrust.com/webform/4a8e10dc-2293-42ea-ad06-886bc22167a6/20341940-11c2-4c43-9b64-194e952203fd",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:75c5e5aa664a1b403569fd0078f621b4cd4f34989775b20996e0ae6884cdbcd9",
+   "text_lines": 1,
+   "title": "Privacy Web Form",
+   "url": "https://privacyportal.onetrust.com/webform/4a8e10dc-2293-42ea-ad06-886bc22167a6/20341940-11c2-4c43-9b64-194e952203fd",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "monitorbase-com": {
    "captcha": false,
    "fields": [
@@ -3939,7 +5095,7 @@
    "final_url": "https://mugshots.com/record-maintenance",
    "home_redirect": false,
    "last_changed": "2026-10-14",
-   "misses": 7,
+   "misses": 8,
    "offsite": false,
    "state": "live",
    "status": 200,
@@ -4085,7 +5241,7 @@
    "final_url": "https://www.n-focus.com/do-not-sell-or-share-my-personal-information/",
    "home_redirect": false,
    "last_changed": "2026-10-14",
-   "misses": 40,
+   "misses": 41,
    "offsite": false,
    "state": "live",
    "status": 200,
@@ -4120,6 +5276,30 @@
    "state": "bot-blocked",
    "status": 403,
    "url": "https://neighbor.report/remove"
+  },
+  "networx-com": {
+   "captcha": false,
+   "fields": [
+    "cppa_data:radio",
+    "cppa_data:radio",
+    "cppa_data:radio",
+    "cppa_data:radio",
+    "cppa_data:radio",
+    "email:email",
+    "name:text",
+    "submitter:text"
+   ],
+   "final_url": "https://www.networx.com/do-not-sell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:6ea3e8dba4990fb8d66bbbad6280c92822a5531d03a410e9449b98ef8a07e466",
+   "text_lines": 12,
+   "title": "Do Not Sell My Info | Networx",
+   "url": "https://www.networx.com/do-not-sell",
+   "vendors": []
   },
   "nextroll-com": {
    "captcha": false,
@@ -4240,6 +5420,26 @@
    "status": 403,
    "url": "https://www.beenverified.com/app/optout/search"
   },
+  "numlookup-com": {
+   "captcha": false,
+   "fields": [
+    "dialing_code:text",
+    "lookup-name:text",
+    "optout_number:text",
+    "state:select"
+   ],
+   "final_url": "https://www.numlookup.com/opt_out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:f87c669b98b30db07cff03849f5ddb5b4e423f93d5bc1e7e822c5cff5fc67da0",
+   "text_lines": 67,
+   "title": "",
+   "url": "https://www.numlookup.com/opt_out",
+   "vendors": []
+  },
   "nuwber-com": {
    "last_changed": "2026-10-14",
    "state": "bot-blocked",
@@ -4254,7 +5454,6 @@
    "final_url": "https://www.okcaller.com/faq.php",
    "home_redirect": false,
    "last_changed": "2026-11-27",
-   "misses": 2,
    "offsite": false,
    "state": "live",
    "status": 200,
@@ -4262,6 +5461,21 @@
    "text_lines": 38,
    "title": "Help & Support| OkCaller.com",
    "url": "https://okcaller.com/faq.php",
+   "vendors": []
+  },
+  "onaudience-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://onaudience.com/do-not-sell-my-personal-info/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:34d40e090e42480bdf76ed3308defdd8e899046118ee2d9f94d22e2e7db13b8a",
+   "text_lines": 7,
+   "title": "Do Not Sell My Personal Info - OnAudience",
+   "url": "https://onaudience.com/do-not-sell-my-personal-info/",
    "vendors": []
   },
   "oncoreleads-com": {
@@ -4282,22 +5496,37 @@
   "onlinesearches-com": {
    "captcha": false,
    "fields": [],
-   "final_url": "https://www.zendesk.com/help-center-closed/?utm_source=helpcenter-closed&utm_medium=poweredbyzendesk&utm_campaign=text&utm_content=intelius.zendesk.com",
+   "final_url": "https://suppression.peopleconnect.us/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
+   "text_lines": 1,
+   "title": "PeopleConnect - Suppression Center",
+   "url": "https://suppression.peopleconnect.us/",
+   "vendors": []
+  },
+  "onspotdata-com": {
+   "captcha": true,
+   "fields": [
+    "Email-2:email"
+   ],
+   "final_url": "https://www.onspotdata.com/privacy-policy",
    "flags": [
-    "opt-out URL now lands on another site: zendesk.com"
+    "page loads a CAPTCHA but entry says captcha: false"
    ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
-   "text_hash": "sha256:6b08e46dc809ca8fde58bcbb8762b6c9f14b7901b5b133e87de1b3d59961fabd",
-   "text_lines": 10,
-   "title": "Help Center Closed",
-   "url": "https://intelius.zendesk.com/hc/en-us",
-   "vendors": [
-    "onetrust"
-   ]
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e0ff5817bc0019231f37d4dd3f91eb48dd67808b3749c3bf2afcdf0a1fd7906c",
+   "text_lines": 104,
+   "title": "Site & Services Privacy Policy | OnSpot DataLinkedin logoInstagram logoFacebook logo",
+   "url": "https://www.onspotdata.com/privacy-policy/",
+   "vendors": []
   },
   "opendealerexchange-com": {
    "captcha": false,
@@ -4332,6 +5561,21 @@
    "url": "https://opendealerexchange.com/privacy-policy/",
    "vendors": []
   },
+  "opensend-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.opensend.com/privacy-policy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:868662e11bb3920818afdfe00d989886610c45c55481dfeed393313bf80a669b",
+   "text_lines": 132,
+   "title": "Privacy Policy | Opensend",
+   "url": "https://www.opensend.com/privacy-policy",
+   "vendors": []
+  },
   "optimalfusion-com": {
    "captcha": true,
    "fields": [
@@ -4345,9 +5589,6 @@
     "reason:radio"
    ],
    "final_url": "https://optimalfusion.com/do-not-sell-my-personal-information/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-05",
    "offsite": false,
@@ -4406,6 +5647,28 @@
    "text_lines": 1,
    "title": "Outbrain",
    "url": "https://dsr.outbrain.com/recommendations-settings/home",
+   "vendors": []
+  },
+  "outlogic-io": {
+   "captcha": false,
+   "fields": [
+    "input_1:text",
+    "input_2:email",
+    "input_2:email",
+    "input_3:text",
+    "input_3:textarea",
+    "input_4:text"
+   ],
+   "final_url": "https://outlogic.io/opt-out-form/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:f5851d73b1651189224496bc2083ca78ec3a79eb5e5db20e4965dd9da3427a92",
+   "text_lines": 35,
+   "title": "Your Privacy Choices - Outlogic",
+   "url": "https://outlogic.io/opt-out-form/",
    "vendors": []
   },
   "outwardmedia-com": {
@@ -4646,18 +5909,15 @@
    "captcha": false,
    "fields": [],
    "final_url": "https://suppression.peopleconnect.us/",
-   "flags": [
-    "opt-out URL now lands on another site: suppression.peopleconnect.us"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
    "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
-   "url": "https://www.intelius.com/opt-out",
+   "url": "https://suppression.peopleconnect.us/",
    "vendors": []
   },
   "peoplefinderonline-net": {
@@ -4695,9 +5955,6 @@
     "wpforms[fields][9]:text"
    ],
    "final_url": "https://peoplefindersdaas.com/personal-information/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-21",
    "offsite": false,
@@ -4728,6 +5985,38 @@
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
    "url": "https://suppression.peopleconnect.us/",
+   "vendors": []
+  },
+  "peoplesearcher-com": {
+   "captcha": false,
+   "fields": [
+    "agent_authorization:file",
+    "contact_email:email",
+    "is_agent:checkbox",
+    "optout_email:email",
+    "optout_phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "subject_city:text",
+    "subject_dob_day:select",
+    "subject_dob_month:select",
+    "subject_dob_year:select",
+    "subject_first:text",
+    "subject_last:text",
+    "subject_middle:text",
+    "subject_state:select",
+    "subject_zip:text"
+   ],
+   "final_url": "https://www.peoplesearcher.com/api/helper/optOutLight/search",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:a447f0f1815c566e2d984c56f2bc5d16382a209a3d7be3cd7242f0858a655339",
+   "text_lines": 72,
+   "title": "PeopleSearcher",
+   "url": "https://www.peoplesearcher.com/api/helper/optOutLight/search",
    "vendors": []
   },
   "peoplesearchnow-com": {
@@ -4782,54 +6071,35 @@
    "vendors": []
   },
   "phonebooks-com": {
-   "captcha": false,
+   "captcha": true,
    "fields": [
-    "ctl00$ContentPlaceHolder1$DrpDwnLstNmeStt:select",
-    "ctl00$ContentPlaceHolder1$DrpDwnLstddrssStt:select",
-    "ctl00$ContentPlaceHolder1$FirstNameTextBox:text",
-    "ctl00$ContentPlaceHolder1$LastNameTextBox:text",
-    "ctl00$ContentPlaceHolder1$NameCityTextBox:text",
-    "ctl00$ContentPlaceHolder1$TxtBxAddrssCty:text",
-    "ctl00$ContentPlaceHolder1$TxtBxFrstNm:text",
-    "ctl00$ContentPlaceHolder1$TxtBxLstNm:text",
-    "ctl00$ContentPlaceHolder1$TxtBxMddlNm:text",
-    "ctl00$ContentPlaceHolder1$TxtBxNmCty:text",
-    "ctl00$ContentPlaceHolder1$TxtBxddrss1:text",
-    "ctl00$ContentPlaceHolder1$TxtBxddrss:text",
-    "ctl00$ContentPlaceHolder1$atXsACbz:tel",
-    "ctl00$ContentPlaceHolder1$searchinput:tel"
+    "AgentEmailInput:email",
+    "AgentFirstNameInput:text",
+    "AgentLastNameInput:text",
+    "ConsentCheckbox:checkbox",
+    "RequesterTypeSelect:select",
+    "SubjectEmailInput:email",
+    "SubjectFirstNameInput:text",
+    "SubjectLastNameInput:text",
+    "SubjectMiddleNameInput:text"
    ],
-   "final_url": "https://www.spydialer.com/",
-   "flags": [
-    "opt-out URL now lands on another site: spydialer.com"
-   ],
+   "final_url": "https://www.spydialer.com/optout",
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "live",
-   "status": 200,
-   "text_hash": "sha256:3791fa5984271b5e4c05181cb34722956d41114194d696b52e213ee2ae622813",
-   "text_lines": 268,
-   "title": "Free Phone Number Lookup | SpyDialer",
-   "url": "https://www.phonebooks.com/contact.html",
-   "vendors": []
-  },
-  "phonedetective-com": {
-   "captcha": false,
-   "fields": [
-    "phone:tel"
-   ],
-   "final_url": "https://www.numberguru.com/",
-   "home_redirect": false,
-   "last_changed": "2026-11-30",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:5249e0fe4154c8c21ba94aaafcffbb4078574ea71fbc65e10b2411321839254c",
-   "text_lines": 84,
-   "title": "Reverse Phone Lookup | NumberGuru",
-   "url": "https://www.numberguru.com/",
+   "text_hash": "sha256:a52836da81a22dff932709c3971f9369a6d217561fdd70c2839551c2c85a57cc",
+   "text_lines": 37,
+   "title": "Do Not Sell/Right to Opt-out | Spy Dialer",
+   "url": "https://www.spydialer.com/optout",
    "vendors": []
+  },
+  "phonedetective-com": {
+   "last_changed": "2026-12-02",
+   "state": "bot-blocked",
+   "status": 403,
+   "url": "https://www.beenverified.com/app/optout/search"
   },
   "phoneregistry-com": {
    "last_changed": "2026-11-04",
@@ -4843,6 +6113,35 @@
    "status": 404,
    "url": "https://pipl.com/legal/privacy/"
   },
+  "porchgroupmedia-com": {
+   "captcha": false,
+   "fields": [
+    "Email:text",
+    "address_1:text",
+    "city:text",
+    "first_name:text",
+    "last_name:text",
+    "middle_init:text",
+    "phone:text",
+    "sign_date:text",
+    "state:select",
+    "who:radio",
+    "who:radio",
+    "who:radio",
+    "zip_code:text"
+   ],
+   "final_url": "https://optout.porchgroupmedia.com/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:5df937db4b36776ad4b6e4958cf44f2bec7dccbbe6ca34f82fa127eba2e75890",
+   "text_lines": 81,
+   "title": "Register OptoutOptOut Insert Form",
+   "url": "https://optout.porchgroupmedia.com/",
+   "vendors": []
+  },
   "postie-com": {
    "captcha": true,
    "fields": [
@@ -4855,9 +6154,6 @@
     "zip:text"
    ],
    "final_url": "https://optout.postie.com/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -4888,6 +6184,70 @@
    "url": "https://www.privateeye.com/removal",
    "vendors": []
   },
+  "privaterecords-net": {
+   "captcha": false,
+   "fields": [
+    "agent_authorization:file",
+    "contact_email:email",
+    "is_agent:checkbox",
+    "optout_email:email",
+    "optout_phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "subject_city:text",
+    "subject_dob_day:select",
+    "subject_dob_month:select",
+    "subject_dob_year:select",
+    "subject_first:text",
+    "subject_last:text",
+    "subject_middle:text",
+    "subject_state:select",
+    "subject_zip:text"
+   ],
+   "final_url": "https://www.privaterecords.net/api/helper/optOutLight/search",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:888567cab1f48423e6b533b86e2eadbf24f488537bb1b2c566fed0d24ce26664",
+   "text_lines": 72,
+   "title": "PrivateRecords",
+   "url": "https://www.privaterecords.net/api/helper/optOutLight/search",
+   "vendors": []
+  },
+  "privatereports-com": {
+   "captcha": false,
+   "fields": [
+    "agent_authorization:file",
+    "contact_email:email",
+    "is_agent:checkbox",
+    "optout_email:email",
+    "optout_phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "subject_city:text",
+    "subject_dob_day:select",
+    "subject_dob_month:select",
+    "subject_dob_year:select",
+    "subject_first:text",
+    "subject_last:text",
+    "subject_middle:text",
+    "subject_state:select",
+    "subject_zip:text"
+   ],
+   "final_url": "https://www.privatereports.com/api/helper/optOutLight/search",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:10c05c044cddcf5bb276312ac733b28c1d1185484fd5fed42e5318c13fbe7c00",
+   "text_lines": 72,
+   "title": "PrivateReports",
+   "url": "https://www.privatereports.com/api/helper/optOutLight/search",
+   "vendors": []
+  },
   "propertyradar-com": {
    "captcha": false,
    "fields": [],
@@ -4910,6 +6270,81 @@
    "state": "bot-blocked",
    "status": 403,
    "url": "https://www.yardi.com/about-us/privacy-statement-feedback/"
+  },
+  "publicdatacheck-com": {
+   "captcha": true,
+   "fields": [
+    "*:text",
+    "States:select",
+    "age:select",
+    "city:text",
+    "customerId:text",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "email:email",
+    "firstName:text",
+    "requestType:select",
+    "zip:text"
+   ],
+   "final_url": "https://www.publicdatacheck.com/help-center/privacy-requests",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:784647ac02da96f139db91d26ac09cae1e191684a9058cfe1eea3b58c5423ed5",
+   "text_lines": 172,
+   "title": "Personal Information Privacy Requests",
+   "url": "https://www.publicdatacheck.com/help-center/privacy-requests",
+   "vendors": []
+  },
+  "publicinfoservices-com": {
+   "captcha": true,
+   "fields": [
+    "*:text",
+    "States:select",
+    "age:select",
+    "city:text",
+    "customerId:text",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "email:email",
+    "firstName:text",
+    "requestType:select",
+    "zip:text"
+   ],
+   "final_url": "https://www.publicinfoservices.com/help-center/privacy-requests",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:79510dbfd77e5c413500e2ebd5f1ac64f66f2d5e91ed2ca9304937e72864d038",
+   "text_lines": 172,
+   "title": "Personal Information Privacy Requests",
+   "url": "https://www.publicinfoservices.com/help-center/privacy-requests",
+   "vendors": []
+  },
+  "publicrecord-com": {
+   "captcha": true,
+   "fields": [],
+   "final_url": "https://validate.perfdrive.com/?ssa=52127c06-0abf-47ff-bc9f-120cce0bff55&ssb=78873254696&ssc=https%3A%2F%2Fpublicrecord.com%2Fprivacy-policy%2F&ssi=f3d5eaa0-dqge-4fb1-836e-1dbbcc451ed2&ssk=botmanager_support@radware.com&ssm=19396841427857081106661020566071&ssn=76b3b13b663ccacc595c1ce0188d36272776b711ed95-6075-4948-aae415&sso=e0b563cc-178cfc516d87ae55c6226a4f036b4cc50c34d512ea8c861b&ssp=16117685171796149694179614965654460&ssq=95408819488617959528194886155210635593001&ssr=MTMwLjEzMS40Ny42NQ==&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/128.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiNzExZWQ5NS02MDc1LTQ5NDgtYTNjYy0xNzhjZmM1MTZkODcxLTE3OTYxOTQ4ODYzNDgwLTAwM2ZhMzg1MjU5M2ZkMjEyMDcxMCIsInV6bXgiOiI3ZmMwMDBmMTVkMTgwYS02YTM4LTQwYWQtYWExYi0yY2IxNmY0ZjFlNmYxLTE3OTYxOTQ4ODYzNDcwLTAxMGY4MzBmNWY5Y2VmY2U0ZWQxMCIsInJkIjoicHVibGljcmVjb3JkLmNvbSJ9",
+   "flags": [
+    "page loads a CAPTCHA but entry says captcha: false",
+    "opt-out URL now lands on another site: validate.perfdrive.com"
+   ],
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": true,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:0027d1dab79c4909f2c398b5c6780b9449ea023f49729677f70dc2f61ffb195c",
+   "text_lines": 12,
+   "title": "Radware Captcha Page",
+   "url": "https://publicrecord.com/privacy-policy/",
+   "vendors": []
   },
   "publicrecords-com": {
    "last_changed": "2026-10-14",
@@ -4995,6 +6430,21 @@
    "url": "https://radaris.com/control-privacy",
    "vendors": []
   },
+  "rampedup-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://basic.rampedup.io/app/donotsell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:f52933ef7e06855f60c1986055e223dc36429cb498962aa527904152d679242e",
+   "text_lines": 1,
+   "title": "RampedUp.io",
+   "url": "https://basic.rampedup.io/app/donotsell",
+   "vendors": []
+  },
   "rd-com": {
    "captcha": false,
    "fields": [
@@ -5013,6 +6463,33 @@
    "vendors": [
     "ketch"
    ]
+  },
+  "realeflow-com": {
+   "captcha": false,
+   "fields": [
+    "city:text",
+    "email:email",
+    "first_name:text",
+    "last_name:text",
+    "phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "state:select",
+    "street_address:text",
+    "website:text",
+    "zip_code:text"
+   ],
+   "final_url": "https://data-removal.realeflow.com/submit",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:9ae0cca264f299727c23b6ef6947df5fa99a882f99dd5866558abc0079191525",
+   "text_lines": 92,
+   "title": "Privacy Rights Request - Realeflow",
+   "url": "https://data-removal.realeflow.com/submit",
+   "vendors": []
   },
   "realsourcedata-com": {
    "captcha": false,
@@ -5052,6 +6529,21 @@
     "trustarc"
    ]
   },
+  "redidata-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.redidata.com/privacy-policy/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 307,
+   "text_hash": "sha256:7643b16f7602b15ef1bdb6aefe02768647b52f3e08dbcc6c6f81462941d09693",
+   "text_lines": 1,
+   "title": "You are being redirected...",
+   "url": "https://www.redidata.com/privacy-policy/",
+   "vendors": []
+  },
   "refinitiv-com": {
    "captcha": false,
    "fields": [],
@@ -5083,6 +6575,12 @@
    "title": "This Domain Has Been Transferred by Court Order — Rehold.com",
    "url": "https://rehold.com/",
    "vendors": []
+  },
+  "reklaimyours-com": {
+   "last_changed": "2026-12-02",
+   "state": "unreachable",
+   "status": 0,
+   "url": "https://reklaimyou.com/do-not-sell"
   },
   "remodeling-com": {
    "captcha": false,
@@ -5165,6 +6663,26 @@
    "url": "https://legal.epsilon.com/dsr",
    "vendors": []
   },
+  "retention-com": {
+   "captcha": true,
+   "fields": [
+    "authorized-agent-email:text",
+    "authorized_agent:checkbox",
+    "optout-email:text",
+    "optout-zipcode:text"
+   ],
+   "final_url": "https://app.retention.com/optout/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ba4ce53d0535ca5adbc3861349cfa08b7f0d4b2db672fc41d17cc87aa5177fbf",
+   "text_lines": 6,
+   "title": "Retention.com",
+   "url": "https://app.retention.com/optout/",
+   "vendors": []
+  },
   "reunion-com": {
    "last_changed": "2026-10-14",
    "state": "bot-blocked",
@@ -5226,12 +6744,12 @@
     "page loads a CAPTCHA but entry says captcha: false"
    ],
    "home_redirect": false,
-   "last_changed": "2026-11-02",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:2a050a5bb0c689bde06ddf5843911527e4c9e1b2901f5ab8535531f380664c6b",
-   "text_lines": 77,
+   "text_hash": "sha256:7c347721337965139ffcc9c77f366556fdeebf63280f6a80f67101a415a86a85",
+   "text_lines": 78,
    "title": "Privacy Policy | Data Protection | RGR MarketingPrivacy Policy | Data Protection | RGR Marketing",
    "url": "https://www.rgrmarketing.com/privacy-policy/",
    "vendors": [
@@ -5285,9 +6803,6 @@
     "res_address:checkbox"
    ],
    "final_url": "https://consumer.risk.lexisnexis.com/request",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -5344,6 +6859,21 @@
    "url": "https://consumer.risk.lexisnexis.com/opt",
    "vendors": []
   },
+  "salesintel-io": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://salesintel.io/opt-out/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:9c095a1cab87952b2d5f5a76847b872137fb2f2f4f5f78401ed48dd4c04dcac7",
+   "text_lines": 85,
+   "title": "Opt Out - SalesIntel",
+   "url": "https://salesintel.io/opt-out/",
+   "vendors": []
+  },
   "salutarydata-com": {
    "captcha": false,
    "fields": [
@@ -5360,6 +6890,23 @@
    "title": "Privacy Opt-Out and Disclosure Form - Salutary Data",
    "url": "https://salutarydata.com/privacy-opt-out-and-disclosure-form/",
    "vendors": []
+  },
+  "samba-tv": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://samba.com/privacy-center/notice-of-right-to-opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:37c4947b7936ebbedf5dbed6895ed6d0f008d5343b3be17cc0f1a2b5c2beb972",
+   "text_lines": 127,
+   "title": "Samba",
+   "url": "https://samba.com/privacy-center/notice-of-right-to-opt-out",
+   "vendors": [
+    "onetrust"
+   ]
   },
   "sbfe-org": {
    "captcha": false,
@@ -5432,25 +6979,67 @@
    "url": "https://www.searchpeoplefree.com/opt-out",
    "vendors": []
   },
+  "searchpublicrecords-com": {
+   "captcha": true,
+   "fields": [
+    "*:text",
+    "States:select",
+    "age:select",
+    "city:text",
+    "customerId:text",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "customerStatus:radio",
+    "email:email",
+    "firstName:text",
+    "requestType:select",
+    "zip:text"
+   ],
+   "final_url": "https://www.searchpublicrecords.com/help-center/privacy-requests",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:399c36729d783615d8b3751912500e1e4907761ca8343faff382a86a556c01bb",
+   "text_lines": 172,
+   "title": "Personal Information Privacy Requests",
+   "url": "https://www.searchpublicrecords.com/help-center/privacy-requests",
+   "vendors": []
+  },
   "searchquarry-com": {
    "captcha": false,
    "fields": [
     "q:text"
    ],
-   "final_url": "https://www.searchquarry.com:443/privacy-choices/",
-   "flags": [
-    "opt-out URL now lands on another site: searchquarry.com"
-   ],
+   "final_url": "https://www.searchquarry.com/privacy-choices/",
    "home_redirect": false,
-   "last_changed": "2026-11-07",
-   "offsite": true,
+   "last_changed": "2026-12-02",
+   "offsite": false,
    "state": "live",
    "status": 200,
    "text_hash": "sha256:57acf5256261aa020809bce1ec3196903bfb5cc6af6586baee9b4ea3d14642d4",
    "text_lines": 40,
    "title": "Your Privacy Choices - SearchQuarry.comTwitter-color",
-   "url": "https://members.searchquarry.com/opt-out",
+   "url": "https://www.searchquarry.com/privacy-choices/",
    "vendors": []
+  },
+  "seekout-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.seekout.com/privacy/choices/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:661a9ffaed7f2fbf301fb203d9e3ef59b3e3d418605fa98af6887c55b12ba04b",
+   "text_lines": 6,
+   "title": "Your Privacy Choices | SeekOut",
+   "url": "https://www.seekout.com/privacy/choices",
+   "vendors": [
+    "osano"
+   ]
   },
   "semcasting-com": {
    "captcha": false,
@@ -5467,20 +7056,65 @@
    "url": "https://privacychoice.com/",
    "vendors": []
   },
+  "senioroi-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://senioroi.com/privacy-request/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:292c1ac2a8a9126f1993572dd9daff3d5b9c55fa3e2319cbdbca00b22aea9eaa",
+   "text_lines": 22,
+   "title": "Submit a Privacy Rights Request | SenioROI",
+   "url": "https://senioroi.com/privacy-request/",
+   "vendors": []
+  },
   "sentilink-com": {
    "captcha": false,
    "fields": [],
    "final_url": "https://www.sentilink.com/privacy-policy",
    "home_redirect": false,
-   "last_changed": "2026-11-19",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:f389488fc49f917c3654d3bc5a7858b6f307ddfa3bddb9225f70c1ab3aa24571",
+   "text_hash": "sha256:1e304fcdc0dbfb2661d4c4626e29e921d3531830dbf6214623c5f032602c6c8f",
    "text_lines": 202,
    "title": "Privacy Policy | SentiLink",
    "url": "https://www.sentilink.com/privacy-policy",
    "vendors": []
+  },
+  "sg360-com": {
+   "captcha": false,
+   "fields": [
+    "cookie-category-essential:checkbox",
+    "input_11.3:text",
+    "input_11.6:text",
+    "input_13.1:text",
+    "input_13.2:text",
+    "input_13.3:text",
+    "input_13.4:text",
+    "input_13.5:text",
+    "input_13.6:select",
+    "s:text",
+    "show-menu:checkbox",
+    "wpconsent_cookie[]:checkbox"
+   ],
+   "final_url": "https://sg360.com/do-not-sell-my-info/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ffcd8ebf1003ce8b6ac1944212a7e64994b520d5893d9a245a4032f72db721a5",
+   "text_lines": 303,
+   "title": "Do Not Sell My Info - Direct Mail | sg360° | Direct Marketing",
+   "url": "https://sg360.com/do-not-sell-my-info/",
+   "vendors": [
+    "trustarc"
+   ]
   },
   "sharethis-com": {
    "captcha": true,
@@ -5492,9 +7126,6 @@
     "type-of-request:radio"
    ],
    "final_url": "https://sharethis.com/data-subject-privacy-request/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-13",
    "offsite": false,
@@ -5507,6 +7138,21 @@
    "vendors": [
     "osano"
    ]
+  },
+  "sheerid-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.sheerid.com/global-privacy-policy/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:2316eec9649e430a8ee56de75bb838d46f9bdfebacc0c96cba88dd3d9efbf0d7",
+   "text_lines": 424,
+   "title": "Global Privacy Policy - SheerID",
+   "url": "https://www.sheerid.com/global-privacy-policy/",
+   "vendors": []
   },
   "simiocloud-com": {
    "captcha": true,
@@ -5620,22 +7266,66 @@
    "url": "https://www.smartbackgroundchecks.com/optout",
    "vendors": []
   },
+  "smartmove-us": {
+   "captcha": false,
+   "fields": [
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "headerMain:checkbox"
+   ],
+   "final_url": "https://www.smartmove.us/company/california-privacy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:f0dbcadda9dd4a145b190f8ef4655e5e11b41dab906628bf20686e08549facda",
+   "text_lines": 147,
+   "title": "California Privacy Notice of Collection",
+   "url": "https://www.smartmove.us/company/california-privacy",
+   "vendors": []
+  },
   "snoopstation-com": {
    "captcha": false,
    "fields": [],
    "final_url": "https://suppression.peopleconnect.us/",
-   "flags": [
-    "opt-out URL now lands on another site: suppression.peopleconnect.us"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
    "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
-   "url": "https://www.intelius.com/opt-out/",
+   "url": "https://suppression.peopleconnect.us/",
+   "vendors": []
+  },
+  "snov-io": {
+   "captcha": true,
+   "fields": [
+    "*:checkbox",
+    "*:email",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "*:text",
+    "otpInput:text"
+   ],
+   "final_url": "https://snov.io/do-not-sell-my-personal-information",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:45fa2b80670cb080c3013e3fe0cea07b4ccd625356bbf58c7c8da793abc31862",
+   "text_lines": 30,
+   "title": "Do Not Sell My Personal Information | Snov.io",
+   "url": "https://snov.io/do-not-sell-my-personal-information",
    "vendors": []
   },
   "socialcatfish-com": {
@@ -5678,9 +7368,6 @@
     "zip:text"
    ],
    "final_url": "https://socialcatfish.com/opt-out/?id=request_optout",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
@@ -5808,14 +7495,14 @@
    ],
    "final_url": "https://www.spydialer.com/optout",
    "home_redirect": false,
-   "last_changed": "2026-11-03",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
    "text_hash": "sha256:a52836da81a22dff932709c3971f9369a6d217561fdd70c2839551c2c85a57cc",
    "text_lines": 37,
    "title": "Do Not Sell/Right to Opt-out | Spy Dialer",
-   "url": "https://www.spydialer.com/optout.aspx",
+   "url": "https://www.spydialer.com/optout",
    "vendors": []
   },
   "spyfly-com": {
@@ -5892,6 +7579,27 @@
    "url": "https://www.suarez.com/privacy-policy/",
    "vendors": []
   },
+  "swoop-com": {
+   "captcha": false,
+   "fields": [
+    "ak_hp_textarea:textarea",
+    "input_1:email",
+    "swps:search"
+   ],
+   "final_url": "https://swoop.com/your-privacy-choices/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ef0bec20479ad4c94704a86e125e348bbc5d643b08f31ed38d58152cce7e6d39",
+   "text_lines": 43,
+   "title": "Your Privacy Choices - Swoop",
+   "url": "https://swoop.com/your-privacy-choices/",
+   "vendors": [
+    "osano"
+   ]
+  },
   "swordfish-ai": {
    "captcha": false,
    "fields": [
@@ -5938,6 +7646,25 @@
    "text_lines": 11,
    "title": "Do Not Sell My Info",
    "url": "https://sync.me/do-not-sell/",
+   "vendors": []
+  },
+  "t-mobile-com": {
+   "captcha": false,
+   "fields": [
+    "adId:text",
+    "deviceType:radio",
+    "deviceType:radio"
+   ],
+   "final_url": "https://www.t-mobile.com/advertising-solutions/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:7c5be5f311cca53820708317400c74bd63e30c6fca35f527dc1628c49f4163dd",
+   "text_lines": 52,
+   "title": "Mobile Advertising ID Opt Out | T-MOBILE ADVERTISING SOLUTIONS",
+   "url": "https://www.t-mobile.com/advertising-solutions/opt-out",
    "vendors": []
   },
   "taboola-com": {
@@ -6056,19 +7783,31 @@
   "thedatagroup-com": {
    "captcha": true,
    "fields": [],
-   "final_url": "https://thedatagroup.com/privacy/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
+   "final_url": "https://thedatagroup.com/privacy/consumer-optout-request-form/",
    "home_redirect": false,
-   "last_changed": "2026-11-18",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
-   "text_hash": "sha256:1aa2ee917d09c2fb5343ab6a15d961753ded1118eeae91f00516a3fc76eff100",
-   "text_lines": 415,
-   "title": "Privacy Policy | The Data Group",
-   "url": "https://thedatagroup.com/privacy/",
+   "text_hash": "sha256:299cd0cc03c2fc74d5af8ccd2a1b0f399f6f7ebe37fb720cc5151e0ee51229e4",
+   "text_lines": 35,
+   "title": "Consumer Opt-Out Request Form - The Data Group",
+   "url": "https://thedatagroup.com/privacy/consumer-optout-request-form/",
+   "vendors": []
+  },
+  "theorg-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://theorg.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:8037dbf08d12e7f837489d68909c691fa0728809bc8f4fbf40d9198769d40ecc",
+   "text_lines": 5,
+   "title": "Opt-out | The Org",
+   "url": "https://theorg.com/opt-out",
    "vendors": []
   },
   "therooftop-io": {
@@ -6092,6 +7831,21 @@
    "text_lines": 75,
    "title": "Data Privacy Request | Rooftop Media",
    "url": "https://www.rooftopmedia.ai/data-privacy.html",
+   "vendors": []
+  },
+  "theswarm-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.theswarm.com/privacy",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ce2fd7f3bf413c35bbc8bb070a75b9705e88677ad23ecc4a728078896c730f35",
+   "text_lines": 472,
+   "title": "Privacy Policy - The Swarm",
+   "url": "https://www.theswarm.com/privacy",
    "vendors": []
   },
   "thomsonreuters-com": {
@@ -6144,18 +7898,69 @@
    "url": "https://www.traackr.com/data-opt-out",
    "vendors": []
   },
+  "tracerfy-com": {
+   "captcha": true,
+   "fields": [
+    "optout-address:text",
+    "optout-city:text",
+    "optout-email:email",
+    "optout-first_name:text",
+    "optout-last_name:text",
+    "optout-phone:tel",
+    "optout-state:select",
+    "optout-zip_code:text",
+    "request-address:text",
+    "request-city:text",
+    "request-details:textarea",
+    "request-email:email",
+    "request-first_name:text",
+    "request-last_name:text",
+    "request-phone:tel",
+    "request-prior_request:text",
+    "request-request_type:select",
+    "request-requester_role:select",
+    "request-state:select",
+    "request-state_of_residence:select",
+    "request-zip_code:text"
+   ],
+   "final_url": "https://www.tracerfy.com/privacy-choices",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:cabae299e4afccacefebfa0e04f91890dff77d9e2a33516e8b5b80058de5fd51",
+   "text_lines": 216,
+   "title": "Your Privacy Choices | Tracerfy",
+   "url": "https://www.tracerfy.com/privacy-choices",
+   "vendors": []
+  },
   "transunion-com": {
    "last_changed": "2026-10-14",
    "state": "bot-blocked",
    "status": 403,
    "url": "https://www.transunion.com/consumerprivacy"
   },
+  "trestleiq-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://portal.trestleiq.com/do-not-sell",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:4cd807bebce2d5d294cde6766bf7385a1e3a66e06cfd24a8cef517f52520925d",
+   "text_lines": 1,
+   "title": "Trestle Developer Portal",
+   "url": "https://portal.trestleiq.com/do-not-sell",
+   "vendors": []
+  },
   "truedata-co": {
-   "last_changed": "2026-10-14",
-   "misses": 8,
+   "last_changed": "2026-12-02",
    "state": "broken",
    "status": 404,
-   "url": "https://info-prod.truedata.co/opt-out-request"
+   "url": "https://truedata.co/assets/TrueData-Advertising-Privacy-Policy.pdf"
   },
   "trueinfluence-com": {
    "captcha": false,
@@ -6187,22 +7992,25 @@
    "status": 403,
    "url": "https://truepeoplesearch.net/remove-my-info"
   },
+  "truthed-com": {
+   "last_changed": "2026-12-02",
+   "state": "bot-blocked",
+   "status": 403,
+   "url": "https://www.truthed.com/optout"
+  },
   "truthfinder-com": {
    "captcha": false,
    "fields": [],
    "final_url": "https://suppression.peopleconnect.us/",
-   "flags": [
-    "opt-out URL now lands on another site: suppression.peopleconnect.us"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
    "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
-   "url": "https://www.truthfinder.com/opt-out/",
+   "url": "https://suppression.peopleconnect.us/",
    "vendors": []
   },
   "ufind-name": {
@@ -6240,6 +8048,39 @@
    "url": "https://unity.com/legal/do-not-sell-my-personal-information",
    "vendors": []
   },
+  "upcell-io": {
+   "captcha": false,
+   "fields": [
+    "First Name:text",
+    "Last Name:text",
+    "Request Type:select",
+    "comments:text",
+    "company:text",
+    "description:text",
+    "details:text",
+    "email:email",
+    "feedback:text",
+    "framer-noscript:input",
+    "message:text",
+    "notes:text",
+    "phone number:tel",
+    "remarks:text",
+    "subject:text",
+    "title:text",
+    "website:text"
+   ],
+   "final_url": "https://www.upcell.io/data-claim",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:d25a3ef35584779459ba3675544ccf2538257ee1a75fa4184742747cc3e69535",
+   "text_lines": 14,
+   "title": "Data Rights & Removal Request | upcell",
+   "url": "https://www.upcell.io/data-claim",
+   "vendors": []
+  },
   "uplead-com": {
    "captcha": true,
    "fields": [
@@ -6255,9 +8096,6 @@
     "uph-resources:checkbox"
    ],
    "final_url": "https://www.uplead.com/opt-out/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
    "last_changed": "2026-11-24",
    "offsite": false,
@@ -6267,6 +8105,21 @@
    "text_lines": 25,
    "title": "Opt-out - UpLead",
    "url": "https://www.uplead.com/opt-out/",
+   "vendors": []
+  },
+  "urban-vpn-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.urban-vpn.com/about-us/privacy/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:d46796112ca61e87f983f0a49569f5326b7edfae43c7e66500a29761c546aba0",
+   "text_lines": 244,
+   "title": "Privacy Policy | Urban VPN",
+   "url": "https://www.urban-vpn.com/about-us/privacy",
    "vendors": []
   },
   "usa-people-search-com": {
@@ -6345,18 +8198,15 @@
    "captcha": false,
    "fields": [],
    "final_url": "https://suppression.peopleconnect.us/",
-   "flags": [
-    "opt-out URL now lands on another site: suppression.peopleconnect.us"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
    "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
-   "url": "https://www.intelius.com/opt-out",
+   "url": "https://suppression.peopleconnect.us/",
    "vendors": []
   },
   "v12data-com": {
@@ -6443,6 +8293,23 @@
    "url": "https://vdx.tv/policies/privacy#opting-out",
    "vendors": []
   },
+  "vector-co": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacy.vector.co/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:484ea6151023dc06c56a47bfaec5b02740ee93bfbf9933185b0bea238dff7644",
+   "text_lines": 1,
+   "title": "Privacy Request Center | DataGrail",
+   "url": "https://privacy.vector.co/",
+   "vendors": [
+    "datagrail"
+   ]
+  },
   "veeva-com": {
    "captcha": false,
    "fields": [
@@ -6500,9 +8367,8 @@
    "home_redirect": false,
    "last_changed": "2026-10-14",
    "offsite": false,
-   "pending": "bot-blocked",
-   "state": "live",
-   "status": 200,
+   "state": "bot-blocked",
+   "status": 403,
    "text_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "text_lines": 0,
    "title": "",
@@ -6558,6 +8424,23 @@
     "ketch"
    ]
   },
+  "vizio-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://privacyportal-cdn.onetrust.com/dsarwebform/41aebd10-58ee-4c98-9dd5-aa66c9be664a/0099df9c-c0aa-4bf7-bd5f-7f4ff46768f6.html",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:75c5e5aa664a1b403569fd0078f621b4cd4f34989775b20996e0ae6884cdbcd9",
+   "text_lines": 1,
+   "title": "Privacy Web Form",
+   "url": "https://privacyportal-cdn.onetrust.com/dsarwebform/41aebd10-58ee-4c98-9dd5-aa66c9be664a/0099df9c-c0aa-4bf7-bd5f-7f4ff46768f6.html",
+   "vendors": [
+    "onetrust"
+   ]
+  },
   "wealthengine-com": {
    "captcha": false,
    "fields": [],
@@ -6573,10 +8456,25 @@
    "url": "https://altrata.com/privacy-policy/",
    "vendors": []
   },
+  "wealthfeed-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://portal.wealthfeed.com/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text_lines": 0,
+   "title": "",
+   "url": "https://portal.wealthfeed.com/opt-out",
+   "vendors": []
+  },
   "webbula-com": {
    "captcha": true,
    "fields": [
-    "hcap_hp_i4SrsxGToMFM:text",
+    "hcap_hp_3RhW3Dpu84HF:text",
     "input_1:text",
     "input_22:text",
     "input_3:text",
@@ -6592,18 +8490,47 @@
     "input_9.1:checkbox"
    ],
    "final_url": "https://webbula.com/opt-out-request/",
-   "flags": [
-    "page loads a CAPTCHA but entry says captcha: false"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-11-30",
+   "last_changed": "2026-12-02",
    "offsite": false,
    "state": "live",
    "status": 200,
    "text_hash": "sha256:c51ba7b899bacdd057d2c21472f009c60d516c158db6db855ce32a4748502534",
    "text_lines": 284,
    "title": "Opt-Out Request - Webbula",
-   "url": "https://webbula.com/opt-out-request-d/",
+   "url": "https://webbula.com/opt-out-request/",
+   "vendors": []
+  },
+  "weinform-org": {
+   "captcha": false,
+   "fields": [
+    "agent_authorization:file",
+    "contact_email:email",
+    "is_agent:checkbox",
+    "optout_email:email",
+    "optout_phone:tel",
+    "request_type:radio",
+    "request_type:radio",
+    "subject_city:text",
+    "subject_dob_day:select",
+    "subject_dob_month:select",
+    "subject_dob_year:select",
+    "subject_first:text",
+    "subject_last:text",
+    "subject_middle:text",
+    "subject_state:select",
+    "subject_zip:text"
+   ],
+   "final_url": "https://www.weinform.org/api/helper/optOutLight/search",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:fdca145841d4f5856668b59aab809be197a07cdbaacfa911ec474d7c95d9956f",
+   "text_lines": 72,
+   "title": "WeInform",
+   "url": "https://www.weinform.org/api/helper/optOutLight/search",
    "vendors": []
   },
   "whitepages-com": {
@@ -6658,6 +8585,21 @@
     "onetrust",
     "osano"
    ]
+  },
+  "windfall-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.windfall.com/your-privacy-choices",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:7221bc591e2a35e557c4e924afe1affe3ef6ae3fffbb44a55560c4602cac8331",
+   "text_lines": 40,
+   "title": "Your Privacy Choices | Windfall",
+   "url": "https://www.windfall.com/your-privacy-choices",
+   "vendors": []
   },
   "windfalldata-com": {
    "captcha": false,
@@ -6760,22 +8702,55 @@
    "url": "https://www.xome.com/pages/privacy-policy",
    "vendors": []
   },
+  "yobi-ai": {
+   "captcha": false,
+   "fields": [
+    "address:text",
+    "city:text",
+    "country:text",
+    "date_of_birth__do_not_sell_:date",
+    "email:email",
+    "firstname:text",
+    "i_am_submitting_on_behalf_of:radio",
+    "i_am_submitting_on_behalf_of:radio",
+    "i_am_submitting_on_behalf_of:radio",
+    "lastname:text",
+    "message:textarea",
+    "phone:tel",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "select_the_right_s__you_want_to_exercise_:checkbox",
+    "state:text",
+    "zip:text"
+   ],
+   "final_url": "https://www.yobi.ai/opt-out",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:153ad7cbb66738ee516041ccf438d48fd66fb2851c6b7987b85f3cfe1cba96ba",
+   "text_lines": 27,
+   "title": "Yobi | Do Not Sell or Share My Personal Information",
+   "url": "https://www.yobi.ai/opt-out",
+   "vendors": []
+  },
   "zabasearch-com": {
    "captcha": false,
    "fields": [],
    "final_url": "https://suppression.peopleconnect.us/",
-   "flags": [
-    "opt-out URL now lands on another site: suppression.peopleconnect.us"
-   ],
    "home_redirect": false,
-   "last_changed": "2026-10-14",
-   "offsite": true,
-   "state": "bot-blocked",
-   "status": 403,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
    "text_hash": "sha256:9433b2ccf1c9c26934497cba652fda835cad2d4f0912d389a7d45cabc46ade12",
    "text_lines": 1,
    "title": "PeopleConnect - Suppression Center",
-   "url": "https://www.intelius.com/opt-out",
+   "url": "https://suppression.peopleconnect.us/",
    "vendors": []
   },
   "zeotap-com": {
@@ -6792,6 +8767,23 @@
    "title": "Your Data Protection Rights Portal",
    "url": "https://privacy.zeotap.com/optout/authentication",
    "vendors": []
+  },
+  "zetaglobal-com": {
+   "captcha": false,
+   "fields": [],
+   "final_url": "https://www.zetaglobal.com/privacy-choices/",
+   "home_redirect": false,
+   "last_changed": "2026-12-02",
+   "offsite": false,
+   "state": "live",
+   "status": 200,
+   "text_hash": "sha256:ce4a23d5bc2cb670b5286e592bfedb7a82cc76e51d77e74ef0d98809969935f9",
+   "text_lines": 14,
+   "title": "Your Privacy Choices: Opt Out of Data Sharing - Zeta Global",
+   "url": "https://zetaglobal.com/privacy-choices/",
+   "vendors": [
+    "onetrust"
+   ]
   },
   "zoominfo-com": {
    "last_changed": "2026-10-14",

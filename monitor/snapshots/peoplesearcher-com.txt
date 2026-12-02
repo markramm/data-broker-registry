@@ -1,0 +1,72 @@
+PeopleSearcher
+Privacy Requests
+Two different things you can do here. Pick the one you want — they work differently, and only one of them takes a record off the site.
+What would you like to do?
+Your Privacy Choices Stop us selling or sharing your information, and limit how we use sensitive personal information. Takes effect straight away — no account, no identity check, nothing to confirm afterwards. This does not remove a listing.
+Remove My Information Stops results for a person being returned — from new searches, from reports our members already have, and from matching records we take in later. Needs enough detail to identify the right person, and one confirmation click.
+Your Privacy Choices
+Press submit and we will stop disclosing your information to third parties for their own purposes, including advertising partners and referral affiliates, and will use sensitive personal information only for the limited purposes the law permits. We'll still use your information to run this site and to provide what you ask for.
+Tell us who to record it for
+Give an email address or a phone number — either one is enough. That is what your choice is recorded against, so it applies on your other devices and to any account you have with us. We don't ask you to prove it is yours.
+Email
+Phone
+10 digits, digits only — leave out the leading 1.
+Please fill in one of the two.
+The person in the listing
+We use these to stop results for this person being returned. We keep them on file for that purpose — we have to, in order to keep the records suppressed — and we use them for nothing else. They are never sold or shared.
+First name *
+M.I.
+Last name *
+Without a suffix such as Jr., Sr. or III.
+Birth month *
+Select
+Day *
+Select
+Year *
+Select
+City *
+ZIP code *
+State *
+Select
+* required
+Confirming your request
+We'll email a confirmation link to this address, and we don't remove anything until that link is clicked. It doesn't have to be the address of the person in the listing — if you're submitting on someone else's behalf, use your own.
+Email address *
+I'm submitting this on behalf of the person in the listing
+We ask for the consumer's signed permission before acting on a removal request submitted by someone else.
+Signed authorization (PDF) *
+PDF, up to 10 MB, required to submit on someone else's behalf. Used only to confirm you're authorized to act for this person, and stored encrypted.
+* required
+Submit
+What happens next
+Your choice is recorded the moment you submit. We apply it everywhere else within 15 business days. You'll see a confirmation on the next screen — there's nothing else to do, and we won't email you a link to click.
+What happens next
+We log your request the moment you press submit, and that's the date the deadlines below run from. We'll email a confirmation link to the address you gave. Nothing is removed until that link is clicked. Once it is, we stop returning results for that person — from new searches, from reports our members already have access to, and from any matching records we take in later. We can't recall a copy someone already downloaded.
+We acknowledge requests within 10 business days and complete them within 45 calendar days.
+If you would rather not use this page, or the link never reaches you, call (833) 634-0750 and we'll complete the request with you.
+Browser privacy signals
+If your browser or an extension sends a Global Privacy Control signal, we treat it as a request not to sell or share your personal information and apply it automatically. You don't need to use this page as well, though you can.
+How we use what you enter
+Anything you enter here is used only to process this request. It's never added to our listings, and is never sold or shared.
+Authorized agents
+An authorized agent can submit either request on this page, or by phone on (833) 634-0750. For Your Privacy Choices we ask for nothing extra. For Remove My Information we ask for the consumer's signed permission, which you attach when you submit.An authorized agent can submit either request on this page. For Your Privacy Choices we ask for nothing extra. For Remove My Information we ask for the consumer's signed permission, which you attach when you submit.
+No penalty for using your rights
+We won't deny you service, charge you a different price, or give you a lower quality of service because you made a request on this page.
+Questions? Call (833) 634-0750.
+Your request is recorded
+We've recorded your request not to sell or share your personal information, and to limit how we use sensitive personal information. There is nothing else for you to do — we won't email you a link to click.
+We apply it across our systems within 15 business days. This does not remove a listing. To have a record taken off the site, use Remove My Information.
+Check your email
+Your request is logged, and today's date is when our deadlines start. We've emailed a confirmation link to the address you gave. Nothing is removed until that link is clicked.
+We acknowledge requests within 10 business days and complete them within 45 calendar days.
+We've received your signed authorization.
+Already removed
+We already have a confirmed removal request for that person, so there is nothing further to do. Results for them are not returned.
+Removal confirmed
+Thank you — your removal request is confirmed. We stop returning results for that person, including from reports our members already have access to and from matching records we take in later.
+We can't recall a copy someone already downloaded.
+You had already confirmed this request on . Clicking the link again changes nothing.
+If you would rather not use this page, call (833) 634-0750 and we'll complete your request with you.
+You will be redirected to the previous page in seconds. Go back now
+(833) 634-0750
+Required input is missing. Some input values are incorrect. Please give an email address or a phone number so we know whose choice to record. Please check the email address and try again. Please check the phone number and try again. The signed authorization must be a PDF. The signed authorization must be {size}MB or smaller. The signed authorization could not be read. Please attach a single PDF. Please attach the signed authorization (PDF) to submit on someone else's behalf. Your request failed. Please try again later. This confirmation link is not valid. Please submit the request again. We have not removed anything, and this decision does not stop you from asking us not to sell or share your personal information. You can do that here, and it asks for nothing: Your Privacy Choices. Error Failed Please fill in one of the two. Please check the email address. Please give a 10 digit phone number.

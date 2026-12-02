@@ -1,0 +1,43 @@
+Your Privacy Choices - Swoop
+Your Privacy Choices
+We are committed to providing consumers, caregivers, and healthcare professionals (“HCPs”) with access to relevant and timely information, messaging, and knowledge to improve their healthcare journey. Our products and services (the “Swoop Services”) enable healthcare and life sciences companies and brands to analyze the characteristics of content in order to optimize and enhance their marketing and analytics investments relating to advertising and outreach.
+Publishers and advertisers can use this contextual intelligence to develop and display content on the Internet in the right locations at the right time, without using traditional models that rely on tracking users’ internet activity to specifically target them.
+We believe that health-related marketing and advertising should not involve a choice between responsible data and technology practices or effective marketing tools and strategies. In fact, we aim to do both, and we have designed and built our offerings with that in mind. Our privacy program is designed around trust, transparency, and respecting your rights in your personal information.
+Under some state privacy laws, residents may have the right to opt out of the “sale,” “sharing,” or use of their personal data for “targeted advertising.” As described in our privacy notice, we process personal information for various purposes including targeted advertising which may be deemed a “sale or share” of personal information.
+Your Privacy Rights
+If you are a consumer, healthcare provider, or caregiver and wish to opt out of the use of your personal information, you can click here or email [email protected]. For complete details, please review the Privacy Rights and Choices as well as the Additional Marketing and Advertising Choices section of our privacy notice. Please note that because we only maintain information about consumers in a de-identified format, we are unable to locate, identify and remove any individual from our database. By submitting your request to opt-out using the form below, your information will be securely transmitted to our third-party onboarders, who may have the information necessary to remove you from their dataset.
+Residents of California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Texas, Tennessee, Utah, Virginia, or any other state with an applicable privacy law have certain rights relating to the collection, use, disclosure, and other processing of their Personal Information. The exact scope of these rights may vary by state and depending on certain exceptions.
+For more information on our privacy practices, please see our Privacy Notice.
+Cookie Preferences
+You can opt out of our use of non-essential cookies by managing your settings HERE. We will honor Global Privacy Control (GPC) settings from your browser. To learn more about the GPC, visit the Global Privacy Control website.
+Opt-out choices are unique to each website or mobile application you are navigating as well as the device and browser being used.
+Additional ways to exercise your privacy rights:
+The online advertising ecosystem is a complex network comprised of many entities who may each play a role in processing your personal data. You may receive advertising online in different forms and across different media, including on web browsers, mobile apps, and TV streaming apps. The ads you see may be selected, delivered, and measured using different types of information, including your online activity; contextual factors like the type of website or app you are using, time of day, or your geographic location; your offline/in-store purchases; and other factors.
+The important thing to understand is that you have options for controlling how information about you is used for online advertising. Although not exhaustive, below are additional measures you might want to consider to maximize the reach of your privacy choices: Additionally, you can visit the following site hosted by the National Advertising Institute for helpful information regarding your privacy options: https://thenai.org/how-to-opt-out/
+Web browser
+Web browsers offer different privacy settings you can adjust to help control how websites you visit store, access, and use information about your browsing activity. This includes controlling how cookies are stored or accessed through your web browser. You can find more information on how web browser data and cookies are used to provide you with relevant ads and how to manage your privacy settings within the most commonly used web browsers here: https://thenai.org/how-to-opt-out/web-browser-privacy-settings/
+To help ensure your privacy choices are applied the way you expect, please keep the following in mind when performing a browser-based opt-out:
+Your opt-out applies only to the browser and device you are using.
+If you access our services from more than one browser, browser profile, or device, you will need to submit your opt-out preference on each.
+If you clear your cookies, you may need to reapply your opt-out settings.
+Web-browser opt-outs generally operate by placing a cookie on your browser indicating that you have opted-out. If the opt-out cookie is deleted (for example, if you actively delete your browser’s cookie cache or enable settings for automatic deletion anytime you close your browser), you may need to re-apply your preference. Alternatively, you could elect to enable a GPC signal on your browser. For more information on GPC signals, click here.
+Some browsers limit how opt-outs function.
+Some browsers, such as Apple Safari, use settings that block or automatically delete cookies. Because our web-based opt-out function relies on a cookie to remember your choice to opt-out, those browser behaviors may prevent the opt-out from working as expected.
+If you use one of these browsers, you can still express your choice by:
+Using a Global Privacy Control (GPC) Option
+Adjusting your browser setting to allow the opt-out cookie
+You will still see advertising, but it won’t be tailored to you.
+Opting out does not mean you will no longer receive ads. However, the ads you see may be less tailored or relevant.
+Previously collected data will be disassociated.
+Once you opt out, information previously linked to your browser for targeted advertising purposes will be disassociated from your device.
+Additional resources.
+You can find more information about browser-based advertising choices at:
+Network Advertising Initiative opt-out page: https://optout.networkadvertising.org/
+Digital Advertising Agency Opt-Out page: https://optout.aboutads.info/
+LiveRamp Opt-Out page: https://liveramp.com/privacy/my-privacy-choices/
+CTV & Streaming
+TV streaming devices, such as Roku or Apple TV, and internet-connected smart TVs (often referred to as connected televisions or “CTVs”), as well as platform-specific streaming services, such as Netflix, Disney+/Hulu, and others, use unique advertising identifiers and may collect information about the content you view and how you interact with applications or content on those devices. Many of these operating systems provide built-in settings that allow you to manage your privacy preferences and limit the use of this information for digital advertising.
+You can explore available privacy and advertising choices for a variety of connected devices by visiting the Network Advertising Initiative’s resource page for Internet-Connected TVs: www.networkadvertising.org/internet-connected-tv-choices.
+Mobile
+You can manage how your mobile device uses information for personalized advertising by adjusting your device’s built-in privacy and advertising settings. These settings vary by manufacturer and operating system, and Swoop does not have the ability to access or modify them.
+To learn how to use your device’s advertising preference controls, please refer to the instructions provided by your device or operating system. You can also find additional guidance on mobile advertising choices by visiting the Network Advertising Initiative’s Mobile Choice page: www.networkadvertising.org/mobile-choice.

@@ -1,0 +1,300 @@
+Datafy - Personal Data Rights Request
+It's finally here! A new way to measure attendance. Discover Tally
+Solutions
+Industries
+Pricing
+Resources
+Sign inGet a demo
+Personal Data Rights Request
+At Datafy, we value your preferences regarding your personal data and are dedicated to respecting your privacy rights. Our commitment extends beyond our clients to also include all visitors to our website, or any covered individual that is included within our analysis software and advertising technologies.
+If you reside in a state that grants specific protected data-related rights, you have the option to:
+Opt out of the sale or use of your personal data (e.g. targeted advertising)
+Request a report detailing whether we have collected your personal information over the past 12 months, and if yes, how that information has been used
+Right to correct inaccurate information
+Right to limit the use and disclosure of personal data
+Request deletion of personal data we may have collected from you, subject to legal exceptions
+To take one of the actions above, please complete the following form. The required fields are necessary to verify your identity and ensure the collected data pertains to you. Without sufficient verification, we will not be able to fulfill your request. Including the optional fields may increase our ability to verify your information, but is not required. Any information provided to us through this form will only be used to process your request in compliance with applicable privacy laws.
+To review the status of a previous request, please visit our Personal Data Rights Request Status page with the request ID.
+To review our annual CCPA/CPRA request metrics disclosure, please visit our CCPA Metrics Disclosure page.
+Contact Information
+* First Name
+* Last Name
+* Primary Email Address
+Add a secondary email address?
+* I am submitting this request for:
+Myself
+Another Individual
+* Country
+Select Country
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Anguilla
+Antigua and Barbuda
+Argentina
+Armenia
+Aruba
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia and Herzegovina
+Botswana
+Brazil
+Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Canada
+Cape Verde
+Cayman Islands
+Central African Republic
+Chad
+Chile
+China
+Christmas Island
+Cocos (Keeling) Islands
+Colombia
+Comoros
+Congo
+Cook Islands
+Costa Rica
+Cote D'Ivoire
+Croatia
+Cuba
+Cyprus
+Czech Republic
+Democratic Republic of the Congo
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Ethiopia
+Falkland Islands
+Faroe Islands
+Federated States of Micronesia
+Fiji
+Finland
+France
+French Guiana
+French Polynesia
+French Southern Territories
+Gabon
+Gambia
+Georgia
+Germany
+Ghana
+Gibraltar
+Great Britain (UK)
+Greece
+Greenland
+Grenada
+Guadeloupe
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Hong Kong
+Hungary
+Iceland
+India
+Indonesia
+Iran
+Iraq
+Ireland
+Israel
+Italy
+Jamaica
+Japan
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+North Korea
+South Korea
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+Macao
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Martinique
+Mauritania
+Mauritius
+Mayotte
+Mexico
+Moldova
+Monaco
+Mongolia
+Montserrat
+Morocco
+Mozambique
+Myanmar
+Namibia
+Nauru
+Nepal
+Netherlands
+Netherlands Antilles
+New Caledonia
+New Zealand
+Nicaragua
+Niger
+Nigeria
+Niue
+Norfolk Island
+Northern Mariana Islands
+Norway
+NULL
+Oman
+Pakistan
+Palau
+Palestinian Territory
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Pitcairn
+Poland
+Portugal
+Qatar
+Reunion
+Romania
+Russian Federation
+Rwanda
+S. Georgia and S. Sandwich Islands
+Saint Helena
+Saint Kitts and Nevis
+Saint Lucia
+Saint Pierre and Miquelon
+Saint Vincent and the Grenadines
+Samoa
+San Marino
+Sao Tome and Principe
+Saudi Arabia
+Senegal
+Seychelles
+Sierra Leone
+Singapore
+Slovakia
+Slovenia
+Solomon Islands
+Somalia
+South Africa
+Spain
+Sri Lanka
+Sudan
+Suriname
+Svalbard and Jan Mayen
+Swaziland
+Sweden
+Switzerland
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand
+Togo
+Tokelau
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkey
+Turkmenistan
+Turks and Caicos Islands
+Tuvalu
+Uganda
+Ukraine
+United Arab Emirates
+United States of America
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Virgin Islands (British)
+Virgin Islands (U.S.)
+Wallis and Futuna
+Western Sahara
+Yemen
+Zambia
+Zimbabwe
+* State
+Select State
+Data Request Information
+Mobile Device Advertising ID (Not required but strongly recommended, otherwise we may not be able to match your data. See below for instructions if you do not know this ID)
+* What action are you requesting to take? (Please select one)
+Opt-out of the sale and use of my personal data
+Exercise the right to know what personal data has been collected and how it has been used
+Exercise the right to limit the use and disclosure of personal data
+Excercise the right to delete my personal data
+Exercise the right to correct my collected personal data (if any)
+Additional Notes
+* Signature
+Submit Request
+Obtaining your Mobile Advertising ID
+One of the identifiers that we use most often at Datafy is the Mobile Advertising ID (MAID), which is also referred to in their platform-specific forms as the ID for Advertisers (IDFA) on Apple devices or the Advertising ID (ADID) on Android devices. We require this ID in your request, otherwise we will not be able to match your personal data. The instructions for obtaining this ID varies based on your platform. The ID generally has the format of AAAAAAAA-BBBB-CCCC-1111-222222220000 with 5 blocks of characters separated by hyphens.
+For Android Devices
+For most Android devices, you can find your ADID in the Settings app on your mobile device. Go to Settings, then “Privacy” followed by “Ads.” Please contact your device manufacturer for more specific instructions.
+For Apple Devices
+Apple does not make the IDFA directly available to users on an Apple device. To view your IDFA you will need to install a 3rd party app. You can search for potential apps here. The availability of apps will vary over time and we do not have any specific recommendation regarding which of these apps may best suit your needs.
+Demo
+Sign In
+Datafy HQ
+1186 E 4600 S
+Suite 300
+Ogden, UT 84403
+(877) 328-2391
+Follow Us:
+Solutions
+Industries
+Resources
+Legal
+Demo
+Sign In
+Datafy HQ
+1186 E 4600 S
+Suite 300
+Ogden, UT 84403
+(877) 328-2391
+Follow Us:
+SolutionsGrow Market ShareDrive More SalesTarget High-Value AudiencesIncrease Store TrafficMeasure Campaign ROI
+IndustriesTravel & TourismRetailAttractionsDowntowns & Districts
+ResourcesDatafy DownloadCase StudiesAbout UsContactCareers
+LegalPrivacy PolicyDo Not Sell/Share My Info

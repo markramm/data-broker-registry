@@ -1,0 +1,126 @@
+Your Privacy Choices | Focus USA
+Skip to content
+Your Privacy Choicesjohnf2026-01-06T14:15:38-05:00
+Your Privacy Choices
+**ATTENTION - BULK Optout Requests**
+For bulk, third-party, optout providers who are sending more than 20 requests per day, please use our Optout API or SFTP.
+API – the API documentation can be found at Optout API Documentation.
+Please submit your privacy request (Access, Correct, Delete or Opt-out) using the form below:
+NOTE: To properly remove your record from our database, we need to match either name & address or email
+Please enable JavaScript in your browser to complete this form.
+Upload request Zip
+First name *
+Last Name *
+Street *
+City *
+State *
+Select State
+AL
+AK
+AZ
+AR
+CA
+CO
+CT
+DC
+DE
+FL
+GA
+HI
+ID
+IL
+IN
+IA
+KS
+KY
+LA
+ME
+MD
+MA
+MI
+MN
+MS
+MO
+MT
+NE
+NV
+NH
+NJ
+NM
+NY
+NC
+ND
+OH
+OK
+OR
+PA
+RI
+SC
+SD
+TN
+TX
+UT
+VT
+VA
+WA
+WV
+WI
+WY
+Zip *
+Email *
+Email
+Confirm Email
+Email 2
+Email
+Confirm Email
+Email 3
+Email
+Confirm Email
+Phone
+Phone 2
+Are you submitting request on behalf of someone? *
+Yes
+No
+File Upload
+Drag & Drop Files, Choose Files to Upload
+If you are an ‘authorized agent’, you must provide in your web form submission a copy of the authorization signed by the authorizing consumer in order for you to exercise rights on their behalf.
+Your Privacy Choices
+Access
+Correct
+Delete
+Opt-Out
+For requests to access, correct, or delete your personal information, please be prepared to provide information that will help us verify your identity and note that Focus USA reserves the right to refuse any request that may not be available under the laws of your personal jurisdiction, or if we can not verify your identity. We also reserve the right to require additional legal information from any business or individual purporting to be an ‘agent’ of another person, unless we are prohibited by law or regulation from doing so. For more information, including how to appeal any decisions related to your privacy rights visit our Consumer Rights Privacy Notice.
+Question (Captcha) *
+Submit
+If you have any questions you can contact us by email: privacy@focus-usa.com
+Page load link
+Manage Consent
+To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+Functional
+Functional
+Always active
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+Preferences
+Preferences
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+Statistics
+Statistics
+The technical storage or access that is used exclusively for statistical purposes.
+The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+Marketing
+Marketing
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+Manage options
+Manage services
+Manage {vendor_count} vendors
+Read more about these purposes
+Accept
+Deny
+View preferences
+Save preferences
+View preferences
+{title}
+{title}
+{title}
+Manage consent
+Go to Top

@@ -1,4 +1,98 @@
-Do Not Sell My Personal Information Request Form | BDO
-Do Not Sell My Personal Information Request Form (GCI Services)
-BDO GCI, LLC’s privacy rights request process has moved. To submit a privacy request to BDO GCI, please visit form.bdo.com.
-Please see our Privacy Policy for further information.
+Home - FormEngine
+Privacy Request Form (BDO GCI Services)
+BDO USA’s Global Corporate Intelligence affiliate, BDO GCI, LLC (“BDO GCI”), has registered as a “data broker” under certain laws. Depending on where you live, you may have the right to opt out of BDO GCI’s services, and you also may have rights to access, delete or correct personal information that BDO GCI maintains about you, as further detailed in our Privacy Policy. Please complete this form to submit your request to exercise any of these rights in the context of BDO GCI’s services. If you wish to exercise multiple rights, please re-submit this form for each right you wish to exercise.
+This form relates only to BDO GCI’s Global Corporate Intelligence services. In connection with providing these services, BDO GCI may “sell” (as such term is defined under applicable laws) personal information about data subjects whom BDO GCI has been engaged to research. Please note that BDO USA does not sell any personal information received on behalf of its clients or any personal information obtained in the course of providing our other services, including Tax, Audit & Assurance and Advisory (other than GCI) services. Our Privacy Policy provides a detailed description of the personal information we collect and how we use and disclose that personal information.
+Please note that in order to process your request, we require that you provide us with your full name and home address. We will use your home address to help ensure that any personal information we identify in our systems relates to you and not to another person who shares your name. We also require an email address so we can contact you or your authorized agent concerning your request. While not required, we recommend that you provide additional unique identifiers, such as your phone number(s) or any additional home addresses or email addresses, to ensure that we are able to identify any records we may have about you.
+To submit your request to BDO GCI, please fill out the form below. If you are submitting this request on behalf of another person, please provide the information of the person for whom you are making the request and confirm that you have legal authorization to submit the request.
+Personal Information
+First Name *
+This field is required.
+Middle Name(s)
+Last Name *
+This field is required.
+Email address for responses *
+Please enter a valid email address.
++ Add additional emails to search (0/10)
+Phone Number
+Please enter a valid phone number.
++ Add Additional Phone (0/10)
+United States
+Other
+Country *
+Please select a country.
+Street Address *
+Street address is required.
+City *
+City is required.
+Alabama
+Alaska
+Arizona
+Arkansas
+California
+Colorado
+Connecticut
+Delaware
+Florida
+Georgia
+Hawaii
+Idaho
+Illinois
+Indiana
+Iowa
+Kansas
+Kentucky
+Louisiana
+Maine
+Maryland
+Massachusetts
+Michigan
+Minnesota
+Mississippi
+Missouri
+Montana
+Nebraska
+Nevada
+New Hampshire
+New Jersey
+New Mexico
+New York
+North Carolina
+North Dakota
+Ohio
+Oklahoma
+Oregon
+Pennsylvania
+Rhode Island
+South Carolina
+South Dakota
+Tennessee
+Texas
+Utah
+Vermont
+Virginia
+Washington
+West Virginia
+Wisconsin
+Wyoming
+District of Columbia
+State *
+State is required.
+ZIP Code *
+Valid ZIP code is required.
+Address *
+Address is required.
+Enter your complete address
++ Add Additional Address (0/10)
+Authorization
+Confirm you are the data subject named above.
+Confirm you are authorized to act on behalf of the data subject.
+Please select an authorization type.
+Name of Authorized Requestor
+Email of Requestor (email will be sent to this address)
+Request Type *
+Request to Opt-out
+Request to Delete
+Request to Access
+Request to Correct
+Please select a request type.
+SUBMIT

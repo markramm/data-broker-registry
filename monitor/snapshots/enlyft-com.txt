@@ -1,0 +1,10 @@
+Check Email
+Check if your contact information is present in Enlyft
+Email Address
+Welcome to the Opt-Out process form!
+Your data privacy & security are important to us.
+To understand how we collect and use your personal data when delivering our services, you can read our Privacy Policy.
+To verify if your contact details (emails and phone numbers) have been added to our database we ask you to provide us with the above information so we can verify that you are the holder of the relevant email, and identify your information to fulfil your further request.
+If your contact information is present within our database, you shall receive an email with confirmation and details for processing any further requests you may have.
+If your contact information is not present, we shall not be contacting you further.
+Enlyft will use the information you provide below solely for the purpose of handling your privacy request.

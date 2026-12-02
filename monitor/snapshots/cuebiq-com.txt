@@ -1,0 +1,78 @@
+Privacy Request | Cuebiq Group, LLC
+Press enter to begin your search
+Search
+Close Search
+Privacy Request
+Exercise Your Privacy Choice
+You have the right to request that Cuebiq opt you out of data collection involving your personal information, provide you with access to your personal information, or delete your personal information from our records. To make any of these requests, please use the request form located here.
+Or
+You have the right to opt out of Cuebiq’s data collection, as well as request access to or deletion of your personal information.
+I wish to:(Required)
+opt-out/do not sell or share my personal information
+get access to or a copy of my personal information
+erase/delete my personal information
+Your Email Address(Required)
+Your email address will be used solely to process your request.
+In order to effectively process your request, Cuebiq is required to validate the identity of the individual making the request as well as their ownership of the mobile advertising ID. This ensures the privacy and security of your information. Please provide the following:
+If you are an iOS user, this is your Identifier for Advertising (IDFA) and if you are a Google Android user this is your Google Advertising Identifier (GAID).
+Apple users: Apple does not provide users with native access to their IDFA currently. It can be viewed by using third-party apps. To find your IDFA, you may check the App Store and download an app that will allow you to retrieve your advertising ID. Please review app terms carefully prior to downloading. Cuebiq is not responsible for third-party apps.
+Google users: To view your GAID, go to Settings on your Android device and click on Privacy>Advanced>Ads. Your Advertising Identifier will be listed at the bottom of the screen.
+Type of ID(Required)
+IDFA
+GAID
+Your Mobile Advertising ID (MAID)
+Are You an Authorized Agent Submitting a Request on Behalf of a California Resident?(Required)
+No
+Yes
+If yes, you must provide us with a copy of the signed designation form giving you as the authorized agent the right to submit the request on the California resident's behalf. You must also verify your own identity directly with us. The form can be found here.
+Accepted file types: pdf, doc, docx, jpg, Max. file size: 128 MB.
+Submit My Request
+Unlock Location Intelligence
+Email(Required)
+First Name(Required)
+Last Name(Required)
+Title(Required)
+Phone(Required)
+Company Name(Required)
+Request Live Demo
+Privacy
+Privacy Center
+Privacy Policy (Updated on 10/22/26)
+Opt-Out/Do Not Sell or Share My Personal Information
+Trusted Partners
+Documentation
+Cuebiq API
+Data Platform
+Learn
+About
+Cuebiq Pricing
+Jobs at Cuebiq
+Terms of Service
+Terms & Conditions
+Partner Program
+1460 Broadway
+New York, NY 10036
+(646) 914-6384
+Contact Us
+Follow Us
+Blog
+Cuebiq is a proud partner of:
+Close Menu
+Existing clients: Log in and access your dashboard here.
+Solutions
+Footfall Measurement
+Target Audiences
+Data Platform
+Resources
+Privacy Center
+Blog
+Case Studies
+Press
+Footfall Benchmarking
+Optimal Ad Exposure
+Social Impact
+Program
+Publications
+Data Platform
+Social Impact Resources
+Book Demo

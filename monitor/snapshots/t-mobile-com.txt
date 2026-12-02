@@ -1,0 +1,52 @@
+Mobile Advertising ID Opt Out | T-MOBILE ADVERTISING SOLUTIONS
+Mobile Advertising ID Opt Out
+How we use aggregate information
+T-Mobile Advertising Solutions develops and uses technology that 1) creates interest- and behavior-based audience segments, 2) drives targeted advertising campaigns, and 3) performs analytics services for advertising partners. When we sell audience segments, we do not sell information that directly identifies consumers, like name, address, or email. Rather, audience segments are associated with resettable advertising IDs. You can opt out of receiving this kind of targeted advertising or being included in analytics at any time.
+What is an advertising ID?
+Advertising IDs are pseudonymous, resettable identifiers that allow for personalized advertising on devices. Advertising IDs were developed to give users better control of advertising and provide developers with a standard system to monetize their apps.
+How to find your device’s advertising ID
+For Android devices, open the Settings app and tap “Ads.” Your advertising ID will be listed at the bottom of the screen. For iOS devices, your advertising ID is hidden by default and may be retrieved by installing a third-party app developed for that purpose.
+How you can opt out
+Enter your device’s advertising ID below to opt out.
+Device Type
+Android
+iOS
+Advertising ID
+Advertising ID *
+Opt out
+Please note that (a) there will be a lag for an advertising ID to be removed from previously distributed targeting segments that are already active at the time when the opt-out is exercised and (b) opting-out will not block general advertisements that are sent at random and not tied to the perceived interest of the user of a particular device.
+Hello! Want to stay logged in?
+To keep your accounts safe, you'll be automatically logged out in:
+Yes, stay logged in
+No, log me out
+Share your screen while on a call or in store
+Get guided support from an Expert in real time
+For your security, personal info, tabs, and notifications are automatically hidden.
+You can stop screen sharing at any time.
+Experts can only see what’s on T-Mobile.com.
+Don’t use screen share while driving or in any situation where it's unsafe to focus on your screen.
+By clicking 'Accept and continue,' you are consenting to allow the Expert to view your screen for assisted navigation. This session may be recorded. To learn more, please visit the
+T-Mobile Privacy Notice.
+Accept and continue
+No thanks
+Next: Generate a code to share with your Expert
+Share this code with your Expert
+code
+Once your code has been successfully entered by your Expert, this window will close and continue to the session.
+Allow screen sharing with your Expert?
+Personal and sensitive data is hidden for your security and privacy.
+Allow
+Don’t allow
+End your session?
+Ending your session will stop sharing your screen, but will not end your call.
+End session
+Continue session
+Your session has ended
+Your screen is no longer being shared with your Expert.
+OK
+Share again
+You are already in an active session
+OK
+Your code has expired
+Generate a new one to share with your Expert.
+Generate new code

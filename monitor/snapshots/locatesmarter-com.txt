@@ -1,0 +1,141 @@
+OptOut Form
+California Consumer Privacy Act: Request to Opt-Out: Do Not Sell My Personal Information
+The Opt-Out Form below may be used if you are a California resident who wishes to opt-out of the future sale of your Personal Information by LocateSmarter, LLC (the “Company”).
+To submit a request to know the categories or specific pieces of personal information collected, sold, or disclosed by Company, or to delete that information, you should use one of the following methods instead:
+CCPA Form
+Call us, Toll-Free, at: 877-815-2268
+NOTICE OF RIGHT TO OPT OUT
+California residents have the right to opt-out of the sale of their Personal Information, subject to certain exceptions provided in the California Consumer Privacy Act (“CCPA”). If you are a California resident and wish to opt-out of the future sale of your Personal Information by Company to Third Parties, you may fill out the form below, or call us toll-free at: 877-815-2268.
+To process your Request to Opt-Out of the sale of your own information, we do not need to fully verify your identity, but we need enough information to locate your information. The information requested on the Company’s opt-out form will be used for that purpose only. If you wish to authorize someone else to make a request to opt-out on your behalf, you must provide that person written permission signed by you. We may deny a request from your authorized agent if they cannot provide us with your signed authorization.
+The Company complies with requests to opt-out as soon as feasibly possible, but no later than 15 business days from the date we receive a request. We will respond to your request using the mailing or e-mail address you provide in the opt-out form. If we sell Personal Information subject to an opt-out request after it is received, but before we can process and comply with that request, we will notify the third parties that received the information and direct them not to sell it. Please note that there are certain exceptions to the right to opt-out. For example, a business may need to sell Personal Information to comply with legal obligations or exercise legal claims or rights, or the Personal Information may be exempt from the CCPA, such as information lawfully made available from government records or information collected, processed, sold or disclosed pursuant to the Gramm-Leach-Bliley Act (GLBA), Health Insurance Portability and Accountability Act of 1996 (HIPAA), or the Fair Credit Reporting Act (FCRA). In addition, if the Company has a good-faith, reasonable, and documented belief that a request to opt-out is fraudulent, we may deny a request to opt-out and explain why we believe the request is fraudulent.
+Opt-Out Request Form
+By submitting this Request to Opt-Out, I certify that I am a California resident who wishes to exercise my rights under the California Consumer Privacy Act (“CCPA”). I understand that you, LocateSmarter, LLC, are required to keep a record of my request for at least 24 months, including any reference number assigned to my request, the request date and nature of the request, the manner in which the request was made, the date and nature of your response, the basis for any denial of the request if the request is denied in whole or in part, and copies of signed authorizations that may be submitted in connection with a request.
+REQUESTOR’S CONTACT INFORMATION
+I understand that your response(s) to my request will be in writing and I authorize you to provide your response(s), send verification of receipt of my request, or contact me in connection with my request, using the following contact information and method(s) of delivery.
+VERIFICATION INFORMATION
+I understand that you need to be reasonably sure that you are identifying the correct person’s information when processing this request. For that purpose, I am providing the information below, which is accurate to the best of my knowledge. (Check appropriate box and provide associated verification information as applicable ).
+First Name
+Last Name
+Email
+Address 1
+Address 2
+City
+State
+--
+AL
+AK
+AZ
+AR
+CA
+CO
+CT
+DE
+FL
+GA
+HI
+ID
+IL
+IN
+IA
+KS
+KY
+LA
+ME
+MD
+MA
+MI
+MN
+MS
+MO
+MT
+NE
+NV
+NH
+NJ
+NM
+NY
+NC
+ND
+OH
+OK
+OR
+PA
+RI
+SC
+SD
+TN
+TX
+UT
+VT
+VA
+WA
+WV
+WI
+WY
+ZipCode
+You Are...
+I am submitting this request for myself
+I am submitting this request on behalf of someone else
+Authorized Agent Information
+AgentFirstName
+AgentLastName
+AgentEmail
+Agent Address 1
+AgentCity
+AgentState
+--
+AL
+AK
+AZ
+AR
+CA
+CO
+CT
+DE
+FL
+GA
+HI
+ID
+IL
+IN
+IA
+KS
+KY
+LA
+ME
+MD
+MA
+MI
+MN
+MS
+MO
+MT
+NE
+NV
+NH
+NJ
+NM
+NY
+NC
+ND
+OH
+OK
+OR
+PA
+RI
+SC
+SD
+TN
+TX
+UT
+VT
+VA
+WA
+WV
+WI
+WY
+AgentZipCode
+Requested Action
+Request to Stop Selling
+I want the Company to stop selling my personal information
+Submit

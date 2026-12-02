@@ -13,7 +13,7 @@ Authorized Agents
 Agents may submit requests on a consumer’s behalf, with the same scope. Agents must first be approved by applying here.
 Privacy Request
 "*" indicates required fields
-Company
+Phone
 This field is for validation purposes and should be left unchanged.
 List*
 Form Started

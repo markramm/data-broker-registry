@@ -1,9 +1,10 @@
 Fuchsia Media - Smarter Data Solutions
 Home
 Request Deletion
-Do not sell or share my data
+Request Data Deletion & Opt-Out
 You have the right to opt out of the "sale" or "sharing" of your Personal Information. Please review our Privacy Policy for a more detailed description of how we collect, use, and share Personal Information.
 In order for us to search for your information and suppress it from our database, please provide your first and last name, email address, address, and phone number in the form below. Without this information, we will be unable to identify whether your information is present in our database and will not be able to process your request.
+Requests are batched each Sunday evening, Central time. Removal typically takes one week after your request enters that batch. Please allow up to two weeks from submission. Your confirmation email acknowledges receipt, not completed removal.
 01. Personal Information
 First Name*
 Last Name*
@@ -15,5 +16,6 @@ Address Line 2
 City*
 State*
 ZIP Code*
+Company Website
 03. Security Verification
-Submit Request
+Preparing form...
