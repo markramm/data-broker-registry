@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.21",
+  "dataset_version": "0.1.20",
   "content_hash": "sha256:0015ad9c37336d82912186f7602c8b54a8b1c71dfc0d0d25b4b6d7ed8b7fea3e",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
   "authored_count": 599,
