@@ -4,9 +4,9 @@ Your State Privacy Rights
 LexisNexis Risk Solutions
 LexisNexis Risk Solutions Inc. and the LexisNexis Risk Solutions companies in scope of the U.S.
 state data privacy laws (referred to throughout as the "State Privacy Laws") are providing the
-information below for residents of California, Colorado, Connecticut, Delaware, Indiana, Iowa,
-Kentucky, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oregon,
-Rhode Island, Tennessee, Texas, Utah and Virginia to exercise their rights pursuant to the State
+information below for residents of Alabama, California, Colorado, Connecticut, Delaware, Indiana, Iowa,
+Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oklahoma,
+Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia to exercise their rights pursuant to the State
 Privacy Laws.
 Expand All
 Collapse All
@@ -48,6 +48,7 @@ Website Cookies
 This Consumer Portal does not use tracking technologies, such as cookies, for targeted advertising. Other LexisNexis Risk Solutions websites may use cookies, which may be considered a “sale” of your personal information for targeted advertising. You can opt out of the tracking technologies by selecting the “Cookie Settings” link on those sites or by sending an opt-out preference signal from your device or browser. Your use of an opt-out preference signal will only apply to the device or browser that you use and cannot opt-out consumer information that is not linked to your device or browser.
 Details by state
 Residents of listed states have certain privacy rights:
+Alabama |
 California |
 Colorado |
 Connecticut |
@@ -55,6 +56,7 @@ Delaware |
 Indiana |
 Iowa |
 Kentucky |
+Louisiana |
 Maryland |
 Minnesota |
 Montana |
@@ -62,6 +64,7 @@ Nebraska |
 Nevada |
 New Hampshire |
 New Jersey |
+Oklahoma |
 Oregon |
 Rhode Island |
 Tennessee |
