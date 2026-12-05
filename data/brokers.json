@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:b4c71e7499cff3b68b3d361102146365c9c8b080bfb2cb8a79161b0688fff3a0",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
+   "guided": 347,
+   "assisted": 162,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 222,
    "standard": 238
   }
  },
@@ -8331,6 +8331,38 @@
    "link_status": "live"
   },
   {
+   "id": "m1-data-com",
+   "name": "M1 Data & Analytics",
+   "domain": "m1-data.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://m1-data.com/unsubscribe/",
+   "opt_out_email": "service@m1-data.com",
+   "phone": "877-776-1195",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "address",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-03 by the daily maintainer from California's data broker registry (row m1-data.com, M1 Data & Analytics, LLC; rights_url https://m1-data.com/unsubscribe/). M1 sells consumer audience, identity-resolution and location data products (its menu lists Smart piXL, AudienceIQ, LocationIQ and automotive solutions), so priority is high. A plain fetch of https://m1-data.com/unsubscribe/ (HTTP 200; a headless browser timed out waiting for the page to settle) shows an 'Unsubscribe' form: first name and last name (required), street address, apt/suite, city, state, zip, email and phone (optional), and a request-type choice of Request to Know, Request to Delete or Do Not Sell My Information. The form uses Google reCAPTCHA v3 (api.js?render=<sitekey>, token set on submit), which runs invisibly, so captcha is false. Address and email are listed in required_fields because the form needs something to match your record on, not because the page marks them required. The confirmation text says 'We will unsubscribe you from our mailing lists'. The privacy-policy page is a GDPR-style internal standard with no consumer rights instructions. Footer contacts: toll-free 877-776-1195, text 985-256-4646, service@m1-data.com. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://m1-data.com/unsubscribe/.\n2. Enter your first and last name, your street address, city, state and zip, and your email address. Phone is optional.\n3. Choose \"Request to Delete\" and submit. Then submit the form again with \"Do Not Sell My Information\" selected, so both requests are on record.\n4. If the form doesn't work, email service@m1-data.com or call 877-776-1195 and ask M1 to delete your data and stop selling it under the CCPA.",
+   "link_status": "unknown"
+  },
+  {
    "id": "mailinglists-com",
    "name": "Mailinglists.com (Infinite Media Concepts)",
    "domain": "mailinglists.com",
@@ -8549,6 +8581,37 @@
    "notes": "MonitorBase (Lender Feed LC) is a B2B trigger-lead monitoring service for mortgage professionals -- it scans consumers' credit/real-estate activity (Experian-sourced) and alerts mortgage brokers/lenders when a past contact is shopping for a new loan. Not a people-search site (no direct-to-consumer lookup product), so people_search is false and priority is high rather than crucial. WebFetch of my.monitorbase.com/privacypolicy confirmed a CCPA 'Do Not Sell My Personal Information' section with two channels: a phone line (888-795-6575) and an online form at the bottom of the same privacy-policy page (name/email/phone/address fields, request-type selector, CAPTCHA, and a certification checkbox). No dedicated opt-out email was found -- the only email referenced on the page is Support@monitorbase.com, shown in a data-breach-notification context, not as a stated opt-out channel, so opt_out_email is left null and method is form (CAPTCHA-gated -> tier guided) rather than email. last_verified left null since this is reconstructed from a single WebFetch render, not a human-confirmed page view.",
    "instructions_md": "1. Go to the [MonitorBase Privacy Policy page](https://my.monitorbase.com/privacypolicy), which also hosts the \"Do Not Sell My Personal Information\" request form.\n2. Scroll to the opt-out/request form at the bottom of the page.\n3. Select the request type for opting out of sale of personal information, then enter your name, email, phone number, and mailing address.\n4. Complete the CAPTCHA and check the certification box confirming you are the person (or an authorized agent) making the request.\n5. Submit the form. MonitorBase states opt-out requests submitted this way are processed automatically, typically within about a day.\n6. If you prefer not to use the web form, you can instead call MonitorBase's privacy line at 888-795-6575 to request the same opt-out.",
    "link_status": "live"
+  },
+  {
+   "id": "nationalopinioninstitute-com",
+   "name": "National Opinion Institute",
+   "domain": "nationalopinioninstitute.com",
+   "category": "market_research",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "portal",
+   "opt_out_url": "https://privacyportal.onetrust.com/webform/94afa614-d9cb-419b-99f1-20c87afaca7f/57df90cc-8c52-4288-b242-70d990714c74",
+   "opt_out_email": null,
+   "phone": "1-844-900-4722",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-03 by the daily maintainer from California's data broker registry (row nationalopinioninstitute.com, National Opinion Institute, LLC; rights_url https://nationalopinioninstitute.com/ca-privacy). Its California Consumer Privacy Notice (HTTP 200, last updated June 2026) says it may sell personal information for monetary consideration and sell or share it for cross-context behavioral advertising. The categories include identifiers (name, postal address, phone, email, ad IDs), protected classifications, commercial information, inferences, and data bought from consumer data vendors and public databases. The homepage describes it as a research agency measuring public opinion and consumer trends. Priority high: consumer data sold to third parties, not a people-search site. The notice says requests (access, correction, deletion, limit, opt-out of sale) go through its 'California resident request system' or the CCPA line 1-844-900-4722; the only linked portal is a OneTrust webform. Rendered, that portal (title 'Privacy Rights Request Portal') asks whether you are a consumer, authorized agent or power of attorney, the request type (including 'Erase personal data' and 'Opt-out of sale or sharing of personal information'), US state, country, state, first name, last name and email (all required), plus optional details. It shows a visible Google reCAPTCHA v2 checkbox (size=normal), so tier is guided. The notice also says it may verify identity through a third-party vendor before access, correction or deletion requests, and points to Global Privacy Control for browser-level opt-out. Shine the Light requests go to privacy@nationalopinioninstitute.com. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Open National Opinion Institute's privacy request portal: https://privacyportal.onetrust.com/webform/94afa614-d9cb-419b-99f1-20c87afaca7f/57df90cc-8c52-4288-b242-70d990714c74.\n2. Choose \"Consumer\", then pick \"Erase personal data\". Submit a second request with \"Opt-out of sale or sharing of personal information\" so both are on record.\n3. Fill in your state, country, first and last name, and email address.\n4. Tick the \"I'm not a robot\" check and submit.\n5. Watch for an email from National Opinion Institute or its verification vendor. Deletion requests may need you to confirm your identity.\n6. If you'd rather not use the portal, call the CCPA line at 1-844-900-4722 and make the same requests by phone.",
+   "link_status": "unknown"
   },
   {
    "id": "neighbor-report",
@@ -9171,6 +9234,36 @@
    "source": "dbw+tcp-research",
    "notes": "Confirmed via WebFetch on quinstreet.com/privacy-policy/ that QuinStreet is a lead-generation/customer-acquisition data broker across insurance, loans, credit cards, banking, and home-services verticals, matching the legacy CSV description. Confirmed multiple real opt-out channels described in the fetched policy text: a 'Do Not Sell or Share My Personal Information' portal link in the site footer, phone (888)-945-1080, SMS 'STOP' reply, and legalq@quinstreet.com for appeals/Nevada opt-outs. The policy states GPC signals are honored and opt-outs process within 1 day with no account required. I did not capture the exact portal URL (only that it exists in-footer per the fetched summary), so opt_out_url is left as a verify-placeholder; method is set to portal since that's the primary described channel, with the confirmed email as a documented fallback.",
    "instructions_md": "1. Go to https://www.quinstreet.com/privacy-policy/ (or quinstreet.com generally) and look for the \"Do Not Sell or Share My Personal Information\" link in the site footer.\n2. Follow that link and complete the opt-out request as prompted; QuinStreet states these requests are processed within about one day and do not require creating an account.\n3. If your browser sends a Global Privacy Control (GPC) signal, QuinStreet says it will honor that automatically -- check your browser/extension settings if you'd rather not do the manual opt-out.\n4. Alternatively, call QuinStreet's privacy line at (888) 945-1080, or reply \"STOP\" to any text message you've received from a QuinStreet-affiliated service.\n5. For an appeal, a Nevada-specific opt-out request, or if the portal doesn't resolve your situation, email legalq@quinstreet.com directly with your name and the request you're making.\n6. Because QuinStreet operates across many different lead-gen brands and verticals (insurance, loans, credit cards, home services), your data may have entered through more than one QuinStreet-affiliated site -- the central opt-out is intended to cover all of them, but consider re-checking periodically.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "realintent-co",
+   "name": "Real Intent",
+   "domain": "realintent.co",
+   "category": "real_estate_data",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.realintent.co/do-not-sell",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-03 by the daily maintainer from California's data broker registry (row realintent.co, REAL INTENT INC; rights_url https://www.realintent.co/privacy-policy and https://www.realintent.co/do-not-sell). The homepage (HTTP 200) markets 'intent data' to real estate agents: it says it tracks households looking to buy or sell a home by zip code and sells leads with email, phone number and address, drawn from '280M+ consumer profiles'. That is consumer data sold to third parties, so priority is high; it is not a public people-search site, so not crucial. The /do-not-sell page (HTTP 200, rendered in a headless browser) embeds a Fillout form (https://embed.fillout.com/t/mkg26nYjCdus) titled 'Do Not Sell Information'. It says California residents can opt out of sales by filling it in, that Real Intent will honor the request by removing your profile from its services, and that it keeps the email you enter only to record the opt-out. The form has one required field, your email address, and no CAPTCHA widget rendered. The same embed also covers limiting the use of sensitive personal information. The privacy policy page returned HTTP 500 ('An error occurred while loading Privacy Policy'), so I couldn't read its rights section or any verification step. Footer contact: contact@realintent.co, +1 (949) 258-7296. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://www.realintent.co/do-not-sell.\n2. In the \"Do Not Sell Information\" form on that page, enter your email address. Real Intent says it removes your profile from its services and keeps the email only to remember your opt-out.\n3. Submit the form. Use an email Real Intent may already have tied to your household, since that is what it matches on.\n4. If the form doesn't load, email contact@realintent.co and ask them to delete your profile and stop selling or sharing your information under the CCPA.",
    "link_status": "unknown"
   },
   {
@@ -17046,8 +17139,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch confirmed sourceitmarketing.com (redirects at the bare domain to sourceit.co, a SaaS portfolio site for sales/marketing tools) has a distinct 'Do Not Sell My Personal Information' page at sourceitmarketing.com/privacy/ with a working self-serve mechanism: a 'Check/Manage/Delete your Data Record' form that takes an email address, checks it against their database, and emails a link to view/remove the record; a secondary manual-request form is also offered with fields for contact email, the email address(es) to investigate/remove, a subject dropdown including 'Opt out of sale or sharing of personal information', and a California-residency checkbox. No CAPTCHA or ID requirement was described. No dedicated opt-out phone or email address was found on the page itself, so opt_out_email is left null and method is form. Did not render the live page directly (relied on fetch-tool summary), so last_verified left null.",
-   "instructions_md": "1. Go to the \"Do Not Sell My Personal Information\" page at https://sourceitmarketing.com/privacy/.\n2. Use the \"Check/Manage/Delete your Data Record\" tool: enter your email address to check whether SOURCEit has a record on you.\n3. If a record is found, you'll receive an email with a link to view and remove your data -- follow that link to complete the deletion.\n4. If you'd rather not use the instant-check tool, use the manual request form instead: enter your contact email, the email address(es) you want investigated or removed, select \"Opt out of sale or sharing of personal information\" from the subject dropdown, check the California-residency box if applicable, and add any details in the comments field.\n5. Submit the manual request and allow time for SOURCEit to process it, since the page notes this path is a manual review rather than an instant removal.",
+   "notes": "WebFetch confirmed sourceitmarketing.com (redirects at the bare domain to sourceit.co, a SaaS portfolio site for sales/marketing tools) has a distinct 'Do Not Sell My Personal Information' page at sourceitmarketing.com/privacy/ with a working self-serve mechanism: a 'Check/Manage/Delete your Data Record' form that takes an email address, checks it against their database, and emails a link to view/remove the record; a secondary manual-request form is also offered with fields for contact email, the email address(es) to investigate/remove, a subject dropdown including 'Opt out of sale or sharing of personal information', and a California-residency checkbox. No CAPTCHA or ID requirement was described for the self-serve check form. No dedicated opt-out phone or email address was found on the page itself, so opt_out_email is left null and method is form. Did not render the live page directly (relied on fetch-tool summary), so last_verified left null. Maintainer update 2026-12-03 (refs #45): a plain fetch of https://sourceitmarketing.com/privacy/ (HTTP 200) shows two forms. The self-serve 'Check/Manage/Delete your Data Record' form (posts to index.php?action=checkemail; fields: email and a California checkbox) has no CAPTCHA. The manual 'Contact Us' request form below it (index.php?action=contact) carries a visible hCaptcha widget (div.h-captcha with a sitekey). captcha stays false because the main route (steps 2-3) has none; step 4 now says the fallback has a CAPTCHA. This is why the page monitor keeps reporting 'page loads a CAPTCHA but entry says captcha: false'. Nothing was submitted.",
+   "instructions_md": "1. Go to the \"Do Not Sell My Personal Information\" page at https://sourceitmarketing.com/privacy/.\n2. Use the \"Check/Manage/Delete your Data Record\" tool: enter your email address to check whether SOURCEit has a record on you.\n3. If a record is found, you'll receive an email with a link to view and remove your data -- follow that link to complete the deletion.\n4. If you'd rather not use the instant-check tool, use the manual request form instead: enter your contact email, the email address(es) you want investigated or removed, select \"Opt out of sale or sharing of personal information\" from the subject dropdown, check the California-residency box if applicable, and add any details in the comments field. This form has a CAPTCHA (hCaptcha) you'll need to solve.\n5. Submit the manual request and allow time for SOURCEit to process it, since the page notes this path is a manual review rather than an instant removal.",
    "link_status": "live"
   },
   {
