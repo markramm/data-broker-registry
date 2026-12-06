@@ -19,7 +19,7 @@ Web Browser Data Collection Status:
 Mobile Device Privacy Rights
 To opt out of us processing your Mobile Advertising ID (MAID), or exercise other rights pertaining to your mobile device, you will need to provide us your MAID, aka IDFA on iOS devices or AAID/GAID on Android device. Typical MAID format is “123e4567-e89b-12d3-a456-426614174000”. Please see instructions for doing so below. You can also learn more about how to opt-out on mobile devices by visiting this page from the Network Advertising Initiative - https://thenai.org/how-to-opt-out/:
 For iOS IDFA:
-Install an app from the App Store that meant for only displays your IDFA, such as My Device ID by AppsFlyer or IDFA for Analytics by AUTOMATONS AU.
+Install an app from the App Store that meant for only displays your IDFA, such as The NAI IDFA Viewer App.
 The app may request permission to access your IDFA for advertising purposes. If prompted, grant this permission.
 Open the app and it will display your IDFA, if available.
 For Android/Google Advertising ID (AAID/GAID):
