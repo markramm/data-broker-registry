@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:39ec3c07e645d23523e11deb999bf5ac80ed546cd5102d2bcb9f21eae094af89",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
    "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "assisted": 161,
+   "auto": 92
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 240
   }
  },
  "brokers": [
@@ -6930,6 +6930,38 @@
    "link_status": "live"
   },
   {
+   "id": "exactmatchmarketing-com",
+   "name": "Exact Match Marketing",
+   "domain": "exactmatchmarketing.com",
+   "category": "identity_resolution",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://exactmatch.io/legal/opt-out",
+   "opt_out_email": "privacy@exactmatchmarketing.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-06 by the daily maintainer from California's data broker registry (row exactmatchmarketing.com, Exact Match Marketing Inc; rights_url https://exactmatchmarketing.com/privacy-policy; registry contact privacy@exactmatchmarketing.com). The homepage (HTTP 200) sells website-visitor identification ('reveals the contact details of website visitors\u2014emails, phone numbers, and even addresses'), lead enrichment, location-targeted data and B2B contact data; the exactmatch.io site footer describes 'identity-resolution-grade consumer data'. Consumer data, not a people-search site: priority high. The privacy policy (HTTP 200) says to use the Do Not Sell or Share form at exactmatch.io/legal/opt-out. That page (HTTP 200, 'Data Privacy Request | Exact Match', rendered in a headless browser) offers opt-out of sale or sharing, deletion, access, correction, opt-out of targeted advertising/profiling and limiting sensitive data. Required: state of residence, request type, first name, last name and email. Middle name, phone, street address, city, ZIP and account ID are optional. No CAPTCHA widget rendered and the page source has no reCAPTCHA/Turnstile/hCaptcha code (it uses hidden honeypot fields), so captcha is false and tier is assisted. The page does not say how requests are verified, so verification is null. The email is the registry contact, not one the opt-out page names. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://exactmatch.io/legal/opt-out.\n2. Type the full name of your state of residence and choose \"Opt-out of sale or sharing of personal information\" as the request type. (Submit a second request with \"Delete my personal information\" if you also want your data deleted.)\n3. Enter your first name, last name and email address. Phone and residential address are optional, but adding the phone number and address you think they hold helps them find your record, since the company matches website visitors to phones and addresses.\n4. Click \"Submit Privacy Request\" and keep any confirmation shown or emailed to you.\n5. If the form doesn't work, email privacy@exactmatchmarketing.com (the contact on California's data broker registry) with the same details.",
+   "link_status": "unknown"
+  },
+  {
    "id": "experian-com",
    "name": "Experian Marketing Solutions, Inc.",
    "domain": "experian.com",
@@ -9308,10 +9340,10 @@
    "tier": "assisted",
    "priority": "high",
    "method": "form",
-   "opt_out_url": "https://ccpa-optout.com/databaseusa-ccpa/",
+   "opt_out_url": "https://privacycompliance.biz/?page_id=974",
    "opt_out_email": null,
    "phone": null,
-   "captcha": true,
+   "captcha": false,
    "id_required": false,
    "phone_required": false,
    "charges_fee": false,
@@ -9329,9 +9361,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Curled researchusallc.com directly: page title is 'ResearchUSA is now DatabaseUSA' and the page body is a JS redirect to databaseusa.com/index.php/researchusa/, confirming ResearchUSA (the entity behind researchusallc.com) has been folded into DatabaseUSA, a B2B/consumer marketing-data broker. DatabaseUSA's site links to a dedicated state-by-state privacy-rights portal at privacycompliance.biz, including a California/CCPA opt-out page that resolves to ccpa-optout.com/databaseusa-ccpa/ -- fetched that page directly and found a Contact Form 7 web form (with reCAPTCHA field present in the HTML) requiring only full name and email, plus a general 'Remove My Name/Opt-Out' path at privacycompliance.biz/other-dbusa/ for residents of states without a specific statute page. No ID or phone required. Tier assisted (simple form, CAPTCHA-gated) rather than guided since fields are minimal.",
-   "instructions_md": "1. Note that researchusallc.com is a legacy/rebranded domain -- it now redirects to DatabaseUSA.com, and opt-outs are processed through DatabaseUSA's privacy-compliance portal, not on researchusallc.com itself.\n2. If you are a California resident, go to the [DatabaseUSA CCPA opt-out page](https://ccpa-optout.com/databaseusa-ccpa/).\n3. If you live in a different state, use the corresponding state-specific page linked from [DatabaseUSA's privacy compliance hub](https://privacycompliance.biz/), or the general [\"Remove My Name/Opt-Out\"](https://privacycompliance.biz/other-dbusa/) page if your state isn't listed.\n4. Fill in your full name and email address in the form and complete the reCAPTCHA verification.\n5. Submit the request. DatabaseUSA may follow up by email to verify your identity before removing your information from marketing data files.\n6. Re-check periodically, since marketing data brokers regularly re-license and re-append consumer data from third-party sources.",
-   "link_status": "live"
+   "notes": "Curled researchusallc.com directly: page title is 'ResearchUSA is now DatabaseUSA' and the page body is a JS redirect to databaseusa.com/index.php/researchusa/, confirming ResearchUSA (the entity behind researchusallc.com) has been folded into DatabaseUSA, a B2B/consumer marketing-data broker. DatabaseUSA runs a state-by-state privacy-rights hub at privacycompliance.biz. Updated 2026-12-05 by the daily maintainer (page-monitor #307/#315 on the sibling DatabaseUSA and Infofree entries): the general page https://privacycompliance.biz/other-dbusa/ now returns HTTP 404. Updated 2026-12-06 by the daily maintainer (page-monitor #325): the old opt_out_url, ccpa-optout.com/databaseusa-ccpa/, has been unreachable to the page monitor for 3 runs in a row, and from the maintainer's network a TLS fetch is reset by the server and plain HTTP returns 503. The 'CCPA/CPRA Privacy Policy' links on databaseusa.com/index.php/researchusa/ now point to privacycompliance.biz/databaseusa-ccpa/ and similar paths, which return HTTP 404. The hub home page (https://privacycompliance.biz/, HTTP 200) links 'California \u2013 Researchusallc' (https://privacycompliance.biz/?page_id=974, HTTP 200, title 'ccpa opt-out | ResearchUSAllc.com'), a ResearchUSAllc CCPA/CPRA request page whose Contact Form 7 form asks for email, full name and state; it also links Researchusallc pages for Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota and other states. opt_out_url now points to the California page. Its reCAPTCHA is v3 (cf7sr-v3 token, api.js?render=), which runs invisibly, so captcha is now false, matching the DatabaseUSA entry. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Note that researchusallc.com is a legacy/rebranded domain -- it now redirects to DatabaseUSA.com, and opt-outs are processed through DatabaseUSA's privacy-compliance hub at privacycompliance.biz, not on researchusallc.com itself.\n2. If you are a California resident, go to the \"California \u2013 Researchusallc\" page at https://privacycompliance.biz/?page_id=974.\n3. If you live in a different state, open [DatabaseUSA's privacy compliance hub](https://privacycompliance.biz/) and pick the \"<your state> \u2013 Researchusallc\" page from the menu. If your state isn't listed, use the form on the hub's home page. (The old ccpa-optout.com page and the general \"Remove My Name/Opt-Out\" page at privacycompliance.biz/other-dbusa/ no longer load.)\n4. Fill in your email address, full name and state.\n5. Submit the request. DatabaseUSA may follow up by email to verify your identity before removing your information from marketing data files.\n6. Re-check periodically, since marketing data brokers regularly re-license and re-append consumer data from third-party sources.",
+   "link_status": "unknown"
   },
   {
    "id": "resonate-com",
@@ -12355,6 +12387,37 @@
    "last_verified": null,
    "source": "data-brokers-watch",
    "instructions_md": "1. Call (314) 485-4882 and request removal of your information.\n2. No verified step-by-step procedure exists yet for this broker -- if you learn one, please contribute it.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "bluefireleads-com",
+   "name": "Blue Fire Leads (Solar Connect)",
+   "domain": "bluefireleads.com",
+   "category": "lead_generation",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://datarights.bluefireleads.com/",
+   "opt_out_email": "donotsell@homeupgradepros.us",
+   "phone": "801-210-1192",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-06 by the daily maintainer from California's data broker registry (row bluefireleads.com, Solar Connect, LLC, DBAs Blue Fire Leads, Home Upgrade Professionals, Home Upgrade Pros, Stratos Media, Verified Solar, Solar Partnr and Home Heroes; rights_url https://www.bluefireleads.com/privacy-policy.php; registry contact legal@homeupgradepros.us). The privacy policy (HTTP 200, last updated July 28, 2026) says the site collects contact details from quote forms, forwards them to third-party partners who contact you with quotes, and states 'BlueFire sells personal information'. A home-improvement and solar lead generator: priority standard. To opt out of sale or sharing it gives the webform at https://datarights.bluefireleads.com/ or donotsell@homeupgradepros.us. For know/delete/correct it gives the same webform, (801) 210-1192, or requests@homeupgradepros.us, and says it may ask for name, phone, email and/or address to verify. Because a plain email opt-out exists, tier is auto. The webform (HTTP 200, rendered in a headless browser) asks for a reason (Opt-Out of Sale and Use, Opt-Out of Use of Sensitive Personal Information, Right to Delete, Right to Know, Right to Correct), first and last name, street address, city, state, ZIP, phone, email and an attestation checkbox; it marks no field as required and showed no CAPTCHA. The appeal address is legal@homeupgradepros.us. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Email donotsell@homeupgradepros.us. Say you are opting out of the sale and sharing of your personal information by Blue Fire Leads / Solar Connect and its brands (Home Upgrade Pros, Verified Solar, Home Heroes and others). If you live in California, say you are making the request under the CCPA.\n2. Give your full name and the email address and phone number you may have entered on a home-improvement or solar quote form, so they can find your record.\n3. To have your data deleted as well, email requests@homeupgradepros.us (or call 801-210-1192) and ask for deletion. They may ask for your name, phone, email or address to verify the request.\n4. Alternatively, use the form at https://datarights.bluefireleads.com/: pick \"Opt-Out of Sale and Use\" (or \"Right to Delete\"), fill in your details, tick the attestation box and submit.\n5. Opting out stops future sales. It does not recall leads already sold to contractors; ask any company that keeps calling to stop as well.",
    "link_status": "unknown"
   },
   {
@@ -17502,6 +17565,37 @@
    "notes": "Throtle is a B2B identity-resolution/adtech company (cross-device identity graph linking PII to ad IDs for marketers), not a consumer-facing people-search site -- priority set to standard rather than crucial. WebFetch on throtle.io/privacy/ rendered live and quoted, verbatim, a CCPA opt-out section listing: a cookie opt-out link at https://optout.thrtle.com/optout (note: 'thrtle.com', not 'throtle.io' -- this looked like a possible model hallucination, so I independently confirmed via DNS that optout.thrtle.com resolves and WebFetch on it renders 'You have opted out of the Throtle DMP', confirming it is a real, live Throtle-branded short domain, not fabricated); a Data Subject Access Request webform hosted at privacyportal.privacypillar.com (a third-party OneTrust-style DSAR portal) which rendered only a bare 'Privacy Portal' heading and could not be independently confirmed to be Throtle-specific beyond the URL context on the privacy policy page; a toll-free number (866) 672-5235; a mailing address (Throtle, Inc., 141 West Front Street, Suite 312, Red Bank, NJ 07701, ATTN: Privacy Officer); and an email, privacy@throtle.io. Also confirmed throtle.io/texas-data-broker-notice is live and states the entity is a registered Texas data broker under 1 TAC 106.5(1), corroborating Throtle is a genuine data broker. Because tier:auto requires a plain email opt-out and the site's primary documented mechanism is a cookie tool plus a third-party DSAR webform (not a bare email-only flow), classified as guided rather than auto, but opt_out_email is populated since Throtle's own policy explicitly offers email as an equally valid channel ('Or, you may email us at privacy@throtle.io'). Method set to email to reflect that this is the most reliable/user-controllable channel found; the cookie tool only clears the current browser/device per Throtle's own stated limitation ('you must opt-out separately for each browser and device'). last_verified left null since none of this was independently re-rendered by me beyond the WebFetch summarization pass -- treat opt_out_url/opt_out_email as WebFetch-sourced from a live page but not human-eyeballed.",
    "instructions_md": "1. Email privacy@throtle.io from an address you control, stating your full name and that you are submitting a CCPA/CPRA \"Do Not Sell or Share My Personal Information\" and deletion request covering any data Throtle holds or has shared through its Consumer Graph / identity-resolution products.\n2. Separately, visit https://optout.thrtle.com/optout in every browser and on every device you use; this sets a browser-level opt-out cookie for Throtle's data management platform (DMP) and must be repeated per browser/device, since it does not work if third-party cookies are blocked.\n3. If you want a documented Data Subject Access Request instead of (or in addition to) the email, look for the \"Data Subject Access Requests\" link on throtle.io/privacy/ (routes to a third-party privacypillar.com DSAR form) and fill it out with your contact details.\n4. You can also call Throtle's toll-free privacy line at (866) 672-5235, or mail a written request to: ATTN: Privacy Officer, Throtle, Inc., 141 West Front Street, Suite 312, Red Bank, NJ 07701.\n5. Throtle states it will complete processing of opt-out requests within 15 days of receipt.\n6. Because Throtle is an identity-resolution vendor that links your PII to ad-tracking IDs on behalf of other marketers (not a site where you have a visible profile), there is no listing URL to reference -- your request should simply assert your CCPA/CPRA rights and ask Throtle to confirm removal from its Consumer Graph / Tag / Crosswalks products.",
    "link_status": "live"
+  },
+  {
+   "id": "toptopleads-com",
+   "name": "TopTop Leads (AdSwapper)",
+   "domain": "toptopleads.com",
+   "category": "lead_generation",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.toptopleads.com/privacy-policy#do-not-sell",
+   "opt_out_email": "info@toptopleads.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "none",
+   "required_fields": [
+    "email",
+    "phone"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-06 by the daily maintainer from California's data broker registry (row toptopleads.com, AdSwapper Inc, DBA TopTop Leads; rights_url https://www.toptopleads.com/privacy-policy). The privacy policy (HTTP 200, last updated November 24, 2026) says TopTop Leads is a lead generation company that sells quote requests from its consumer brand sites (roofremake.com, windowsrenew.com, gutterrenew.com, betterbathquote.com, toptopservices.com, saveonautoplans.com, insurecarfast.com, greensolarhub.com) to contractors, insurance agents, carriers and lead aggregators; auto-insurance leads typically go to three to five buyers. Home-improvement and insurance lead generator: priority standard. Its 'Do Not Sell or Share My Personal Information' section says to email info@toptopleads.com with the subject 'Do Not Sell My Personal Information' and the phone number and email you submitted; no account or identity verification is needed and opt-outs are processed within 15 business days. Other rights requests go to the same address with the subject 'Privacy Request', stating the right and your state, and are verified by matching against their records. Revoking consent to calls/texts: reply STOP, tell the caller, or email with subject 'Revoke Consent'. The policy says an opt-out stops future sales only, not contact from buyers who already received the lead. Plain email route -> tier auto; opt-outs need no verification -> verification none. phone is in required_fields because the policy asks for the phone number you submitted to locate records. No form exists. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Email info@toptopleads.com with the subject line \"Do Not Sell My Personal Information\".\n2. Include the phone number and email address you entered on any quote form (roof, window, gutter, bath, solar or auto-insurance quote sites such as roofremake.com or insurecarfast.com), so they can find your records. If you remember the site and the approximate date, add those too.\n3. To have your data deleted as well, send a second email to the same address with the subject \"Privacy Request\", say you are requesting deletion and which state you live in. They verify deletion requests by matching your details against their records.\n4. TopTop Leads says opt-outs are processed within 15 business days. The opt-out stops future sales only; a contractor or insurer that already bought your lead has its own copy, so tell them to stop contacting you as well.",
+   "link_status": "unknown"
   },
   {
    "id": "acquiredirect-com",
