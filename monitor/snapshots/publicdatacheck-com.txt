@@ -6,9 +6,11 @@ you provide will only be used to process your request. We will not sell the info
 Please see our Privacy
 Policy for more information.
 Request Type*
-Do Not Sell My Info
-Delete My Info
-Request a Copy
+Suppress My Public Records
+Profile (Website Search Results)
+Delete My Account Data
+Request a Copy of My Account
+Data
 Please select a request type.
 Customer ID
 Customer ID is required.
@@ -105,11 +107,10 @@ consumer information contained in our systems within 30 days.
 If the identity verification process is unsuccessful, then you will receive a message indicating that we
 were unable to match the submitted name and email address to a record in our system.
 Frequently Asked Questions
-Do Not Sell My Info/Opt-Out Instructions & FAQ
+How Do I Suppress My Public Records Profile?
 We provide a quick and easy process to remove your information from our People Reports. Just search
-our database using the form above and select the record you would like to opt-out. We will then send
-you a verification email. Simply confirm the request by clicking the link in the verification email.
-Once complete, we will send you an email confirming that your opt out has been processed.
+our database using the form above, select the record you would like to suppress, and complete the
+verification. Once completed, you will receive an email confirming your suppression.
 Daniel’s Law / Covered Persons Request
 If you are a Covered Person as defined by Daniel’s Law and do not want to use the automated
 opt-out, please contact us for
@@ -167,6 +168,6 @@ No
 Submit
 Notice
 If you have never had an account with us, then we have not collected personal information from you. Please
-submit a request for Do Not Sell My Information if you would like to opt out from having publicly available
-information displayed in our search reports.
+submit a request for Suppress My Public Records Profile if you would like to suppress publicly available
+information from being displayed in our search reports.
 Close
