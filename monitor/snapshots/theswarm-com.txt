@@ -460,13 +460,11 @@ ASK AN AI ABOUT THE SWARM
 DATA
 Relationship DataPeople & Job ChangesCompanies & Fundraising
 Products
-Deep MapperData APIDocumentationSaaS ApplicationPricingTrust Center | SOC 2
+Deep MapperWeb ApplicationData APIPricingDocumentation
 USE CASES
-Overview | 2minFor BuildersFor Sales TeamsFor InvestorsFor Founders
+Overview | 2minCase StudiesFor BuildersFor Sales TeamsFor InvestorsFor Founders
 RESOURCES
-Case Studies
-Help Center
-Communitygotonetwork.comEventsRelationship IntelligenceTestimonials
+Help CenterTrust Center | SOC 2Swarm PlaysSwarm EventsSwarm CommunityRelationship Intelligencegotonetwork.comTestimonials
 company
-AboutInsightsEarly Stage ProgramAgency Partner ProgramDo Not SellCookie SettingSubscribeContact
+AboutInsightsEarly Stage ProgramAgency Partner ProgramDo Not SellCookie SettingSubscribeContact Us
 Privacy PolicyTerms & Conditions
