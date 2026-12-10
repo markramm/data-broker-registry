@@ -1,5 +1,5 @@
 Your Privacy Choices - USA | LiveRamp
-LiveRamp is now part of Publicis Groupe! Meet the industry’s first plug-and-play AI growth engine.
+Join us at RampUp 2027, Feb 23-25! Save $200 when you register before Dec. 31. Register Now
 Your Privacy Choices
 Types of Requests
 This portal supports consumer requests related to personal information that we process as a business on our own behalf in accordance with the US State Privacy Laws.
@@ -75,12 +75,12 @@ If you are planning to submit both a Deletion Request and an Access Request, we 
 Please note that if you choose to have us delete your information, you will still continue to receive ads online. If your goal is to minimize personalized ads by LiveRamp customers who use our services and otherwise minimize their ability to transfer personal information about you, we recommend that you submit an Opt out Request instead of, or before submitting, a Deletion Request.
 What is the difference between an Access Request and a Category Access Request?
 Residents of states with enacted comprehensive privacy laws have the right to request both the specific pieces of personal information held by LiveRamp (Access Request) and the categories of personal information held by LiveRamp (Category Access Request).
-However, to receive an Access Request, a consumer must pass three different levels of identity verification requirements, while a Category Access Request only requires a consumer to pass two different levels of identity verification.
+However, to receive an Access Request, a consumer must pass three different levels of identity verification requirements, while a Category Access Request only requires a consumer to pass one level of identity verification.
 What do I need in order to make an Access Request?
 To make an Access Request as an individual, you will need to provide the following:
 Verifiable proof of your identity (such as a driver’s license)
 Verifiable proof of residency in a regulated state
-Note: If you’re unable to provide a government-issued photo ID, you can prove your residency information by emailing one (1) of the following documents to us at consumercare@liveramp.com
+Note: If you’re unable to provide a government-issued photo ID, you can prove your residency information using (1) of the following documents:
 A current, dated (not older than three months) utility bill;
 A dated tenant agreement/house purchase deed;
 Employer certificate for proof of residence;
@@ -107,15 +107,8 @@ Email
 Once you have completed the steps above, a LiveRamp consumer care representative will contact you to complete your request.
 What do I need in order to make a Deletion Request?
 To make a Deletion Request as an individual, you will need to provide the following:
-Verifiable proof of your identity (such as a driver’s license)
-Verifiable proof of residency in a regulated state
-Note: If you’re unable to provide a government-issued photo ID, you can prove your residency information by emailing one (1) of the following documents to us at consumercare@liveramp.com
-A current, dated (not older than three months) utility bill;
-A dated tenant agreement/house purchase deed;
-Employer certificate for proof of residence;
-ID card issued by an educational institution that lists the address; OR
-Voter registration card
-An active email address. (When submitting a request, please check your spam folder for correspondence from LiveRamp.)
+Verifiable proof of your identity. You will be asked to verify your identity through knowledge-based questions.
+Verification of your active email address. (When submitting a request, please check your spam folder for correspondence from LiveRamp.)
 If you do not have one of the above requirements, you may also exercise your rights by calling our toll-free number.
 Step 1: Call (844) 678-0045
 Step 2: Enter the applicable service code:
@@ -192,13 +185,13 @@ As a resident of a US state that has enacted a comprehensive privacy law you hav
 For this type of request, you first need to request an Access Report. If you identify anything in the Access Report as inaccurate, you have the right to request that LiveRamp correct the inaccuracies. Instructions for submitting a correction request will be provided with the Access Report. Upon receipt of a valid Correction Request, LiveRamp will remove the information identified as inaccurate from our systems.
 We only hold the information from an Access Request for a short period of time, as necessary to complete the request. So we ask that you submit Correction Requests within 30 days of receiving your Access Request so that we still have the information from the Access Request available to take the requested corrective action.
 How do I delete the data that LiveRamp knows about me?
-In order to delete the information we have about you, you’ll need to make a Deletion Request through this portal. As part of the deletion process, you’ll be asked to provide proof of residency in a protected state and verify your identity through knowledge-based questions.
+In order to delete the information we have about you, you’ll need to make a Deletion Request through this portal. As part of the deletion process, you’ll be asked to verify your email and your identity through knowledge-based questions.
 What is the difference between a Deletion Request and an Opt out Request?
 An Opt out request, (called “Do Not Sell or Share My Personal Information” and “Limit the Use of My Sensitive Personal Information” in California) is more effective than a Deletion Request to minimize personalized advertising by clients using our services, to prevent clients from transferring your personal information, and to prevent LiveRamp from selling your personal information in the future.
 How long does LiveRamp have to respond to my Request?
 We will respond to your opt out request within 15 days of receiving your request.
 We will respond to your Access, Category, Correction or Deletion Request within 45 days of receiving your request. If we need more time to process your request, we will notify you within the first 45 days and will request an extension for up to an additional 45 days. If we find that we are unable to respond to your request, we will let you know why and provide your rights to appeal our decision.
-We will respond to an Appeal request within 60 days of receiving your request.
+We will respond to an Appeal request within 45 days of receiving your request.
 I opted out. Why am I still seeing advertisements?
 Opting out of LiveRamp through our opt out channels does not disable advertisements altogether. Instead, opting out means that LiveRamp services will no longer be used to facilitate targeted advertising to your browser, device, or email address. In other words, you will still see advertisements, but they will be less relevant to you.
 We recommend that you also opt out using the Digital Advertising Alliance’s (DAA) opt out page. This solution will give you broader reach in opting out of ads based on your interests.

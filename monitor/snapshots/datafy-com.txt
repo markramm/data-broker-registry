@@ -269,7 +269,7 @@ Additional Notes
 * Signature
 Submit Request
 Obtaining your Mobile Advertising ID
-One of the identifiers that we use most often at Datafy is the Mobile Advertising ID (MAID), which is also referred to in their platform-specific forms as the ID for Advertisers (IDFA) on Apple devices or the Advertising ID (ADID) on Android devices. We require this ID in your request, otherwise we will not be able to match your personal data. The instructions for obtaining this ID varies based on your platform. The ID generally has the format of AAAAAAAA-BBBB-CCCC-1111-222222220000 with 5 blocks of characters separated by hyphens.
+One of the identifiers that we use most often at Datafy is the Mobile Advertising ID (MAID), which is also referred to in their platform-specific forms as the ID for Advertisers (IDFA) on Apple devices or the Advertising ID (ADID) on Android devices. Providing this ID in your request is optional but strongly recommended. The instructions for obtaining this ID varies based on your platform. The ID generally has the format of AAAAAAAA-BBBB-CCCC-1111-222222220000 with 5 blocks of characters separated by hyphens.
 For Android Devices
 For most Android devices, you can find your ADID in the Settings app on your mobile device. Go to Settings, then “Privacy” followed by “Ads.” Please contact your device manufacturer for more specific instructions.
 For Apple Devices
