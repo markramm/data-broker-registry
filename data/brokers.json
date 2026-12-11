@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:c94ab7454ebcb175d183e1250e388b35a024b72783ce48b2befc7e90080d7cef",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 598,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 695,
+  "unverified_count": 562,
   "tiers": {
    "guided": 346,
-   "assisted": 160,
+   "assisted": 162,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 221,
    "standard": 238
   }
  },
@@ -5106,6 +5106,39 @@
    "link_status": "live"
   },
   {
+   "id": "bestpickreports-com",
+   "name": "Best Pick Reports",
+   "domain": "bestpickreports.com",
+   "category": "home_services_lead_gen",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.bestpickreports.com/do-not-sell",
+   "opt_out_email": "privacy@bestpickreports.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "vcdpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-09 by the daily maintainer from California's data broker registry (Best Pick Reports, LLC; rights_url www.bestpickreports.com). The homepage footer links to /do-not-sell, which I fetched (HTTP 200). It is a 'Do Not Sell My Personal Information' form: first and last name, email address(es) and phone number(s) (both may be comma-separated lists, 'associated with your account'), street address (marked optional), a state-of-residence dropdown, ZIP code, and two checkboxes, 'Do Not Sell My Personal Information' and 'Delete My Personal Information', then 'Submit Privacy Request'. The page says the rights apply under California, Colorado, Connecticut, Utah and Virginia law, and that identity is verified before a request is processed. The page config carries only a reCAPTCHA v3 site key (the v2 key is empty), so there is no visible challenge. Following the same call as cuebiq-com and liftengine-com, captcha is false and the tier is assisted. Nothing was submitted, so what verification looks like afterwards was not observed. The privacy policy (/content/privacy-policy, HTTP 200, last updated July 30, 2026) is shared by Ignite Visibility and its affiliates (Best Pick Reports LLC, Five Star Rated LLC, Remodeling.com LLC and others). It says they may sell or license personal data in pseudonymous form (hashed emails and phone numbers, project information, inferences) to ad platforms and data buyers. It also gives privacy@bestpickreports.com as the contact for privacy requests. Sister sites: fivestarrated-com and remodeling-com. Homeowner lead-gen and contractor directory, not people-search, so priority is high. last_verified null.",
+   "instructions_md": "1. Go to https://www.bestpickreports.com/do-not-sell.\n2. Enter your first and last name, then every email address and phone number you have used with Best Pick Reports, separated by commas.\n3. Pick your state of residence and enter your ZIP code. The street address is optional.\n4. Under \"Privacy Actions\", tick \"Do Not Sell My Personal Information\" and, if you want your records erased too, \"Delete My Personal Information\".\n5. Click \"Submit Privacy Request\". Best Pick Reports says it will verify your identity before acting, so watch your email for a follow-up.\n6. The form names California, Colorado, Connecticut, Utah and Virginia residents. If you live elsewhere, or get no response, email privacy@bestpickreports.com with the same request.\n7. Five Star Rated and Remodeling.com belong to the same company group but have their own forms. Submit those too if you have used them.",
+   "link_status": "unknown"
+  },
+  {
    "id": "bigdbm-com",
    "name": "BIGDBM",
    "domain": "bigdbm.com",
@@ -7233,6 +7266,39 @@
    "notes": "FMAdata (First Movers Advantage, LLC) explicitly self-identifies on its own site as 'a registered data broker under applicable state laws, including under Texas law.' It sells a 'Comprehensive In-Market Properties Database' and 'Homeowners With New and Pending Listings' -- real-estate/homeowner sales-lead data -- to banking, insurance, mortgage, and home-improvement businesses, making it a genuine consumer data broker despite the B2B customer base. WebFetch confirmed a dedicated opt-out form at /opt-out-requests/new requiring full name, address, and a request-type selector (opt out / disclosure / deletion), plus an 'authorized agent' toggle, and a printable PDF alternative for mailing to their Privacy Desk; no fee is mentioned. CAPTCHA presence and ID requirements could not be confirmed from the fetched content, so left at defaults (false) rather than guessed, and tier kept guided given the multi-field form. The legacy CSV's privacy@fmadata.com was NOT found anywhere on the live site (no email address of any kind appeared in either the homepage or opt-out-form fetch) -- deliberately not used. opt_out_url is the confirmed live form URL. people_search left false: this sells property/homeowner marketing data, not general identity/address people-lookup profiles. 2026-10-15 maintainer re-check (Refs page-monitor #21): fetched /opt-out-requests/new (HTTP 200). The form has a visible hCaptcha widget (div.h-captcha with a sitekey), so captcha -> true (tier was already guided). Required fields seen: request type, name, street address, city, state, postal code, and an authorized-agent yes/no. Nothing was submitted.",
    "instructions_md": "1. Go to https://www.fmadata.com/opt-out-requests/new.\n2. Select the request type: opt out of sale/sharing, request disclosure of data held, or request deletion.\n3. Enter your full name and address so FMAdata can match your record in its homeowner/property database.\n4. If submitting on someone else's behalf, indicate \"authorized agent\" and provide the agent's name.\n5. Complete the CAPTCHA and submit the form; alternatively, FMAdata offers a printable PDF version of this same request that can be mailed to their Privacy Desk if you prefer not to submit personal information online.\n6. No opt-out-specific email address was found on the live site -- use the web form or mail option above rather than emailing FMAdata directly.",
    "link_status": "live"
+  },
+  {
+   "id": "fivestarrated-com",
+   "name": "Five Star Rated",
+   "domain": "fivestarrated.com",
+   "category": "home_services_lead_gen",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.fivestarrated.com/do-not-sell",
+   "opt_out_email": "privacy@fivestarrated.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "vcdpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-09 by the daily maintainer from California's data broker registry (Home Contractors Review, LLC, d/b/a Five Star Rated; rights_url www.fivestarrated.com). The homepage footer links to /do-not-sell, which I fetched (HTTP 200). It is a server-rendered 'DO NOT SELL MY PERSONAL INFORMATION' form that posts to /Compliance/DoNotSellFormSubmit. Required: first name, last name, emails, phone numbers, state of residence (California, Colorado, Connecticut, Utah, Virginia or Other) and ZIP code. Street address is optional. There are two checkboxes, 'Do Not Sell My Personal Information' and 'Delete My Personal Information'. The page says only verifiable requests from residents of those five states can be fulfilled, and that Five Star Rated may contact you to verify your identity. It loads Google reCAPTCHA v3 (api.js?render=..., hidden recaptureToken field) with no visible widget. Following the same call as cuebiq-com and liftengine-com, captcha is false and the tier is assisted. Nothing was submitted. The privacy policy (/privacy-policy, HTTP 200) is the Ignite Visibility affiliate policy that also covers Best Pick Reports and Remodeling.com. It allows sale or licensing of pseudonymous personal data (hashed emails and phone numbers, inferences) to ad platforms and data buyers, and gives privacy@fivestarrated.com as the privacy contact. Sister sites: bestpickreports-com and remodeling-com. Homeowner lead-gen and contractor directory, not people-search, so priority is high. last_verified null.",
+   "instructions_md": "1. Go to https://www.fivestarrated.com/do-not-sell.\n2. Enter your first and last name, the email addresses and the phone numbers you have used with Five Star Rated.\n3. Choose your state of residence and enter your ZIP code. The street address is optional.\n4. Tick \"Do Not Sell My Personal Information\" and, if you also want your records erased, \"Delete My Personal Information\".\n5. Click \"Submit\". Five Star Rated says it may contact you to verify your identity, so watch your email.\n6. The form only promises to fulfil requests from California, Colorado, Connecticut, Utah and Virginia residents. If you live elsewhere, or get no response, email privacy@fivestarrated.com with the same request.\n7. Best Pick Reports and Remodeling.com belong to the same company group but have their own forms. Submit those too if you have used them.",
+   "link_status": "unknown"
   },
   {
    "id": "focus-usa-com",
