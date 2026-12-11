@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:f105fd3fb222cee2814e9df663b8f507eaf7ab9c7fd29121399f52ecf2e02ea1",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
    "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "assisted": 162,
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 221,
+   "standard": 239
   }
  },
  "brokers": [
@@ -6145,7 +6145,7 @@
    "tier": "assisted",
    "priority": "high",
    "method": "form",
-   "opt_out_url": "https://privacycompliance.biz/other-dbusa/",
+   "opt_out_url": "https://privacycompliance.biz/",
    "opt_out_email": "consult@databaseusa.com",
    "phone": "877-831-0101",
    "captcha": false,
@@ -6163,9 +6163,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch confirmed databaseusa.com's privacy policy describes it as a Direct Marketing Association member selling consumer lists (names, addresses, emails, phone numbers, interest/preference 'Data Segments') and business-contact data sourced from public directories/filings -- a genuine marketing data broker with meaningful consumer-data holdings. The site's footer 'Remove My Name/Opt-Out' link leads to an externally hosted compliance form at privacycompliance.biz/other-dbusa/, which WebFetch confirmed asks for email, full name, and state, with no CAPTCHA visible in the fetched content -- classified assisted. Privacy policy states processing can take 30-60 days and lists consult@databaseusa.com and 877-831-0101 as contacts; legacy CSV also listed alex.elliott@databaseusallc.com as a secondary contact, not independently re-confirmed today, so only the policy-confirmed address is used. Not independently re-rendered today -- last_verified left null.",
-   "instructions_md": "1. Go to https://privacycompliance.biz/other-dbusa/, DatabaseUSA's externally hosted opt-out form (linked from the \"Remove My Name/Opt-Out\" link in the databaseusa.com footer).\n2. Enter your valid email address, full name, and state as requested.\n3. Submit the form; DatabaseUSA's privacy policy states removal requests can take 30-60 days to fully process across their systems.\n4. If the form is unavailable, email consult@databaseusa.com directly and request removal/opt-out under CCPA, or call 877-831-0101.\n5. Because DatabaseUSA aggregates from public directories, filings, and third-party sources on an ongoing basis, periodically re-check and repeat if your information reappears.",
-   "link_status": "live"
+   "notes": "WebFetch confirmed databaseusa.com's privacy policy describes it as a Direct Marketing Association member selling consumer lists (names, addresses, emails, phone numbers, interest/preference 'Data Segments') and business-contact data sourced from public directories/filings -- a genuine marketing data broker with meaningful consumer-data holdings. The site's footer 'Remove My Name/Opt-Out' link leads to an externally hosted compliance form at privacycompliance.biz/other-dbusa/, which WebFetch confirmed asks for email, full name, and state, with no CAPTCHA visible in the fetched content -- classified assisted. Privacy policy states processing can take 30-60 days and lists consult@databaseusa.com and 877-831-0101 as contacts; legacy CSV also listed alex.elliott@databaseusallc.com as a secondary contact, not independently re-confirmed today, so only the policy-confirmed address is used. Not independently re-rendered today -- last_verified left null. Updated 2026-12-05 by the daily maintainer after page-monitor #307: https://privacycompliance.biz/other-dbusa/ now returns HTTP 404 (plain fetch), although databaseusa.com's footer still links to it. The site root, https://privacycompliance.biz/ (HTTP 200, title 'ccpa opt-out | DatabaseUSA.com'), now carries the same DatabaseUSA request form: email, full name and state, a Contact Form 7 form with an invisible reCAPTCHA v3 (render=<sitekey>, no checkbox), so captcha stays false. Its intro is worded for California (CCPA) consumers, while the old page addressed all US consumers. Its menu links state-specific DBUSA pages (for example 'California \u2013 DBUSA', https://privacycompliance.biz/?page_id=1317, the same form). Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Go to https://privacycompliance.biz/, DatabaseUSA's externally hosted privacy-request site. (The \"Remove My Name/Opt-Out\" link in the databaseusa.com footer points to an older address on this site that now shows \"404 Not Found\".) The form is on the home page; the menu also lists a page for your state (for example \"California \u2013 DBUSA\") with the same form.\n2. Enter your email address, full name, and state.\n3. Submit the form; DatabaseUSA's privacy policy states removal requests can take 30-60 days to fully process across their systems.\n4. If the form is unavailable, email consult@databaseusa.com directly and request removal/opt-out under CCPA, or call 877-831-0101.\n5. Because DatabaseUSA aggregates from public directories, filings, and third-party sources on an ongoing basis, periodically re-check and repeat if your information reappears.",
+   "link_status": "unknown"
   },
   {
    "id": "datafy-com",
@@ -7329,6 +7329,38 @@
    "link_status": "unknown"
   },
   {
+   "id": "fourthwall-tv",
+   "name": "FourthWall Media",
+   "domain": "fourthwall.tv",
+   "category": "media_marketing_data_broker",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://www.fourthwall.tv/donotsellorshare-fourthwall",
+   "opt_out_email": "privacypolicy@fourthwall.tv",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-05 by the daily maintainer from California's data broker registry (FourthWall Media, Inc.; registry contact californiadrop@fourthwall.tv; rights URLs /privacy-fourthwall and /donotsellorshare-fourthwall). A plain fetch of https://www.fourthwall.tv/privacy-fourthwall (HTTP 200) has a California notice. It says FourthWall collects household identifiers, household IP address, TV viewing data (what, when and for how long) and household demographics such as age and gender. It treats disclosures of identifiers and inferences to analytics and advertising partners as a 'sale'. Its 'How to exercise these rights' section links the Do Not Sell or Share form and gives privacypolicy@fourthwall.tv. It says it may ask for name, email, address or ZIP code and phone to verify you, and that it honors Global Privacy Control. A plain fetch of https://www.fourthwall.tv/donotsellorshare-fourthwall (HTTP 200, Wix) shows a form with first and last name and email (required) and optional phone, street address, city, state, ZIP and country. The form includes Wix's CAPTCHA component, a required checkbox in a 304x78 box (a reCAPTCHA v2 checkbox). Because the policy also gives an email address and that has no CAPTCHA, method is email and tier auto, and captcha refers to the email route; the form is the alternative. TV-viewing data with a working opt-out, so priority high. Nothing was submitted and no email was sent; last_verified null.",
+   "instructions_md": "1. Email privacypolicy@fourthwall.tv.\n2. Say you are opting out of the sale and sharing of your personal information and asking FourthWall to delete it. If you live in California, say you are making the request under the CCPA.\n3. FourthWall's data is tied to households (TV viewing and household IP), so give your full name, email address and home address (or at least your ZIP code) so it can find your household. It may ask for your phone number to verify you.\n4. Alternatively, fill in the form at https://www.fourthwall.tv/donotsellorshare-fourthwall (first and last name and email are required; add your address so it can match your household). It shows a \"not a robot\" check.\n5. If you use a browser that sends Global Privacy Control, FourthWall says it treats that as an opt-out for that browser too.",
+   "link_status": "unknown"
+  },
+  {
    "id": "fushiamedia-com",
    "name": "Fushia Media LLC",
    "domain": "fushiamedia.com",
@@ -8394,6 +8426,37 @@
    "link_status": "live"
   },
   {
+   "id": "matchbookdata-com",
+   "name": "Matchbook Data",
+   "domain": "matchbookdata.com",
+   "category": "location_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.matchbookdata.com/your-privacy-choices/",
+   "opt_out_email": "privacy@matchbookdata.com",
+   "phone": "+1 (855) 716-3196",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-05 by the daily maintainer from California's data broker registry (Matchbook Data, LLC; privacy@matchbookdata.com; rights URLs /privacy-policy/ and /your-privacy-choices/). The site sells audience and identity data for CTV/OTT targeting, cross-platform targeting and identity-graph augmentation. A plain fetch of https://www.matchbookdata.com/your-privacy-choices/ (HTTP 200, 'Your Privacy Choices') says you can opt out of the collection, use and sale of your personal information, including data that may reveal your mobile device's precise location, ask for deletion (including from recipients' databases), and limit use of sensitive data. Requests go through the form on that page, by phone at +1 (855) 716-3196, or by email to privacy@matchbookdata.com. Matchbook needs your Device ID, either the device's Advertising ID or an app's Installation ID, plus an email address for its reply. The page says to find an Installation ID on the app's privacy support screen or by asking the app publisher. The form is an Elementor form with two required fields, Device ID and Email, and has no CAPTCHA script or widget, so tier is assisted. required_fields 'other' is the device ID. Precise-location data, so priority high. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Find your phone's advertising ID. On iOS: Settings \u2192 Privacy & Security \u2192 Apple Advertising (or check an app's privacy screen). On Android: Settings \u2192 Google \u2192 Ads (or Settings \u2192 Privacy \u2192 Ads). Matchbook can also use an app's \"Installation ID\": look on the app's privacy or support screen, or ask the app's publisher for it.\n2. Go to https://www.matchbookdata.com/your-privacy-choices/.\n3. In the form near the bottom, enter the Device ID from step 1 and an email address where Matchbook can reply, then click Submit. Repeat for each device.\n4. On the same page you can also ask Matchbook to delete your data and to tell the companies it shared it with to delete it. To do that, or if you prefer, email privacy@matchbookdata.com or call +1 (855) 716-3196 with your device ID and say what you want: opt out of sale, delete, and/or limit use of your sensitive (location) data.\n5. To limit future collection, turn off or reset your advertising ID and turn off app tracking (iOS: Settings \u2192 Privacy & Security \u2192 Tracking).",
+   "link_status": "unknown"
+  },
+  {
    "id": "digdevdirect-com",
    "name": "Media Direct, Inc.",
    "domain": "digdevdirect.com",
@@ -9329,8 +9392,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Curled researchusallc.com directly: page title is 'ResearchUSA is now DatabaseUSA' and the page body is a JS redirect to databaseusa.com/index.php/researchusa/, confirming ResearchUSA (the entity behind researchusallc.com) has been folded into DatabaseUSA, a B2B/consumer marketing-data broker. DatabaseUSA's site links to a dedicated state-by-state privacy-rights portal at privacycompliance.biz, including a California/CCPA opt-out page that resolves to ccpa-optout.com/databaseusa-ccpa/ -- fetched that page directly and found a Contact Form 7 web form (with reCAPTCHA field present in the HTML) requiring only full name and email, plus a general 'Remove My Name/Opt-Out' path at privacycompliance.biz/other-dbusa/ for residents of states without a specific statute page. No ID or phone required. Tier assisted (simple form, CAPTCHA-gated) rather than guided since fields are minimal.",
-   "instructions_md": "1. Note that researchusallc.com is a legacy/rebranded domain -- it now redirects to DatabaseUSA.com, and opt-outs are processed through DatabaseUSA's privacy-compliance portal, not on researchusallc.com itself.\n2. If you are a California resident, go to the [DatabaseUSA CCPA opt-out page](https://ccpa-optout.com/databaseusa-ccpa/).\n3. If you live in a different state, use the corresponding state-specific page linked from [DatabaseUSA's privacy compliance hub](https://privacycompliance.biz/), or the general [\"Remove My Name/Opt-Out\"](https://privacycompliance.biz/other-dbusa/) page if your state isn't listed.\n4. Fill in your full name and email address in the form and complete the reCAPTCHA verification.\n5. Submit the request. DatabaseUSA may follow up by email to verify your identity before removing your information from marketing data files.\n6. Re-check periodically, since marketing data brokers regularly re-license and re-append consumer data from third-party sources.",
+   "notes": "Curled researchusallc.com directly: page title is 'ResearchUSA is now DatabaseUSA' and the page body is a JS redirect to databaseusa.com/index.php/researchusa/, confirming ResearchUSA (the entity behind researchusallc.com) has been folded into DatabaseUSA, a B2B/consumer marketing-data broker. DatabaseUSA's site links to a dedicated state-by-state privacy-rights portal at privacycompliance.biz, including a California/CCPA opt-out page that resolves to ccpa-optout.com/databaseusa-ccpa/ -- fetched that page directly and found a Contact Form 7 web form (with reCAPTCHA field present in the HTML) requiring only full name and email, plus a general 'Remove My Name/Opt-Out' path at privacycompliance.biz/other-dbusa/ for residents of states without a specific statute page. No ID or phone required. Tier assisted (simple form, CAPTCHA-gated) rather than guided since fields are minimal. Updated 2026-12-05 by the daily maintainer (see page-monitor #307/#315 on the sibling DatabaseUSA and Infofree entries): the general page https://privacycompliance.biz/other-dbusa/ that step 3 linked now returns HTTP 404, so step 3 points to the hub's state pages instead. 'California \u2013 Researchusallc' (https://privacycompliance.biz/?page_id=974, HTTP 200, title 'ccpa opt-out | ResearchUSAllc.com') is a ResearchUSAllc CCPA/CPRA request page with an email / full name form. ccpa-optout.com, the opt_out_url, could not be reached from the maintainer's network today (connection dropped twice), and the page monitor has also missed it twice, so it is unconfirmed rather than known broken and was left unchanged. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Note that researchusallc.com is a legacy/rebranded domain -- it now redirects to DatabaseUSA.com, and opt-outs are processed through DatabaseUSA's privacy-compliance portal, not on researchusallc.com itself.\n2. If you are a California resident, go to the [DatabaseUSA CCPA opt-out page](https://ccpa-optout.com/databaseusa-ccpa/).\n3. If you live in a different state, use the corresponding state-specific page linked from [DatabaseUSA's privacy compliance hub](https://privacycompliance.biz/), such as \"California \u2013 Researchusallc\" (https://privacycompliance.biz/?page_id=974). If your state isn't listed, use the form on the hub's home page. (The general \"Remove My Name/Opt-Out\" page at privacycompliance.biz/other-dbusa/ now shows \"404 Not Found\".)\n4. Fill in your full name and email address in the form and complete the reCAPTCHA verification.\n5. Submit the request. DatabaseUSA may follow up by email to verify your identity before removing your information from marketing data files.\n6. Re-check periodically, since marketing data brokers regularly re-license and re-append consumer data from third-party sources.",
    "link_status": "live"
   },
   {
@@ -13713,6 +13776,38 @@
    "link_status": "live"
   },
   {
+   "id": "everleads-com",
+   "name": "Everleads (ListsOnline.com)",
+   "domain": "everleads.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://everleads.com/do-not-sell",
+   "opt_out_email": "privacy@everleads.com",
+   "phone": "800-734-2275",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-05 by the daily maintainer from California's data broker registry (ListsOnline.com, Inc., DBAs Everleads, ListsOnline, Internet Directory Publishers and Stanford Direct; privacy@everleads.com; rights_url https://www.everleads.com/privacy). A plain fetch of https://everleads.com/privacy (HTTP 200, last updated April 8, 2026) says Everleads is a DBA of the Colorado company ListsOnline.com, Inc. and focuses on business and professional data from public filings, directories and third-party compilers, including name, postal address, phone, email, occupation and job title. It sells or shares that data with resellers, data partners and marketers. Every 'click here' link for deletion, opt-out, access and correction in sections 9, 12, 14 and 15 goes to https://everleads.com/do-not-sell. It also accepts deletion requests at 800-734-2275 and asks for first and last name, email and current address. It says it offers these rights to anyone in any state. A plain fetch of /do-not-sell (HTTP 200, 'Do Not Sell or Share My Data') shows one form: first and last name (required), email, street address, city, state and ZIP (optional). It says the details are used only to search for and remove your record. No CAPTCHA script or widget is in the page, so tier is assisted. required_fields lists what the policy asks for, not only the form's required fields. B2B/professional data, so priority standard. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Go to https://everleads.com/do-not-sell (Everleads, formerly ListsOnline).\n2. Enter your first and last name. Also fill in your email address and your current street address, city, state and ZIP code; the privacy policy asks for these so the company can find your record, even though the form only requires your name.\n3. Submit the form. The same request deletes your information and opts you out of its sale or sharing. Everleads says it does this for people in any state, not only California.\n4. If you'd rather not use the form, call 800-734-2275 or email privacy@everleads.com with your first and last name, email address and current address, and ask for your information to be deleted and not sold or shared.\n5. Everleads also trades as ListsOnline, Internet Directory Publishers and Stanford Direct; one request covers its whole database.",
+   "link_status": "unknown"
+  },
+  {
    "id": "evertrue-com",
    "name": "EverTrue (EverView HoldCo, Inc.; also DonorSearch)",
    "domain": "evertrue.com",
@@ -14318,7 +14413,7 @@
    "tier": "assisted",
    "priority": "standard",
    "method": "form",
-   "opt_out_url": "https://privacycompliance.biz/other-dbusa/",
+   "opt_out_url": "https://privacycompliance.biz/",
    "opt_out_email": null,
    "phone": null,
    "captcha": false,
@@ -14336,9 +14431,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch on infofree.com confirmed it sells access to consumer and business contact databases (advertised '245 Million Consumers', '50 Million Executives with Email', '22 Million Businesses') for sales-lead generation -- a genuine marketing data broker. Legacy CSV email (bob@infofree.com) looks like a personal/sales contact rather than a privacy channel, so not used as opt_out_email. The site's own footer 'Remove My Name/Opt-Out' link points to a shared multi-brand opt-out portal (privacycompliance.biz/other-dbusa/) covering Infofree and its sibling DatabaseUSA-family brands (AtoZdatabases, Salesflower, ResearchUSA, HDML). WebFetch on that portal confirmed a form requiring only email, full name, and state (a state field, mapped here to 'other' in required_fields), no CAPTCHA visible in the fetched content, and no login. Business/consumer contact list broker rather than a people-search product built around lookups, so priority standard.",
-   "instructions_md": "1. Go to the [DatabaseUSA-family privacy opt-out portal](https://privacycompliance.biz/other-dbusa/), which Infofree's own site links to as its opt-out mechanism.\n2. Select Infofree (or the relevant related brand, if you're unsure which list you're in) from the portal's options.\n3. Enter your full name, email address, and state, then submit the \"do not sell or share\" / delete request.\n4. No account, login, or CAPTCHA was found on the fetched form. Since this portal also covers sibling brands (AtoZdatabases, Salesflower, ResearchUSA, HDML), consider submitting once per brand if you want full coverage.",
-   "link_status": "live"
+   "notes": "WebFetch on infofree.com confirmed it sells access to consumer and business contact databases (advertised '245 Million Consumers', '50 Million Executives with Email', '22 Million Businesses') for sales-lead generation -- a genuine marketing data broker. Legacy CSV email (bob@infofree.com) looks like a personal/sales contact rather than a privacy channel, so not used as opt_out_email. The site's own footer 'Remove My Name/Opt-Out' link points to a shared multi-brand opt-out portal (privacycompliance.biz/other-dbusa/) covering Infofree and its sibling DatabaseUSA-family brands (AtoZdatabases, Salesflower, ResearchUSA, HDML). WebFetch on that portal confirmed a form requiring only email, full name, and state (a state field, mapped here to 'other' in required_fields), no CAPTCHA visible in the fetched content, and no login. Business/consumer contact list broker rather than a people-search product built around lookups, so priority standard. Updated 2026-12-05 by the daily maintainer after page-monitor #315: https://privacycompliance.biz/other-dbusa/ now returns HTTP 404 (plain fetch), although infofree.com's footer still links to it. The site root, https://privacycompliance.biz/ (HTTP 200), is now the portal's landing page: a menu of state- and brand-specific request pages plus a DatabaseUSA request form. The Infofree California page, 'California \u2013 Infofree' (https://privacycompliance.biz/?page_id=764, HTTP 200), is a CCPA/CPRA request page for Infofree.com with the same email / full name / state form and an invisible reCAPTCHA v3 (render=<sitekey>, no checkbox), so captcha stays false. The menu also lists Infofree pages for Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota and other states. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Go to the [DatabaseUSA-family privacy portal](https://privacycompliance.biz/). (The \"Remove My Name/Opt-Out\" link in infofree.com's footer points to an older address on this site that now shows \"404 Not Found\".)\n2. In the menu, open the Infofree page for your state, such as \"California \u2013 Infofree\" (https://privacycompliance.biz/?page_id=764). If your state has no Infofree page, use the form on the portal's home page.\n3. Enter your email address, full name, and state, then submit the request to opt out of the sale or sharing of your information and delete it.\n4. No account, login, or CAPTCHA was found on the fetched form. Since this portal also covers sibling brands (AtoZdatabases, Salesflower, ResearchUSA, HDML), consider submitting once per brand if you want full coverage.",
+   "link_status": "unknown"
   },
   {
    "id": "infogroup-com",
@@ -15794,8 +15889,8 @@
    "tier": "auto",
    "priority": "standard",
    "method": "email",
-   "opt_out_url": "https://onaudience.com/do-not-sell-my-personal-info/",
-   "opt_out_email": "privacy@onaudience.com",
+   "opt_out_url": "https://onaudience.com/do-not-sell-data/",
+   "opt_out_email": "privacy@privacy.onaudience.com",
    "phone": null,
    "captcha": false,
    "id_required": false,
@@ -15811,8 +15906,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Listed in the California data broker registry (ONAUDIENCE LTD, privacy@onaudience.com). Fetched the rights URL onaudience.com/do-not-sell-my-personal-info/ on 2026-11-21 (HTTP 200). It says California residents can stop OnAudience selling their personal information, either with its 'opt-out automatic tools' or by contacting its data protection officer at privacy@onaudience.com. It needs your Advertising Identifier, and says it holds no names, emails, addresses or phone numbers and can't find you by them. The footer's 'Opt-out' page (onaudience.com/opt-out/), rendered in a headless browser on 2026-11-21 without submitting anything, offers three options: opt out of OnAudience products by email (an email field), opt out of its third-party cookie, and opt out of its Mobile ID (device type plus device ID). Those forms load a reCAPTCHA. The email route to privacy@onaudience.com has no CAPTCHA, so method is email and tier auto, and captcha refers to that route. required_fields is 'other' for the advertising ID. Ad-tech audience data, so priority standard. Not walked through by a human: last_verified null.",
-   "instructions_md": "1. Find your device's advertising ID. On iOS: Settings \u2192 Privacy & Security \u2192 Apple Advertising. On Android: Settings \u2192 Google \u2192 Ads (or Settings \u2192 Privacy \u2192 Ads).\n2. Email privacy@onaudience.com. Say you are a California resident opting out of the sale of your personal information, and include the advertising ID(s) from step 1.\n3. Alternatively, use the forms at https://onaudience.com/opt-out/: one opts out by email address, one sets an opt-out on OnAudience's third-party cookie in the browser you're using, and one takes a mobile device ID. These forms show a reCAPTCHA.\n4. Cookie opt-outs only cover the browser you used. If you clear cookies, set it again.",
+   "notes": "Listed in the California data broker registry (ONAUDIENCE LTD, privacy@onaudience.com). Fetched the rights URL onaudience.com/do-not-sell-my-personal-info/ on 2026-11-21 (HTTP 200). It says California residents can stop OnAudience selling their personal information, either with its 'opt-out automatic tools' or by contacting its data protection officer at privacy@onaudience.com. It needs your Advertising Identifier, and says it holds no names, emails, addresses or phone numbers and can't find you by them. The footer's 'Opt-out' page (onaudience.com/opt-out/), rendered in a headless browser on 2026-11-21 without submitting anything, offers three options: opt out of OnAudience products by email (an email field), opt out of its third-party cookie, and opt out of its Mobile ID (device type plus device ID). Those forms load a reCAPTCHA. The email route to privacy@onaudience.com has no CAPTCHA, so method is email and tier auto, and captcha refers to that route. required_fields is 'other' for the advertising ID. Ad-tech audience data, so priority standard. Not walked through by a human: last_verified null. Updated 2026-12-05 by the daily maintainer after page-monitor #316: /do-not-sell-my-personal-info/ now returns HTTP 404 ('Strona nie zosta\u0142a znaleziona'), and /opt-out/ redirects to /opt-out-confirmation/. The privacy policy (https://onaudience.com/privacy-policy/) now links https://onaudience.com/do-not-sell-data/ (HTTP 200, 'Your Privacy Rights (CCPA, GDPR & Applicable Laws)'). That page has one multi-step request form: choose opt out / access / delete / correct, then Cookie, Mobile Advertising ID (AdID or IDFA) or Email, then a region (California, Europe, rest of world). The email option hashes your address and sends a confirmation email you must click. The form loads reCAPTCHA Enterprise in its invisible score mode (render=<sitekey>, no checkbox). Under 'Alternative Submission Methods' it gives privacy@privacy.onaudience.com, which is also the address the old page showed, so opt_out_email now uses it; the CA registry lists privacy@onaudience.com. The page also points California residents to the state's DROP platform (databroker.ca.gov). Nothing was submitted.",
+   "instructions_md": "1. Find your device's advertising ID. On iOS: Settings \u2192 Privacy & Security \u2192 Apple Advertising. On Android: Settings \u2192 Google \u2192 Ads (or Settings \u2192 Privacy \u2192 Ads).\n2. Email privacy@privacy.onaudience.com. Say you are a California resident opting out of the sale of your personal information (or asking for deletion), and include the advertising ID(s) from step 1.\n3. Alternatively, use the form at https://onaudience.com/do-not-sell-data/: choose what you want (opt out, access, delete), then how (Cookie, Mobile Advertising ID or Email), then your region. The email option sends a confirmation link you must click. The cookie option sets an opt-out cookie in the browser you are using.\n4. California residents can also send one deletion request to all registered data brokers, OnAudience included, through the state's DROP platform at https://databroker.ca.gov.\n5. Cookie opt-outs only cover the browser you used. If you clear cookies, set it again.",
    "link_status": "unknown"
   },
   {
