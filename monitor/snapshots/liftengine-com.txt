@@ -2,7 +2,7 @@ Your Privacy Choices - About LiftBase Data
 Your Privacy Choices
 Your request will be applied to all personal information Blue Hill Marketing Solutions, Inc. (BHMS) holds across its brands and data products, including those operated under the LiftEngine and LaunchPad names. Our records are organized by U.S. residential address. If you have never had a residential address in the United States, we do not hold information about you. Additionally, we do not hold information on minors.
 What Deletion Can and Can’t Do
-Deleting your information stops us from sharing it from now on. Deleting does not affect what’s been shared prior to your request. See our Privacy Policy (last updated Sep. 21, 2026) for more information.
+Deleting your information stops us from sharing it from now on. Deleting does not affect what’s been shared prior to your request. See our Privacy Policy (last updated Dec. 10, 2026) for more information.
 Consumers
 Fill out the form below. It needs JavaScript and an up-to-date browser. If the form doesn’t work for you, print our mail-in form and send it to:
 LiftEngine
@@ -13,7 +13,7 @@ Authorized Agents
 Agents may submit requests on a consumer’s behalf, with the same scope. Agents must first be approved by applying here.
 Privacy Request
 "*" indicates required fields
-Phone
+Name
 This field is for validation purposes and should be left unchanged.
 List*
 Form Started

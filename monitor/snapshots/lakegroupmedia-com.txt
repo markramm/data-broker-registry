@@ -5,7 +5,7 @@ Contact sales
 You have the right to opt out of the sale or sharing of your personal information, the right to request access to the personal information that we maintain about you, the right to request that we delete certain information that we maintain about you, and the right to correct inaccuracies in the personal information we maintain about you.
 Please complete the form below to exercise any of these rights. If you have any questions regarding your rights or our privacy practices, please review our Privacy Policy for additional details.
 If you are an authorized agent submitting a request on behalf of consumers, please use our Authorized Agent Privacy Rights Request Form.
-X/Twitter
+Instagram
 This field is for validation purposes and should be left unchanged.
 First Name(Required)
 Last Name(Required)
@@ -13,12 +13,17 @@ Address(Required)
 Street Address
 Address Line 2
 City
-State *
+State / Province *
 Alabama
 Alaska
+Alberta (CAN)
 American Samoa
 Arizona
 Arkansas
+Armed Forces Americas
+Armed Forces Europe
+Armed Forces Pacific
+British Columbia (CAN)
 California
 Colorado
 Connecticut
@@ -36,6 +41,7 @@ Kansas
 Kentucky
 Louisiana
 Maine
+Manitoba (CAN)
 Maryland
 Massachusetts
 Michigan
@@ -45,34 +51,41 @@ Missouri
 Montana
 Nebraska
 Nevada
+New Brunswick (CAN)
 New Hampshire
 New Jersey
 New Mexico
 New York
+Newfoundland and Labrador (CAN)
 North Carolina
 North Dakota
 Northern Mariana Islands
+Northwest Territories (CAN)
+Nova Scotia (CAN)
+Nunavut (CAN)
 Ohio
 Oklahoma
+Ontario (CAN)
 Oregon
 Pennsylvania
+Prince Edward Island (CAN)
 Puerto Rico
+Quebec (CAN)
 Rhode Island
+Saskatchewan (CAN)
 South Carolina
 South Dakota
 Tennessee
 Texas
-Utah
 U.S. Virgin Islands
+Utah
 Vermont
 Virginia
 Washington
 West Virginia
 Wisconsin
 Wyoming
-Armed Forces Americas
-Armed Forces Europe
-Armed Forces Pacific
+Yukon (CAN)
 State
 ZIP Code
 Email(Required)
