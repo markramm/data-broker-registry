@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:7e24ab4b155307fb5b53a9a9fbe566521c33a7ee96ca1bba78a852900cfe1fac",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "guided": 347,
+   "assisted": 161,
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 222,
    "standard": 238
   }
  },
@@ -5699,6 +5699,37 @@
    "link_status": "broken"
   },
   {
+   "id": "complementics-com",
+   "name": "Complementics",
+   "domain": "complementics.com",
+   "category": "location_data_broker",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://complementics.com/opt-out",
+   "opt_out_email": "privacy@complementics.com",
+   "phone": "312-724-5900",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-04 by the daily maintainer from California's data broker registry (row complementics.com, eContext.ai LLC dba Complementics; rights_url https://www.complementics.com/optout-donotsell). Complementics sells mobile location, place-visit, app-usage and identity data (mobile ad IDs linked to hashed emails) collected through partner apps in the 'Complementics Network'. Its CCPA addendum (HTTP 200, 'Last updated: August 2, 2025') says it collects precise location, app usage and advertising IDs to share with other customers, which the addendum treats as a sale, so priority is high. The addendum lists three routes for opt-out, access and deletion requests: the web form at https://complementics.com/opt-out, phone 1-(312)-724-5900, and privacy@complementics.com. The opt-out page (HTTP 200, 'Complementics Network End-User Opt Out') says to limit ad tracking in your device settings and to email privacy@complementics.com with your device information so the device is blocked. It also embeds a form with two fields, Device ID (MAID) and email. That Webflow form carries a Cloudflare Turnstile sitekey; Turnstile's script loaded in a headless browser, but no visible challenge appeared. Deletion requests go by email and need the device ID. Because the plain email route has no CAPTCHA, tier is auto; 'other' in required_fields is the mobile advertising ID. Requests to know or delete are verified by matching what you send against Complementics' records. Nothing was submitted or sent; last_verified is null.",
+   "instructions_md": "1. Find your phone's advertising ID. On Android it is under Settings > Google > Ads. On iPhone, apps can no longer show the IDFA, so ask Complementics for help finding it, as its opt-out page offers.\n2. Email privacy@complementics.com. Say you are opting out of the sale and sharing of your personal information and asking for it to be deleted under the CCPA, and include your device's advertising ID. Alternatively, enter the advertising ID and your email in the form at https://complementics.com/opt-out (this form only covers opting out).\n3. Also turn off ad tracking on the device: on iPhone, make sure \"Allow Apps to Request to Track\" is off; on Android, delete the advertising ID or opt out of ad personalization.\n4. Answer any verification email. You can also call 312-724-5900 for any request.",
+   "link_status": "unknown"
+  },
+  {
    "id": "comscore-com",
    "name": "Comscore, Inc.",
    "domain": "comscore.com",
@@ -7642,6 +7673,37 @@
    "link_status": "unknown"
   },
   {
+   "id": "heartbeat-ai",
+   "name": "Heartbeat.ai",
+   "domain": "heartbeat.ai",
+   "category": "recruiting_data",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://heartbeat.ai/optout",
+   "opt_out_email": "contact@heartbeat.ai",
+   "phone": "855-512-9715",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-04 by the daily maintainer from California's data broker registry (row heartbeat.ai, Heartbeat.AI Inc; rights_url lists https://heartbeat.ai/policy, /policy-ccpa and /optout). Heartbeat sells a recruiting search tool built on profiles of healthcare and medical professionals: name, employer and job title, email addresses, direct and mobile phone numbers, and social profile links ('Free sample of verified cells'). Priority is high: B2B recruiting data, but about individual clinicians and including personal cell numbers. A plain fetch of https://heartbeat.ai/optout (HTTP 200, title 'Privacy Request and Opt-Out') shows a 'Do Not Sell or Share My Personal Information' form. First name, last name and email are required. Phone, address, city, country, ZIP and LinkedIn/Facebook/Twitter URLs are optional. The page says the form suppresses matched information from Heartbeat products within 7 business days. Rendered, the page loads reCAPTCHA v3 (api.js?render=<sitekey>, only the corner badge shows), which runs invisibly, so captcha is false. The CCPA supplement (https://heartbeat.ai/policy-ccpa, HTTP 200) points to this form for opting out of sale. For access or deletion it says to email contact@heartbeat.ai or call toll free +1 (855) 512-9715. For people who aren't Heartbeat users, it verifies a request by asking for two pieces of information already in your profile, such as email address or phone number. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://heartbeat.ai/optout.\n2. Enter your first name, last name and email. Add the phone number and, if you have one, the LinkedIn URL you use professionally. These help Heartbeat find your profile; the policy says it matches requests on information it already holds.\n3. Click \"Remove\". Heartbeat says suppression takes up to 7 business days.\n4. To have your data deleted as well (not just suppressed), email contact@heartbeat.ai or call 855-512-9715 and ask for deletion under the CCPA. Expect to confirm two details from your profile, such as your email and phone number.",
+   "link_status": "unknown"
+  },
+  {
    "id": "here-com",
    "name": "HERE North America LLC",
    "domain": "here.com",
@@ -7766,6 +7828,39 @@
    "notes": "idanalytics.com (301) redirects entirely to risk.lexisnexis.com -- ID Analytics was acquired by LexisNexis Risk Solutions years ago and no longer operates as a standalone site or product brand; the domain now serves LexisNexis's general Credit Risk product page. WebFetch on that page and on consumer.risk.lexisnexis.com/request confirmed a real, working LexisNexis Risk Solutions consumer portal covering the former ID Analytics data: full disclosure/deletion requests require first/last name, street address, city, zip, date of birth, plus either SSN or driver's license number+state. The opt-out-only path ('Do Not Sell or Share My Personal Information') is explicitly stated to NOT require SSN/driver's license, but full data-access or deletion requests do, and the identity check pushed id_required/verification to reflect the stricter deletion path since that's the meaningful removal action for this dataset's purpose. No CAPTCHA was mentioned in the fetched content. Kept as a broker entry (rather than dropped) because the underlying data and legal entity are live and reachable, just consolidated under the LexisNexis Risk Solutions umbrella and portal rather than a dedicated idanalytics.com opt-out page. 2026-10-15 maintainer re-check (Refs page-monitor #24): fetched consumer.risk.lexisnexis.com/request (HTTP 200). A reCAPTCHA widget (div#google-captcha-div with a sitekey, rendered explicitly by the page) sits directly above 'Submit Request', so captcha -> true (tier was already guided). Nothing was submitted.",
    "instructions_md": "1. Go to the [LexisNexis Risk Solutions consumer request portal](https://consumer.risk.lexisnexis.com/request#california) (the domain idanalytics.com now redirects here, since ID Analytics is part of LexisNexis Risk Solutions).\n2. Choose \"Do Not Sell or Share My Personal Information\" for a straightforward opt-out, or \"Full Opt-Out\" / \"Partial Opt-Out\" as offered -- these do not require SSN or driver's license information.\n3. If you instead want your underlying record deleted (not just opted out of sale), select the deletion/data-access request option; this requires your first and last name, street address, city, zip code, date of birth, and either your Social Security Number or driver's license number and state.\n4. Complete the CAPTCHA and submit the form online, or call 1-888-497-0011 (Monday-Friday, 8am-7pm ET) to make the same request by phone.\n5. For data-access requests, expect a letter by U.S. mail (roughly 10 days) with instructions to view your report online; opt-out requests are generally processed without that follow-up letter.",
    "link_status": "live"
+  },
+  {
+   "id": "ileads-com",
+   "name": "iLeads",
+   "domain": "ileads.com",
+   "category": "lead_generation",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://ileads.com/submit-request",
+   "opt_out_email": "Inquiries@iLeads.com",
+   "phone": "877-245-3237",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "address",
+    "email",
+    "phone"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-04 by the daily maintainer from California's data broker registry (row ileads.com, iLeads.com, LLC; rights_url https://ileads.com/submitrequest/, which redirects to https://ileads.com/submit-request; registry contact remove@ileads.com). The homepage describes mortgage, insurance and solar leads, aged leads, marketing lists and property-data append ('Send a name, phone, email, or address; get the deciding fields'), all keyed to homeowners and property records, so priority is high. It is not a public people-search site, so it is not crucial. A plain fetch of the submit-request page (HTTP 200) shows a CCPA form. Its required fields are request type (Data Deletion / Data Access / Right to Know / Do Not Sell My Information), first and last name, property address, city, ZIP, email and phone; state is optional. Rendered in a headless browser, the form shows a visible Google reCAPTCHA v2 checkbox (api.js render=explicit, a 304x78 anchor frame). The privacy policy (https://ileads.com/privacy) also says reCAPTCHA protects this form, so captcha is true and tier is guided. Phone is a required field on the form, so phone_required is true. The policy lists this web form as the way to submit a verifiable request and says verification uses your name, address, email and/or phone. It separately says that to opt out of sharing with partners you can email Inquiries@iLeads.com; phone 877-245-3237. The registry's remove@ileads.com address is not mentioned on the site, so it is not used here. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://ileads.com/submit-request.\n2. Tick \"Data Deletion\" and \"Do Not Sell My Information\".\n3. Enter your first and last name, the property address, city and ZIP, your email and your phone number. All of these are required; state is optional.\n4. Tick the \"I'm not a robot\" check and submit.\n5. Answer any verification message iLeads sends. If the form doesn't work, email Inquiries@iLeads.com or call 877-245-3237 and ask iLeads to delete your information and stop selling or sharing it under the CCPA.",
+   "link_status": "unknown"
   },
   {
    "id": "inflection-com",
