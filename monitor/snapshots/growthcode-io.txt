@@ -11,9 +11,9 @@ Method 1 — Submit the Form Below
 Complete the opt-out request form below. We process requests and confirm completion within 15 business days.
 Method 2 — Email Us Directly
 Send an opt-out or deletion request to delete@growthcode.iowith the subject line “Do Not Sell or Share My Personal Information.” Include enough information for us to verify your identity and locate your data (for example, your email address or other identifiers you believe may be associated with our records).
-This address handles all opt-out and deletion requests. Requests sent to our general privacy inbox will not be actioned as opt-outs. See Contact below.
+This address handles all opt-out and deletion requests. We process opt-outs within 15 business days. Please send all opt-out, deletion, access, correction, and portability requests to delete@growthcode.io. Our general privacy inbox is for other inquiries. See Contact below.
 Method 3 — Use Global Privacy Control (GPC)
-GrowthCode honors the Global Privacy Control (GPC) signal for California and Texas residents. If your browser sends a GPC signal, we automatically treat it as an opt-out of the sale or sharing of your personal information, and as an opt-out of targeted advertising and sale under the TDPSA where applicable. No additional action is required on your part.
+GrowthCode honors the Global Privacy Control (GPC) signal for residents of California, Colorado, Connecticut, Delaware, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, and Texas. If your browser sends a GPC signal, we automatically treat it as an opt-out of the sale or sharing of your personal information, and as an opt-out of targeted advertising and sale under the TDPSA where applicable. No additional action is required on your part. We process GPC opt-outs within 15 business days.
 Method 4 — California Residents: Use DROP
 California residents may also submit a deletion request through the California Privacy Protection Agency’s Delete Request and Opt-Out Platform (DROP) at cppa.ca.gov. GrowthCode is registered with DROP and checks it on a weekly cycle, more frequently than the 45-day minimum required by California law. You don’t need to submit a request directly to GrowthCode if you use DROP.
 Texas Data Broker Disclosures
@@ -30,10 +30,12 @@ GrowthCode does not knowingly collect personal data from children under 16. In t
 What Happens After You Opt Out
 Once we process your opt-out request:
 We stop selling or sharing your personal information with third parties for the purposes described above.
-We retain a record of your opt-out request for compliance purposes.
+Your live identity record expires and is no longer used for sale, sharing, or targeted advertising.
+We keep a record of your opt-out request for compliance purposes, so we can honor it if we receive your data again. We delete all other data about you no later than 13 months after we last received it.
 For deletion, access, confirmation, and portability requests, we will notify you in writing by email whether we located personal information associated with your request and what action we took.
 For opt-out of sale, sharing, or targeted advertising requests, we will confirm in writing by email that we have honored your opt-out.
 Opting out does not affect data processing that isn’t a “sale” or “sharing” under applicable law, such as data used to provide services you requested or to comply with legal obligations.
+We answer other verified requests within 45 days, or up to 90 days where the law allows and we notify you.
 Non-Discrimination
 GrowthCode will not discriminate against you for exercising your privacy rights. You will not receive a different level or quality of service for submitting an opt-out or deletion request.
 Additional Privacy Rights
@@ -44,4 +46,4 @@ General Privacy Inquiries: privacy@growthcode.io
 Phone: +1 (607) 414-2633
 Mailing Address: GrowthCode LLC, 47 East 88th Street, New York, New York 10128
 General privacy inquiries sent to privacy@growthcode.io are handled for matters other than opt-out or deletion requests. Opt-out and deletion requests must go to delete@growthcode.io to be processed as such.
-GrowthCode LLC | Do Not Sell or Share | Last Updated November 16, 2026
+GrowthCode LLC | Do Not Sell or Share | Last Updated December 14, 2026
