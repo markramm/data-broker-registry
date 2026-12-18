@@ -7,7 +7,7 @@ Because requests are tied to the individual browser or device used to make the r
 Requests may be made on behalf of another individual who has given the necessary authorization, but for technical reasons, these requests must be made using that individual’s browser or device.
 Request access to the data about you
 Click the link below to learn about the data Clickagy has collected about you.
-Once we’ve verified your identity, we will send you a report.
+Once we’ve verified your request, you can download a report here in the Privacy Center, in the browser that you used to make the request. We will email you when your request has been processed. Then open the Privacy Center in the same browser.
 Request data
 Delete your data
 Click the link below to delete the linkage between your browser and device and any behavioral data we have collected.
