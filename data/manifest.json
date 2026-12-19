@@ -1,20 +1,20 @@
 {
  "schema_version": "1.0",
- "dataset_version": "0.1.19",
- "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+ "dataset_version": "0.1.20",
+ "content_hash": "sha256:b4c71e7499cff3b68b3d361102146365c9c8b080bfb2cb8a79161b0688fff3a0",
  "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
- "authored_count": 596,
+ "authored_count": 599,
  "backlog_count": 97,
- "total_known": 693,
- "unverified_count": 560,
+ "total_known": 696,
+ "unverified_count": 563,
  "tiers": {
-  "guided": 346,
-  "assisted": 160,
+  "guided": 347,
+  "assisted": 162,
   "auto": 90
  },
  "priorities": {
   "crucial": 139,
-  "high": 219,
+  "high": 222,
   "standard": 238
  }
 }
