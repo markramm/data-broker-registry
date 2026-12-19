@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:9d35621b7c5868529843d300c04c5f406e97eefb2fa70d04391413817bcdf159",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "guided": 347,
+   "assisted": 161,
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 221,
+   "standard": 239
   }
  },
  "brokers": [
@@ -8600,7 +8600,6 @@
    "charges_fee": false,
    "verification": null,
    "required_fields": [
-    "full_name",
     "email"
    ],
    "readd_days": null,
@@ -8609,8 +8608,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Authored 2026-11-17 by the daily maintainer from California's data broker registry (Networx Systems Inc.; registry rights URL https://www.networx.com/privacy, email privacy@networx.com). Networx runs a home-improvement marketplace that matches homeowners with contractors; the privacy policy (fetched, HTTP 200) says it collects homeowners' name, email, phone, location and project details, and links 'Do Not Sell My Personal Info' to https://www.networx.com/do-not-sell. That page (rendered headless, HTTP 200) is a 'Privacy Rights Request Form' with five radio choices (opt out of sale/sharing, limit sensitive data, delete, access, correct), then Name and Email fields and a Submit button. No CAPTCHA widget or reCAPTCHA/hCaptcha script was found, so captcha is false and the tier is assisted. The same page offers email to privacy@networx.com and phone (888) 612-8043 as alternatives, and says Networx may contact you if it needs more information. Nothing was submitted; last_verified is null.",
-   "instructions_md": "1. Go to https://www.networx.com/do-not-sell (the \"Do Not Sell My Personal Info\" link in Networx's site footer).\n2. Choose \"Opt-out of having your information sold to or shared with third parties\". If you also want your records erased, send a second request with \"Request that we delete your data\".\n3. Enter your name and the email address you used when you asked Networx for contractor quotes, then submit.\n4. Networx says it may contact you at that email if it needs more information to process the request, so watch your inbox.\n5. If the form doesn't work, email privacy@networx.com asking Networx to stop selling or sharing your personal information, or call (888) 612-8043.",
+   "notes": "Authored 2026-11-17 by the daily maintainer from California's data broker registry (Networx Systems Inc.; registry rights URL https://www.networx.com/privacy, email privacy@networx.com). Networx runs a home-improvement marketplace that matches homeowners with contractors; the privacy policy (fetched, HTTP 200) says it collects homeowners' name, email, phone, location and project details, and links 'Do Not Sell My Personal Info' to https://www.networx.com/do-not-sell. That page (rendered headless, HTTP 200) is a 'Privacy Rights Request Form' with five radio choices (opt out of sale/sharing, limit sensitive data, delete, access, correct), then Name and Email fields and a Submit button. No CAPTCHA widget or reCAPTCHA/hCaptcha script was found, so captcha is false and the tier is assisted. The same page offers email to privacy@networx.com and phone (888) 612-8043 as alternatives, and says Networx may contact you if it needs more information. Nothing was submitted; last_verified is null. Updated 2026-12-07 by the daily maintainer after page-monitor #334: the form was redesigned. Fetching https://www.networx.com/do-not-sell (curl, HTTP 200) showed the same five radio choices, but the Name input is now labelled 'Name (optional)', Email is the only required field (aria-required), the earlier 'More Info' box is gone, and the button reads 'Send'. Still no CAPTCHA script, so required_fields is now [email] and the tier stays assisted. WebFetch got HTTP 403 on the same URL. Nothing was submitted; last_verified stays null.",
+   "instructions_md": "1. Go to https://www.networx.com/do-not-sell (the \"Do Not Sell My Personal Info\" link in Networx's site footer).\n2. Choose \"Opt-out of having your information sold to or shared with third parties\". If you also want your records erased, send a second request with \"Request that we delete your data\".\n3. Enter the email address you used when you asked Networx for contractor quotes. The Name field is optional, but filling it in helps Networx find your records. Click \"Send\".\n4. Networx says it may contact you at that email if it needs more information to process the request, so watch your inbox.\n5. If the form doesn't work, email privacy@networx.com asking Networx to stop selling or sharing your personal information, or call (888) 612-8043.",
    "link_status": "unknown"
   },
   {
@@ -9111,6 +9110,37 @@
    "notes": "Confirmed via curl (server-rendered HTML) that pulsepoint.com is a healthcare/programmatic adtech marketing platform, not a people-search site. legal.quantcast.com-style legal hub at pulsepoint.com/legal/website-privacy-policy links to https://www.pulsepoint.com/legal/opt-out, which itself redirects (HTTP 301, confirmed via curl -I) to https://www.pulsepoint.com/legal/customer-opt-out -- fetched that page and confirmed real body text describing CCPA/CPRA 'selling,' 'sharing,' and 'targeted advertising' opt-out choices, plus a device-level opt-out link and a OneTrust-hosted privacy request webform elsewhere on the legal hub. Contact emails dataprivacy@pulsepoint.com and info@pulsepoint.com also confirmed present in the fetched HTML. No CAPTCHA/ID observed in the static HTML, but the actual opt-out control is likely a client-side toggle/cookie mechanism (curl could not render it), so left as guided rather than assisted/auto out of caution. last_verified left null since I did not render the live interactive control.",
    "instructions_md": "1. Go to https://www.pulsepoint.com/legal/customer-opt-out.\n2. Read the page's description of what PulsePoint considers \"selling,\" \"sharing,\" and \"targeted advertising,\" then use the opt-out control described there to disable those uses for your browser/device.\n3. If you want opt-outs to apply across your devices (not just the current browser), also visit the industry-wide tools linked from PulsePoint's privacy policy: the NAI opt-out at optout.networkadvertising.org and the DAA's YourAdChoices tool.\n4. For a broader access/correction/deletion request (not just an ad opt-out), email dataprivacy@pulsepoint.com with your request and enough detail (name, and if known, the PulsePoint cookie/device context) for them to locate your data.\n5. If you're contacting PulsePoint about being removed from a client's marketing list rather than their own ad platform, use info@pulsepoint.com instead, as their privacy policy directs.\n6. Keep a copy of any confirmation you receive; re-apply device-level opt-outs if you clear cookies or switch browsers, since cookie-based opt-outs don't persist across resets.",
    "link_status": "live"
+  },
+  {
+   "id": "quadrant-io",
+   "name": "Quadrant",
+   "domain": "quadrant.io",
+   "category": "location_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://www.quadrant.io/privacy-policy",
+   "opt_out_email": "privacy@quadrant.io",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-07 by the daily maintainer from California's data broker registry (Quadrant Global Pte. Ltd.; registry rights URLs https://www.quadrant.io/manage-my-data, /do-not-sell and /limit-data-privacy-request). Quadrant, an Appen company, sells mobile location data and point-of-interest data. Its privacy policy says it receives location signals from mobile apps, SDK integrations and commercial partners, including device latitude/longitude and mobile ad IDs (IDFA / Android advertising ID), so priority is high. Fetching /manage-my-data with curl followed a redirect to https://www.quadrant.io/privacy-policy (HTTP 200), and a WebFetch of /do-not-sell returned that same policy text. That page lists the privacy rights, opt-out included, and says to use them by emailing privacy@quadrant.io or via a 'submit a request here' link. That link points back to /manage-my-data, which redirects to the same policy, so no web form could be reached and the route is email. The policy's request metrics list 'no valid device ID provided after follow-up' as a reason for denying a request, and its California DROP table counts opted-out MAIDs, so requests are matched on your phone's advertising ID. That is why required_fields includes other and the tier is guided: the user has to look up their device's ad ID first. Nothing was sent; last_verified null.",
+   "instructions_md": "1. Find your phone's advertising ID. On Android, open Settings > Google > Ads (or Settings > Privacy > Ads) to see your advertising ID. On iPhone, iOS does not show the IDFA in Settings, so you need an IDFA viewer app (the NAI publishes one).\n2. Email privacy@quadrant.io with a subject like \"Opt-out of sale/sharing and deletion request\".\n3. In the email, say you are opting out of the sale and sharing of your personal information and asking Quadrant to delete the location data linked to your device. Include the advertising ID of each phone you use.\n4. Quadrant says it confirms requesters' identity before acting, and it may deny a request if no valid device ID is provided. Answer any follow-up email.\n5. If you reset your advertising ID later, data collected under the new ID is not covered. Send a new request, or turn off ad tracking in your phone's settings.\n6. If Quadrant declines, you can appeal by emailing privacy@quadrant.io with the subject line \"Privacy Request Appeal\".",
+   "link_status": "unknown"
   },
   {
    "id": "quantcast-com",
@@ -10333,6 +10363,37 @@
    "source": "ca-registry+tcp-research",
    "notes": "Authored 2026-10-24 by the daily maintainer from California's data broker registry (Trestle Solutions, Inc.; registry rights URL https://trestleiq.com/privacy-policy/, email privacy@trestleiq.com). Trestle sells phone and identity data APIs to businesses: reverse phone lookup, caller identification, identity and lead verification, and phone-number validation. Its privacy policy (loaded headless, last updated 2025-12-10) says it collects name, email, physical address, phone numbers, line type, carrier and alternative phone numbers from public sources and third-party data providers. That is a phone/identity lookup product, so people_search is true; it is sold to businesses through an API rather than as a public search site, so priority is high rather than crucial. The policy says to use the 'Do Not Sell My Personal Information' footer link to opt out of sale/sharing, and to email privacy@trestleiq.com to access, delete or correct data. The trestleiq.com footer link goes to https://portal.trestleiq.com/do-not-sell, which embeds a form from dsr.trustsuperset.com. Loaded headless, that form ('Trestle's Opt out Form') requires first name, last name, phone number, email and a request type (options include Right to Opt-out of Sales and Right to Erasure); middle name, address line, state and ZIP are optional. It shows a 'Please verify you're human' check, so captcha is true and the tier is guided. No confirmation step is described. Nothing was submitted; last_verified is null.",
    "instructions_md": "1. Go to https://portal.trestleiq.com/do-not-sell (the \"Do Not Sell My Personal Information\" link in the trestleiq.com footer). Dismiss the cookie banner if the form doesn't show.\n2. Enter your first and last name, the phone number you want suppressed, and your email address. Address, state and ZIP are optional.\n3. Under \"Request Type\", choose \"Right to Opt-out of Sales\".\n4. Complete the \"verify you're human\" check and submit.\n5. Submit a second request with \"Right to Erasure\" if you also want your data deleted, and repeat for any other phone numbers you use.\n6. Alternatively, email privacy@trestleiq.com to ask for deletion and an opt-out of sale or sharing.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "trustandwill-com",
+   "name": "Trust & Will",
+   "domain": "trustandwill.com",
+   "category": "other",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://trustandwill.com/security/privacy-policy",
+   "opt_out_email": "legal@trustandwill.com",
+   "phone": "1 (866) 908-7878",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-07 by the daily maintainer from California's data broker registry (Huge Legal Technology Company, Inc, d/b/a Trust & Will; registry rights URL https://trustandwill.com/security/privacy-policy). Trust & Will is a consumer online estate-planning service (wills, trusts). A WebFetch of the privacy policy says it sells some personal information to business partners, which the policy calls a 'sale' under privacy law, and shares data with advertising partners. The policy says you can opt out of the sale at any time by emailing legal@trustandwill.com. Ad 'sharing' is opted out through the cookie preference center ('Your Privacy Choices' in the site footer, or 'My Account' in the app), per browser and device, and Global Privacy Control is honored. Deletion and other rights requests go to https://help.trustandwill.com/hc/en-us/requests/new, legal@trustandwill.com, or 1 (866) 908-7878, and identity is checked at least against name and email. Consumer data with a real email opt-out -> priority high; a plain email with no form or login -> tier auto. Nothing was sent; last_verified null.",
+   "instructions_md": "1. Email legal@trustandwill.com with a subject like \"Opt-out of sale and sharing of my personal information\".\n2. In the email, say you are opting out of the sale and sharing of your personal information, including to business partners and for social-media advertising. Add a deletion request if you also want your data erased.\n3. Include your full name and the email address you used with Trust & Will, so it can match and verify your records.\n4. If you visit trustandwill.com, also open \"Your Privacy Choices\" in the site footer and turn off targeted-advertising cookies. This applies only to that browser and device, so repeat it on each one, or turn on Global Privacy Control in your browser.\n5. You can also make deletion or other privacy requests at https://help.trustandwill.com/hc/en-us/requests/new or by calling 1 (866) 908-7878.",
    "link_status": "unknown"
   },
   {
@@ -16561,6 +16622,34 @@
    "source": "dbw+tcp-research",
    "notes": "Fetched reonomy.com and reonomy.com/legal/privacy-policy/. Reonomy is a commercial real-estate data platform (property ownership records, LLC/holding-company structures, business decision-maker contacts) for CRE professionals, not a consumer people-search site. Its own privacy policy's CCPA disclosure table marks 'identifiers,' 'commercial information,' and 'professional data' as having been sold in the past 12 months, and directs consumers to a separate 'Location-Based Rights Notice' for the actual opt-out mechanism -- that notice page was not located at a stable URL during this session (searches for /legal/privacy-policy/ and /privacy-policy/ returned inconsistent results), so opt_out_url is a verify-placeholder and last_verified is null. The policy does give a working contact address (support@reonomy.com) for rights requests, which is what this entry uses as the actionable channel meanwhile. Standard priority: B2B commercial-property data, not personal address/identity resale to the public, despite the technical 'sale of identifiers' disclosure.",
    "instructions_md": "1. Email support@reonomy.com and request a CCPA data-subject rights action (access, deletion, or opt-out of sale) for your personal information.\n2. Include your full name and the email address(es)/contact details you believe Reonomy holds (e.g., as a property owner, LLC member, or business contact surfaced in their commercial real estate data).\n3. Reonomy's privacy policy references a separate \"Location-Based Rights Notice\" with more specific opt-out instructions for California and other state residents; look for a link to this notice from the privacy policy page at reonomy.com/legal/privacy-policy/ and follow its process if found, since it may supersede the email-only path above.\n4. Note that Reonomy's data is primarily about commercial properties and the business entities/decision-makers tied to them, not general consumer address/phone lookups -- expect a slower, human-processed response rather than a self-serve form.\n5. Follow up if you do not receive a response within a reasonable time, since no fixed response SLA was found in the fetched policy text.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "revcontent-com",
+   "name": "RevContent",
+   "domain": "revcontent.com",
+   "category": "adtech_content_recommendation",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://www.revcontent.com/legal/optout/",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "none",
+   "required_fields": [],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-07 by the daily maintainer from California's data broker registry (RevContent, LLC; registry rights URLs https://www.revcontent.com/policy/privacy-policy#your-privacy-rights-and-choices and https://www.revcontent.com/legal/optout/). RevContent is a content-recommendation ad network (sponsored 'around the web' widgets on publisher sites) that tracks readers to personalize ads. A WebFetch of /legal/optout/ showed an opt-out of 'revcontent personalization tracking': an 'Applying Under' dropdown (CCPA/CPRA, Colorado, Nevada, Utah, Virginia, GDPR, Others, No Regulation Applicable) and an 'Opt Out' button. It asks for no personal details and shows no CAPTCHA, and says a success message appears afterwards. The page says the opt-out must be repeated on each device and browser, and again after clearing cookies, so it appears to be cookie-based; no email contact was listed there. Ad-tech tracking with no personal-safety stakes -> priority standard; simple form, no CAPTCHA -> assisted. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. In the browser you normally use, go to https://www.revcontent.com/legal/optout/.\n2. Under \"Applying Under\", pick the privacy law that applies to you (for example, California Consumer Privacy Act), or \"Others\" / \"No Regulation Applicable\".\n3. Click \"Opt Out\" and check that you see a message saying the opt-out was successful.\n4. The opt-out is stored in your browser, so repeat it in each browser and on each device, and again after you clear cookies. Blocking third-party cookies or turning on Global Privacy Control also helps.",
    "link_status": "unknown"
   },
   {
