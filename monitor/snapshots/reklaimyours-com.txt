@@ -28,9 +28,9 @@ Email *
 Phone (optional)
 OPT-OUT
 We will process your request within 15 business days. You do not need to create an account to make this request, but we may need to verify your identity.
-4. Do Not Track Signals
-Some browsers have a "Do Not Track" (DNT) feature that sends a signal to websites you visit, indicating that you do not want to be tracked. We honor DNT signals and will not track your browsing activity across other websites when you have DNT enabled.
-Additionally, we respect the Global Privacy Control (GPC) signal. If your browser sends a GPC signal, we will treat this as a valid opt-out request for the sale or sharing of personal information.
+4. Browser Privacy Signals
+Global Privacy Control (GPC). If your browser sends the GPC signal, we treat it as a valid request to opt out of the sale and sharing of your personal information. We stop loading advertising pixels, marketing tags and Google Analytics for that browser. If you are signed in, we apply the opt-out to your account after telling you how it affects rewards, as described in our Privacy Policy. We show "Opt-out request honoured" when we process the signal.
+Do Not Track (DNT). There is no common standard for responding to Do Not Track signals, so our websites don't change their behaviour when they receive one. Use GPC or the options on this page to opt out.
 5. Mobile Privacy Controls
 If you use the Reklaim mobile app, you can control data sharing through your device settings:
 iOS (iPhone/iPad)
