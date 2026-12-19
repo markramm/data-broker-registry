@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:f728236e2376187513bbc69d5561e1ea4827427197a26f6792047406f581c138",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
+   "guided": 349,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 222,
    "standard": 238
   }
  },
@@ -5042,6 +5042,37 @@
    "link_status": "live"
   },
   {
+   "id": "bdex-com",
+   "name": "BDEX",
+   "domain": "bdex.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.bdex.com/privacy-policy/data-sharing-opt-out/",
+   "opt_out_email": "privacy@bdex.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (CA registry row bdex.com, BDEX, LLC; rights_url https://www.bdex.com/privacy-policy/, contact privacy@bdex.com). BDEX sells a US consumer identity graph ('the US identity layer for brands, agencies and platforms'). The privacy-policy page itself only showed a 'please wait while the policy is loaded' stub (the text is served by a Termageddon embed), but its footer links 'Do Not Sell or Share My Personal Information' to /privacy-policy/data-sharing-opt-out/. Loaded that page in a headless browser on 2026-12-14: a 'Data Sharing Opt Out Form' with a required Email field and two checkboxes, 'Opt out of sharing my information on the BDEX platform' and 'Show me what information you have on file about me'. The form carries a Cloudflare Turnstile response field, so captcha is true and tier guided. The form asks only for email, so it is unclear how BDEX matches records keyed on name/address; that is worth checking by a human. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to the [BDEX data sharing opt-out form](https://www.bdex.com/privacy-policy/data-sharing-opt-out/).\n2. Enter your email address.\n3. Tick **Opt out of sharing my information on the BDEX platform**. You can also tick the option to see what BDEX has on file about you.\n4. Complete the Cloudflare check if one appears, then submit.\n5. The form only asks for an email address. If you want BDEX to also cover records tied to your name, postal address or other emails, write to privacy@bdex.com with that information and ask them to opt you out of sale and sharing.",
+   "link_status": "unknown"
+  },
+  {
    "id": "bdo-com",
    "name": "BDO USA, LLP (Global Corporate Intelligence / Investigative Due Diligence)",
    "domain": "bdo.com",
@@ -8331,6 +8362,37 @@
    "link_status": "live"
   },
   {
+   "id": "m1-data-com",
+   "name": "M1 Data & Analytics",
+   "domain": "m1-data.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://m1-data.com/unsubscribe/",
+   "opt_out_email": "service@m1-data.com",
+   "phone": "877-776-1195",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (CA registry row m1-data.com, M1 Data & Analytics, LLC; rights_url https://m1-data.com/unsubscribe/, contact service@m1-data.com). M1 sells consumer and voter data for marketing and political campaigns. Loaded https://m1-data.com/unsubscribe/ in a headless browser on 2026-12-14: an 'Unsubscribe' form with required First Name and Last Name, optional street address, apt/suite, city, state, zip, email and phone, and a required request-type choice of Request to Know, Request to Delete or Do Not Sell My Information. The page loads Google reCAPTCHA (invisible badge); no challenge showed on load but one can appear on submit, so captcha is true and tier guided. The page footer also lists toll-free 877-776-1195, a text line 985-256-4646 and service@m1-data.com. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to the [M1 Data unsubscribe form](https://m1-data.com/unsubscribe/).\n2. Enter your first and last name. Only those are required, but also give your street address, city, state and zip so M1 can find your record.\n3. Choose **Request to Delete** (or **Do Not Sell My Information** if you only want to stop sale). Submit the form a second time if you want both.\n4. Submit. The page uses reCAPTCHA, so you may be asked to solve a challenge.\n5. If the form doesn't work for you, email service@m1-data.com or call 877-776-1195 with the same request.",
+   "link_status": "unknown"
+  },
+  {
    "id": "mailinglists-com",
    "name": "Mailinglists.com (Infinite Media Concepts)",
    "domain": "mailinglists.com",
@@ -8958,6 +9020,39 @@
    "notes": "curl-fetched pacificeast.com/contact-us-privacy/ directly (HTTP 200, full static HTML, no JS rendering needed) and confirmed the page content verbatim: it is titled 'Do Not Sell or Share My Personal Information' and states PacificEast provides BrandDelivery (caller-ID branding), Data Enrichment, and Data Verification services to healthcare, nonprofit, financial, and retail clients -- a B2B contact-data broker, not a consumer-facing people-search site. The page states PacificEast 'does not maintain or store consumer information' on an ongoing basis but offers an opt-out form (or email to privacy@pacificeast.com) for consumers whose info 'passes through' its systems. Form fields confirmed from the raw HTML: First Name, Last Name, Phone Number, Email Address, Address, City, State, Zip, an identity/authorization confirmation checkbox, an anti-automation confirmation checkbox, and a CAPTCHA. Also lists hello@pacificeast.com as a general contact and 800-665-8400 as a phone number (used here as the general company phone, distinct from the privacy email). CAPTCHA-gated multi-field form -> tier guided. Not independently re-verified beyond this session's fetch; last_verified left null per instructions.",
    "instructions_md": "1. Go to PacificEast's opt-out page at https://www.pacificeast.com/contact-us-privacy/ (\"Do Not Sell or Share My Personal Information\").\n2. Fill in the form with your first name, last name, phone number, email address, and full mailing address (street, city, state, zip) -- PacificEast requires complete, accurate information to verify and process the request; incomplete submissions are rejected.\n3. Check the box confirming you are the person identified in the request (or are legally authorized to submit it on their behalf), and the box confirming the submission is not from an automated third-party service.\n4. Complete the CAPTCHA and click \"Submit Opt-Out Request.\"\n5. Watch the email address you provided for follow-up correspondence -- PacificEast communicates about the request status by email and may ask for additional verification.\n6. Alternatively, skip the form and email privacy@pacificeast.com directly with the same information (name, phone, email, address) to request an opt-out.",
    "link_status": "live"
+  },
+  {
+   "id": "paramountdirectmarketing-com",
+   "name": "Paramount Direct Marketing",
+   "domain": "paramountdirectmarketing.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.paramountdirectmarketing.com/do-not-sell-ca",
+   "opt_out_email": "ccpa@paramountdirectmarketing.com",
+   "phone": "800-723-5478",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (CA registry row paramountdirectmarketing.com, Paramount Lists, Inc. dba Paramount Direct Marketing; rights_url /privacy-policy.php, contact ccpa@paramountdirectmarketing.com). Sells consumer and business mailing lists. The site is a JavaScript app: plain fetches get an empty shell, and in a headless browser on 2026-12-14 /privacy-policy.php rendered only the site footer. The footer links 'CA Residents - Do Not Sell My Info' (/do-not-sell-ca) and 'Non-CA Residents - Do Not Sell My Info' (/do-not-sell-non-ca). Both first ask who is submitting (the person, or an authorized agent). Choosing 'I am the person opting out' on the CA page showed a 'California Consumer Privacy Act Requests' form with checkboxes for opt-out of sale and deletion, and required first name, last name, email, address, city, state and zip. It says California residency is checked against the general location of your connection on submit. The page includes a reCAPTCHA response field, so captcha is true and tier guided. Not checked: what the non-CA form asks for beyond the same first screen. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. California residents: go to the [Paramount Direct Marketing CCPA request page](https://www.paramountdirectmarketing.com/do-not-sell-ca). Residents of other states: use the [non-California opt-out form](https://www.paramountdirectmarketing.com/do-not-sell-non-ca) instead.\n2. Choose **I am the person opting out**.\n3. Tick **Request to Opt-Out of the Sale of your personal information**, and also **Request to Delete** if you want your data removed.\n4. Enter your first name, last name, email address and full postal address.\n5. Submit. The form uses reCAPTCHA, and the California form checks that your connection appears to come from California. If you're in California but using a VPN, turn it off first.\n6. If the form doesn't work for you, email ccpa@paramountdirectmarketing.com with the same request, or call 800-723-5478.",
+   "link_status": "unknown"
   },
   {
    "id": "parasolleads-com",
