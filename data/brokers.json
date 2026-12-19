@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:b2fb3db07890b28c803c430f81cefb33f57096f1dc3e96114dba427752e9463c",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
+   "guided": 349,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 222,
    "standard": 238
   }
  },
@@ -5139,6 +5139,38 @@
    "link_status": "broken"
   },
   {
+   "id": "blueaction-io",
+   "name": "Blue Action (Blue Action, Inc.)",
+   "domain": "blueaction.io",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "portal",
+   "opt_out_url": "https://blueaction.io/do-not-sell/",
+   "opt_out_email": "info@blueaction.io",
+   "phone": "202-525-7482",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-13 by the daily maintainer from the California data broker registry row for Blue Action Inc. (rights URL https://blueaction.io/do-not-sell/, email info@blueaction.io). Blue Action describes itself as a fundraising and list-growth agency for Democratic campaigns and organizations. Being registered as a broker means it sells or shares consumer contact data, so priority is high. curl of the rights URL gets only the site shell (HTTP 200, 'Data Requests'). Rendering it headless loads a Ketch privacy center ('Exercise your rights') with three request types: 'Understand what data we collect', 'Delete your data' and 'Opt out of the sale and sharing of your data', plus a 'View My Requests' status link. Opened the 'Delete your data' form (not submitted). Its required fields are First Name, Last Name, Email, Phone Number, Address Line 1, City, State/Province and Postal Code, plus 'I am a (an)' Customer/Authorized Agent. It shows a 'protected by reCAPTCHA' notice, so captcha is true and tier guided. The opt-out form wasn't opened separately. It is assumed to ask for the same details. info@blueaction.io and (202) 525-7482 are the general contacts shown on the page, not stated privacy channels. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to https://blueaction.io/do-not-sell/. The privacy center loads on top of the page.\n2. Choose \"Delete your data.\"\n3. Enter your first and last name, email, phone number and mailing address, and pick \"Customer\" under \"I am a (an).\"\n4. Submit. If a CAPTCHA appears, complete it.\n5. Go back to the privacy center, choose \"Opt out of the sale and sharing of your data,\" and submit the same details, so the opt-out is on record even if deletion is refused.\n6. Use \"View My Requests\" to check the status later. If the privacy center doesn't load, email info@blueaction.io and ask them to delete your data and stop selling or sharing it.",
+   "link_status": "unknown"
+  },
+  {
    "id": "liftengine-com",
    "name": "Blue Hill Marketing Solutions, inc",
    "domain": "liftengine.com",
@@ -6353,6 +6385,36 @@
    "notes": "WebFetch confirmed Datonics is a programmatic adtech/data provider selling demographic, interest, and behavioral audience segments to DSPs (The Trade Desk, Google DV360, Amazon Xandr, etc.) -- a genuine advertising-data broker, not people-search. Their privacy-choices page (fetched) describes three separate opt-out paths: a browser-based opt-out tool keyed to cookies (for web data), a mobile-ad-ID-based process (for MAID/IDFA/AAID/GAID), and a 'complete this form' flow for hashed-email data, plus a general privacy@datonics.com contact. No single deep-linkable opt-out URL/form field set was fully renderable -- the mechanism is JS-driven and device/ID-dependent rather than a simple static form, so classified guided rather than assisted despite no explicit CAPTCHA being observed. Email given as best documented direct channel.",
    "instructions_md": "1. Go to https://www.datonics.com/privacy/privacy-choices and use the browser-based \"Opt-Out Tool\" to see what data Datonics has tied to your current browser and exercise access/delete/opt-out rights for that browser.\n2. If you use multiple browsers or devices, repeat the browser tool on each one, since opt-outs are stored per-browser via cookies (clearing cookies will reset your opt-out status).\n3. For mobile devices, locate your device's Mobile Advertising ID (IDFA on iOS, AAID/GAID on Android) in your phone's privacy settings, then use the mobile opt-out option on the same page.\n4. For data tied to a hashed email address, use the \"Complete this form\" link on the privacy-choices page to reach a Datonics team member directly.\n5. Alternatively (or as a fallback if the tools above aren't accessible), email privacy@datonics.com directly and request that Datonics opt you out of sale/sharing of your personal information under CCPA, including whatever identifying details (email address, general description of devices/browsers used) you're comfortable sharing.",
    "link_status": "live"
+  },
+  {
+   "id": "dealerx-com",
+   "name": "DealerX (DealerX Partners, LLC)",
+   "domain": "dealerx.com",
+   "category": "automotive_marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://dealerx.com/privacy-options/",
+   "opt_out_email": "privacy@dealerx.com",
+   "phone": "844-446-4440 ext 3",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-13 by the daily maintainer from the California data broker registry row for DealerX Partners LLC (rights URL https://dealerx.com/privacy-options/, email privacy@dealerx.com). Fetched the privacy-options page with curl (HTTP 200, 'Privacy Options - DealerX', last updated March 20, 2025). The page says DealerX does not sell or license consumer data, but its Platform Privacy Policy (https://dealerx.com/platform-privacy-policy/, rendered headless) says it aggregates automotive shopping behavior across dealer websites, combines it with other data, and handles cookie/device IDs, mobile ad IDs, hashed emails, inferred interests and name/phone/email from dealer forms and CRM imports. It is a registered broker with consumer contact data and a working opt-out, so priority is high. The 'Manage Your Data' form on the same page has required Name and Email, optional phone, address and ad identifiers, and a required 'Reason for inquiry' selector (Opt-in request / Opt-out request / Request a copy of my data file / Removal of my personal data). The form loads Google reCAPTCHA in invisible mode, so captcha is true and tier guided per the when-in-doubt rule. The page says every request goes through identity verification. It gives 844.446.4440 ext 3 and privacy@dealerx.com for data-file and correction requests. The page also offers a cookie-based 'Complete Opt-Out' and an 'Anonymous' mode, which only cover the browser you use. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to https://dealerx.com/privacy-options/ and scroll to the \"Manage Your Data\" form.\n2. Enter your name and email address. Add your phone number and mailing address too, since DealerX matches records from dealer CRMs by these. You can list extra names, emails or phone numbers in the \"additional\" boxes.\n3. Under \"Reason for inquiry,\" choose \"Removal of my personal data\" and submit. Submit the form a second time with \"Opt-out request\" if you also want the opt-out recorded separately.\n4. Complete the CAPTCHA if one appears. DealerX says it verifies every request, so watch your email for a verification step.\n5. If the form doesn't work, email privacy@dealerx.com with the same details and request, or call 844-446-4440 ext 3.",
+   "link_status": "unknown"
   },
   {
    "id": "dealmachine-com",
@@ -8455,6 +8517,37 @@
    "notes": "WebFetch on the melissa.com homepage failed directly (blocked), but curl -L retrieved it and surfaced the real Consumer Privacy Request Form at apps.melissa.com/user/consumerprivacy.aspx, which I fetched via curl and parsed (stripped HTML). Melissa sells contact/identity/address verification data (an identity-data broker, B2B-facing data products but built on real consumer PII) -- confirmed via their own form, which offers delete, opt-out of sale/sharing, right-to-know, correct, and limit-sensitive-use options. The form requires email, first/last name, address, city, state, ZIP, and phone as required fields; ID/driver's license upload is only required for 'know'/'correct' requests, NOT for delete or opt-out-of-sale, which is why id_required is false. No CAPTCHA was observed. melissadata.com (also in my assigned batch) 301-redirects permanently to www.melissa.com (confirmed via curl -sI -L) -- it is the same company/product under a legacy domain, not a separate broker, so no separate file was created for it. Legacy CSV's CCParequest@melissa.com email was not confirmed as a live inbox during this research (the form appears to be the primary/preferred channel), so opt_out_email is left null rather than asserting it -- form-only -> guided tier given the number of required fields and identity-adjacent nature, even without CAPTCHA. Maintainer update 2026-11-24 (page-monitor #263): the 2026-11-23 monitor snapshot of the form and a curl fetch of the live page the same day both show that the form now asks you to check a reCAPTCHA 'I'm not a robot' box (the page loads recaptcha/api) and to click 'Send Confirmation Code', which emails a one-time code that must be entered before the request is submitted; so captcha is now true and verification email_confirm. Phone is no longer marked required (only email, first/last name, address line 1, city, state and ZIP carry the asterisk). The form now also offers 'opt out of targeted ads/profiling' and 'limit sensitive information' options, and the Right to Correct section says ID documents are normally not needed. Not walked through by a human: last_verified stays null.",
    "instructions_md": "1. Go to https://apps.melissa.com/user/consumerprivacy.aspx (Melissa's Consumer Privacy Request Form).\n2. Fill in the required fields: email address, first name, last name, address line 1, city, state and ZIP code. Phone is optional.\n3. In the \"Delete/Opt-Out\" section, check \"I want Melissa to delete any personal information it has collected about me\" and \"I want to opt out of the sale or sharing of my personal information\". You can also check the targeted-ads/profiling and limit-sensitive-information options.\n4. Check the reCAPTCHA \"I'm not a robot\" box and click \"Send Confirmation Code\". This does not submit the request yet.\n5. Open the email Melissa sends and enter the one-time code on the form to submit the request.\n6. If you prefer not to use the web form or need to submit multiple records at once, call 1-800-800-6245 ext. 4 instead.",
    "link_status": "live"
+  },
+  {
+   "id": "messagedigital-com",
+   "name": "Message Digital (Message Digital LLC)",
+   "domain": "messagedigital.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "portal",
+   "opt_out_url": "https://messagedigital.com/my-data",
+   "opt_out_email": "privacy@messagedigital.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "required_fields": [
+    "email",
+    "phone",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-13 by the daily maintainer from the California data broker registry row for Message Digital LLC (rights URL https://messagedigital.com/my-data, email privacy@messagedigital.com). Message Digital runs texting and email programs for nonprofits and campaigns. Being registered as a broker means it sells or shares consumer contact data, and texting lists are built on personal phone numbers, so priority is high. curl of the rights URL (HTTP 200, 'Your Privacy Choices | Message Digital') shows only an embedded OneTrust webform iframe. Rendering it headless shows the OneTrust form: 'If you have a personal information right under applicable law, you may use the form below to submit a request.' Required fields are Country, State, Phone Number (digits only, e.g. 1112223333) and Email, followed by a CAPTCHA code box, so captcha is true and tier guided. More fields or request types may appear once a country and state are picked. That wasn't explored. 'other' in required_fields stands for country and state. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to https://messagedigital.com/my-data. The request form is embedded in the page.\n2. Enter your country and state, your phone number as digits only (for example 5551234567), and your email address. Use the phone number that gets Message Digital's texts.\n3. If the form shows a request type after you pick your state, choose deletion, and file a second request for \"do not sell or share.\"\n4. Type the CAPTCHA code and submit.\n5. Watch your email for a verification message and follow it.\n6. If the form doesn't load, email privacy@messagedigital.com with your phone number and email and ask them to delete your data and stop selling or sharing it.",
+   "link_status": "unknown"
   },
   {
    "id": "missionwired-com",
