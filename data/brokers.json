@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:528f8c166e2019baa83d2f86cbe0661261b50f5bd36bfa5d719d2aa479477839",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
-  "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "authored_count": 598,
+  "backlog_count": 98,
+  "total_known": 696,
+  "unverified_count": 562,
   "tiers": {
-   "guided": 346,
+   "guided": 348,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 239
   }
  },
  "brokers": [
@@ -4975,6 +4975,39 @@
    "source": "ca-registry+tcp-research",
    "notes": "Authored 2026-11-17 by the daily maintainer from California's data broker registry (AutoWeb, Inc.; registry rights URL www.autoweb.com, email AutoLegal@autoweb.com). AutoWeb runs car-shopping sites and sells car-buyer leads to dealers. The 'Do Not Sell or Share My Personal Information' and 'Unsubscribe' links in the autoweb.com footer (fetched, HTTP 200) both go to a OneTrust privacy web form. That form (rendered headless, HTTP 200) requires 'I am a (an)' (Consumer, Authorized Agent, and others), one or more request types (including 'Request to Opt-Out (Do Not Sell or Share My Personal Information)' and 'Request to Delete Personal Information') and country of residence; state and phone number fields were also shown. A visible reCAPTCHA widget is on the form (the form says it supports the document upload), so captcha is true and the tier is guided. Name and email fields were not visible before any option was selected. OneTrust forms often show them after you pick a request type, so required_fields is only 'other' until a human confirms. The form says AutoWeb may ask for more information to verify your identity. The form footer gives phone (800) 267-2015 ext. 3050 and a Walnut Creek, CA address. Nothing was selected or submitted; last_verified is null.",
    "instructions_md": "1. Go to autoweb.com and click \"Do Not Sell or Share My Personal Information\" in the footer. It opens AutoWeb's privacy request form, hosted by OneTrust.\n2. Under \"I am a (an)\", choose Consumer.\n3. Under request types, tick \"Request to Opt-Out (Do Not Sell or Share My Personal Information)\". Also tick \"Request to Delete Personal Information\" if you want your records erased.\n4. Enter your country of residence and state, and fill in any contact fields the form shows after your selections. Use the details you gave when you requested car quotes.\n5. Complete the reCAPTCHA and submit. AutoWeb says it may contact you to verify your identity before completing the request.\n6. If the form doesn't work, email AutoLegal@autoweb.com or call (800) 267-2015 ext. 3050 asking AutoWeb to stop selling or sharing your personal information.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "babelstreet-com",
+   "name": "Babel Street",
+   "domain": "babelstreet.com",
+   "category": "data_brokers",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://privacyportal.onetrust.com/webform/43f52ed9-df36-44dc-94b6-ce2f8458ca29/2ddc0d62-7d6a-4de2-b5c4-9f9f68116970",
+   "opt_out_email": "privacy@babelstreet.com",
+   "phone": "+1 703 956 3572",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-12 by the daily maintainer from the California data broker registry row for Babel Street, Inc. (rights URL https://www.babelstreet.com/privacy). Fetched that policy directly (HTTP 200). It says Babel Street's products give customers search tools over publicly and commercially available data (news, blogs, message boards, consumer sites, social media, the deep web), and that privacy requests (access, correct, delete, object, limit, opt out, withdraw consent) go to privacy@babelstreet.com; the page links a OneTrust 'Your Privacy Choices and Consumer Rights' web form. Rendered that form headless (HTTP 200): request types include Delete My Data and Do Not Sell or Share My Personal Information, plus Limit the Use of My Sensitive Personal Information, which asks for your mobile advertising ID. Required fields: requester type, request type, first name, last name, email and confirm email, phone number, country, state and today's date. Date of birth, address, city and the ad ID are optional. There is a captcha-code input before Submit -> captcha true, guided. The form lists the Data Privacy Office at privacy@babelstreet.com and +1 703 956 3572. Priority high rather than standard because Babel Street sells search access to data about ordinary people, even though its customers are organizations. Nothing was submitted or sent. last_verified left null.",
+   "instructions_md": "1. Go to https://privacyportal.onetrust.com/webform/43f52ed9-df36-44dc-94b6-ce2f8458ca29/2ddc0d62-7d6a-4de2-b5c4-9f9f68116970 (Babel Street's \"Your Privacy Choices and Consumer Rights\" form).\n2. Under \"I am a (an)\", choose \"Other\".\n3. Under request types, tick \"Delete My Data\" and \"Do Not Sell or Share My Personal Information\".\n4. Fill in the required fields: first and last name, email (twice), phone number, country and state, and today's date. Date of birth, street address and city are optional. Leave \"Request Details\" free of personal information, as the form asks.\n5. If you want to limit use of sensitive data tied to your phone, also tick \"Limit the Use of My Sensitive Personal Information\" and enter your phone's advertising ID.\n6. Type the captcha code and submit. Babel Street may contact you to verify your identity.\n7. If the form won't load, email privacy@babelstreet.com with the same request, or call the Data Privacy Office at +1 703 956 3572.",
    "link_status": "unknown"
   },
   {
@@ -10079,8 +10112,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Taboola is a major adtech/content-recommendation network (the 'around the web' widget boxes on news sites), not a people-search broker -- it profiles browsing behavior for ad targeting rather than reselling identity/address data. policies.taboola.com/privacy-policy/ section 5.2.1 points to the U.S. State Consumer Rights Portal at https://ccparequest.taboola.com/ for CCPA/CPRA opt-out of sale/share and cross-context behavioral advertising; accessrequest.taboola.com/access handles access/deletion. Updated 2026-10-17 by the daily maintainer after page-monitor #75: the portal now renders as a static page (fetched directly, HTTP 200, 'US State Privacy Rights'). It says Taboola holds only pseudonymized identifiers (cookie IDs, IP addresses, mobile ad IDs, sometimes a hashed email), and the opt-out is a single button ('I'd like to opt out from Taboola's disclosures, sharing and sales of my personal information') behind a visible reCAPTCHA (div.g-recaptcha) that sets a 'Do Not Sell' cookie in that browser. It asks for no name or email, so required_fields is now empty; it must be repeated on every browser and device, and does not work if cookies are blocked (Safari users must turn off cross-site tracking prevention first). Nothing was submitted; last_verified null.",
-   "instructions_md": "1. Open https://ccparequest.taboola.com/ in the browser you want to opt out. The opt-out is stored as a cookie, so do not use a private window and do not block cookies for taboola.com.\n2. On Safari (iOS/macOS), first turn off \"Prevent Cross-Site Tracking\" and \"Block All Cookies\" in Privacy settings, then reload the page. Clearing your cookies later also clears the opt-out.\n3. Complete the reCAPTCHA, then click \"I'd like to opt out from Taboola's disclosures, sharing and sales of my personal information.\" No name or email is asked for.\n4. Check that \"My Status\" no longer says \"Not Opted Out\".\n5. Repeat on every browser and device you use.\n6. For an access or deletion request (rather than an opt-out of sharing), use Taboola's separate Data Subject Access Request portal at https://accessrequest.taboola.com/access.",
+   "notes": "Taboola is a major adtech/content-recommendation network (the 'around the web' widget boxes on news sites), not a people-search broker -- it profiles browsing behavior for ad targeting rather than reselling identity/address data. policies.taboola.com/privacy-policy/ section 5.2.1 points to the U.S. State Consumer Rights Portal at https://ccparequest.taboola.com/ for CCPA/CPRA opt-out of sale/share and cross-context behavioral advertising; accessrequest.taboola.com/access handles access/deletion. Updated 2026-10-17 by the daily maintainer after page-monitor #75: the portal now renders as a static page (fetched directly, HTTP 200, 'US State Privacy Rights'). It says Taboola holds only pseudonymized identifiers (cookie IDs, IP addresses, mobile ad IDs, sometimes a hashed email), and the opt-out is a single button ('I'd like to opt out from Taboola's disclosures, sharing and sales of my personal information') behind a visible reCAPTCHA (div.g-recaptcha) that sets a 'Do Not Sell' cookie in that browser. It asks for no name or email, so required_fields is now empty; it must be repeated on every browser and device, and does not work if cookies are blocked (Safari users must turn off cross-site tracking prevention first). Nothing was submitted; last_verified null. Updated 2026-12-12 by the daily maintainer after page-monitor #390: the monitor's 2026-12-12 fetch of the portal got a different page saying 'This feature is only available for California, Colorado, Connecticut, Florida, Montana, Oregon, Texas, Utah, and Virginia state residents' and pointing everyone else to Taboola's global Data Subject Access Request Portal. A direct fetch from a different network the same day still got the full opt-out page with the reCAPTCHA (div.g-recaptcha), so the portal appears to choose which page to show by the visitor's location (probably IP address). The steps now cover both cases; captcha stays true.",
+   "instructions_md": "1. Open https://ccparequest.taboola.com/ in the browser you want to opt out. The opt-out is stored as a cookie, so do not use a private window and do not block cookies for taboola.com.\n   If the page says the feature is only available to residents of certain states (California, Colorado, Connecticut, Florida, Montana, Oregon, Texas, Utah and Virginia when last checked), Taboola is guessing your location from your connection. Turn off any VPN and reload. If you don't live in one of those states, skip to step 6.\n2. On Safari (iOS/macOS), first turn off \"Prevent Cross-Site Tracking\" and \"Block All Cookies\" in Privacy settings, then reload the page. Clearing your cookies later also clears the opt-out.\n3. Complete the reCAPTCHA, then click \"I'd like to opt out from Taboola's disclosures, sharing and sales of my personal information.\" No name or email is asked for.\n4. Check that \"My Status\" no longer says \"Not Opted Out\".\n5. Repeat on every browser and device you use.\n6. For an access or deletion request (rather than an opt-out of sharing), or if the state-residents portal isn't offered to you, use Taboola's separate Data Subject Access Request portal at https://accessrequest.taboola.com/access.",
    "link_status": "live"
   },
   {
@@ -14971,6 +15004,35 @@
    "notes": "Nativo, Inc. (the native-advertising platform) was acquired by Life360 -- nativo.com/privacy-policy now 301-redirects to ads.life360.com/privacy-policy, titled 'Life360 Ads Featuring Nativo Website Privacy Policy.' This is an adtech/programmatic-advertising company, not a people-search or identity-reseller service, so people_search is false and priority is standard (ad-targeting opt-out only, no direct personal-safety exposure). WebFetch of the redirected policy confirmed a CCPA sale/share/targeted-advertising opt-out: the stated primary path is the 'Your Privacy Choices' link in the site footer (a preference-management toggle, consistent with method:form/assisted rather than a plain email), with rights requests (including deletion/access) also acceptable via email at privacy-nativo@life360.com, and a TrustArc-hosted rights-request portal linked in the policy (submit-irm.trustarc.com/...). Because a real email path exists and is explicitly offered for rights requests including opt-out of sale, opt_out_email is populated with that address; tier is kept at assisted rather than auto because the primary documented mechanism is the footer preference toggle/portal, not a bare mailto flow. last_verified left null since this was a single WebFetch render, not human-confirmed.",
    "instructions_md": "1. Note that Nativo, Inc. has been acquired by Life360 and now operates as 'Life360 Ads featuring Nativo' -- its privacy policy lives at https://ads.life360.com/privacy-policy.\n2. To opt out of the sale/sharing of your personal information for targeted advertising, look for the 'Your Privacy Choices' link in the footer of the ads.life360.com site and follow the preference-management flow it opens.\n3. Alternatively, submit a rights request (including opt-out, access, or deletion) through the linked TrustArc request portal referenced in the privacy policy.\n4. If you prefer email, send your request to privacy-nativo@life360.com, describing what you want (opt-out of sale/share, access, or deletion) and including enough information to identify your data (e.g. the email or device identifiers associated with your ad activity).\n5. Because this is a programmatic-advertising/adtech company, the practical effect of this opt-out is limited to ad-targeting based on your browsing/app activity -- it will not remove you from unrelated data-broker or people-search listings.",
    "link_status": "live"
+  },
+  {
+   "id": "lightboxre-com",
+   "name": "LightBox (LightBox Parent, L.P.)",
+   "domain": "lightboxre.com",
+   "category": "real_estate_data",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306",
+   "opt_out_email": "privacyinfo@lightboxre.com",
+   "phone": "(800) 241-6447",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-12 by the daily maintainer from the California data broker registry row for LightBox Parent, L.P. (rights URLs https://www.lightboxre.com/privacy-policy/ and https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306). Fetched the privacy policy directly (HTTP 200). LightBox sells commercial real-estate and property data business-to-business and says it registered as a California data broker in 2025. Its California section says: to opt out of sale/sharing/targeted advertising, use its 'Do Not Sell or Share My Personal Information' link (on the website this opens the cookie-consent panel, and it also honors Global Privacy Control); for access, deletion and correction, call (800) 241-6447 or use the datasubject.com form; Nevada residents use https://my.datasubject.com/16BXQXSvkBnuN4W2w/59124 to opt out of sale; privacyinfo@lightboxre.com is the privacy contact. Rendered the California form headless (HTTP 200, 'Data Access Request'). It covers access, deletion and correction for California residents and verifies identity before acting. It auto-detects the visitor's jurisdiction and, for our non-California fetch, showed 'a jurisdiction that does not currently support privacy rights' and no fields, so required_fields and captcha are unconfirmed (captcha false is from not seeing one, not from a full look). Guided because the form is gated by jurisdiction and needs identity verification. Standard priority because the data is mainly B2B property data. Nothing was submitted or sent. last_verified left null.",
+   "instructions_md": "1. Go to https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306 (LightBox's California \"Data Access Request\" form).\n2. Check that the detected jurisdiction is right (the form only offers rights where state law grants them), then choose a deletion request for yourself.\n3. Fill in the fields the form asks for and submit. LightBox will contact you to confirm and verify your identity.\n4. To opt out of sale or sharing, also turn on Global Privacy Control in your browser, or use the \"Do Not Sell or Share My Personal Information\" link on lightboxre.com.\n5. If the form won't work for you, call (800) 241-6447 or email privacyinfo@lightboxre.com with a deletion and do-not-sell request. Nevada residents can use https://my.datasubject.com/16BXQXSvkBnuN4W2w/59124 to opt out of sale.",
+   "link_status": "unknown"
   },
   {
    "id": "livedatatechnologies-com",
