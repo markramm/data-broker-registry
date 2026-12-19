@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:b2f54b16f11cc550b41329e2b724a2d90f3b5dd9def9bc470213ba271a95acda",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 598,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 695,
+  "unverified_count": 562,
   "tiers": {
-   "guided": 346,
+   "guided": 347,
    "assisted": 160,
-   "auto": 90
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 239
   }
  },
  "brokers": [
@@ -1830,8 +1830,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Mugshots.com is a live, major mugshot-aggregator site (confirmed via direct WebFetch of the homepage, its site-policies page, and its record-maintenance page). It republishes arrest photos/records as 'news' content and explicitly states it does not charge for removal. Removal is not general-purpose, however: WebFetch of mugshots.com/record-maintenance found the site will remove a listing only for court-ordered expungement/sealing/destruction, identity theft, or death of the subject, and will only update (not remove) listings for favorable dispositions (not guilty, dismissal, acquittal, pardon, nolle prosequi) or completed non-favorable dispositions -- all gated on submitting signed, legible court/legal documentation. Given documentation is effectively a government-issued/court record requirement, id_required is true and tier is guided despite method being email, matching the precedent set on bustedmugshots.com. Contact emails found: mugshots.com1@gmail.com (expungement/sealing/identity-theft and death cases) and docverify1@gmail.com (favorable/non-favorable disposition updates); mugshots.com1@gmail.com is used as opt_out_email since it's the general/removal-request address. The site's privacy policy (site-policies.html, dated 2013) predates CCPA and has no do-not-sell mechanism -- legal_basis is none, and this is a documentation-gated content-removal process rather than a statutory opt-out. last_verified left null since this was not rendered by a human directly.",
-   "instructions_md": "1. Determine whether your case qualifies for removal: Mugshots.com will remove a listing only if the case was court-ordered sealed/expunged/destroyed, you are a victim of identity theft, or the subject is deceased.\n2. If your case instead ended favorably (not guilty, dismissal, acquittal, exoneration, pardon, nolle prosequi, adjudication withheld) or you completed all obligations of a non-favorable disposition (fines paid, probation finished, time served), Mugshots.com will update -- not remove -- the listing to reflect that outcome.\n3. Gather legible, signed supporting documentation: a court order of expungement/sealing/destruction, identity-theft police report, a certified death certificate, or court records showing the final disposition, as applicable.\n4. For expungement, sealing, identity-theft, or death cases, email mugshots.com1@gmail.com with your full name, a link to your specific listing, your Mugshots.com ID (if you have one), and the supporting documentation attached.\n5. For disposition updates instead of removal, email docverify1@gmail.com with the same information and your court disposition records.\n6. Mugshots.com states it processes requests on a first-come, first-served basis with no guaranteed timeline (illustrative figure cited in third-party guides: up to 10 business days) and discards illegible documents without notifying you -- make sure scans are clear before sending.\n7. Mugshots.com explicitly states it does not charge for removal or updates -- do not pay anyone claiming to expedite this on the site's behalf.\n8. Because mugshot photos are frequently re-scraped and republished by other, separately operated mugshot sites, a successful removal here will not remove copies elsewhere -- each site requires its own separate request.",
+   "notes": "Mugshots.com is a live, major mugshot-aggregator site (confirmed via direct WebFetch of the homepage, its site-policies page, and its record-maintenance page). It republishes arrest photos/records as 'news' content and explicitly states it does not charge for removal. Removal is not general-purpose, however: WebFetch of mugshots.com/record-maintenance found the site will remove a listing only for court-ordered expungement/sealing/destruction, identity theft, or death of the subject, and will only update (not remove) listings for favorable dispositions (not guilty, dismissal, acquittal, pardon, nolle prosequi) or completed non-favorable dispositions -- all gated on submitting signed, legible court/legal documentation. Given documentation is effectively a government-issued/court record requirement, id_required is true and tier is guided despite method being email, matching the precedent set on bustedmugshots.com. Contact emails found: mugshots.com1@gmail.com (expungement/sealing/identity-theft and death cases) and docverify1@gmail.com (favorable/non-favorable disposition updates); mugshots.com1@gmail.com is used as opt_out_email since it's the general/removal-request address. The site's privacy policy (site-policies.html, dated 2013) predates CCPA and has no do-not-sell mechanism -- legal_basis is none, and this is a documentation-gated content-removal process rather than a statutory opt-out. Update 2026-12-18 (daily maintainer, #269): the site was unreachable to automated fetches in late November (#269 was opened 2026-11-26 after three failed runs), but the page monitor loaded https://mugshots.com/record-maintenance again on 2026-12-17 (title 'Record Removals/Updates'). The page still lists the same two addresses and states removal is free; it names the removal grounds as expungement, seal, 'no information', record restriction, identity theft or death, asks you to include your Mugshots.com ID, and says processing can take up to 10 business days. Steps 1, 4 and 6 were updated to match. Nothing was sent. last_verified left null since this was not rendered by a human directly.",
+   "instructions_md": "1. Determine whether your case qualifies for removal: Mugshots.com will remove a listing only if the case was court-ordered sealed/expunged/destroyed, ended in \"no information\" or a record restriction, you are a victim of identity theft, or the subject is deceased.\n2. If your case instead ended favorably (not guilty, dismissal, acquittal, exoneration, pardon, nolle prosequi, adjudication withheld) or you completed all obligations of a non-favorable disposition (fines paid, probation finished, time served), Mugshots.com will update -- not remove -- the listing to reflect that outcome.\n3. Gather legible, signed supporting documentation: a court order of expungement/sealing/destruction, identity-theft police report, a certified death certificate, or court records showing the final disposition, as applicable.\n4. For expungement, sealing, identity-theft, or death cases, email mugshots.com1@gmail.com with your full name, a link to your specific listing, your Mugshots.com ID (the site asks you to include it), and the supporting documentation attached.\n5. For disposition updates instead of removal, email docverify1@gmail.com with the same information and your court disposition records.\n6. Mugshots.com says it handles requests first come, first served, that processing can take up to 10 business days with no guarantee, and that illegible documents are discarded without notifying you -- make sure scans are clear before sending.\n7. Mugshots.com explicitly states it does not charge for removal or updates -- do not pay anyone claiming to expedite this on the site's behalf.\n8. Because mugshot photos are frequently re-scraped and republished by other, separately operated mugshot sites, a successful removal here will not remove copies elsewhere -- each site requires its own separate request.",
    "link_status": "live"
   },
   {
@@ -9932,6 +9932,37 @@
    "link_status": "live"
   },
   {
+   "id": "sojern-com",
+   "name": "Sojern",
+   "domain": "sojern.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://privacy.sojern.com/",
+   "opt_out_email": "sojernprivacy@sojern.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-18 by the daily maintainer from the California data broker registry row for Sojern, Inc. (rights URL https://www.sojern.com/privacy/privacy-policy). Sojern is a travel-advertising company: its pixels, SDKs and ad tags collect browsing, travel-intent and device data (cookie IDs, mobile ad IDs, IP addresses) and build travel audience segments. Rendered these pages headless, all HTTP 200: (1) https://www.sojern.com/privacy/opt-out-data ('Opt Out, Delete, or Export Your Data'). It says to use Sojern's tool on each device, that 'Opt Out' stops targeted advertising on that device, and that opting out also counts as an opt-out of sale/sharing under US privacy laws; 'Delete' is reviewed by Sojern before it is processed. The tool is embedded from https://privacy.sojern.com/. (2) https://privacy.sojern.com/ itself: pick an ID type (Cookie, Mobile, Email, IP Address); Mobile asks for the advertising ID and Apple/Android; Email asks for an email address; then one of three buttons, Export, Delete or Opt Out. The page loads a Cloudflare Turnstile widget (cf-turnstile-response field), so captcha is true and tier is guided. (3) https://www.sojern.com/privacy/u-s-state-privacy-notice (last updated 2026-09-29): Sojern says it sells/shares identifiers, commercial information, internet activity, general geolocation and inferences; rights can be exercised through the Privacy Center, the 'Your Privacy Choices' footer link, Global Privacy Control, or email to sojernprivacy@sojern.com; know/delete/correct requests may need identity verification, possibly government ID. It reported 284,690 opt-out requests in the prior year. Consumer-facing ad data with a working opt-out -> high. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Turn on Global Privacy Control in each browser you use if it supports it. Sojern treats it as an opt-out of sale, sharing and targeted advertising for that browser.\n2. In each browser, go to https://privacy.sojern.com/ (also reachable from \"Opt Out, Delete, or Export Your Data\" at https://www.sojern.com/privacy/opt-out-data). Choose \"Cookie\" as the ID type, complete the Cloudflare check, and click \"Opt Out\". Click \"Delete\" as well if you want the data removed.\n3. For each phone, find its advertising ID (Android: Settings -> Google -> Ads, or Settings -> Privacy -> Ads). On the same page choose \"Mobile\", pick Apple or Android, paste the ID, and click \"Opt Out\" and then \"Delete\". On iPhone you can instead turn off \"Allow Apps to Request to Track\" under Settings -> Privacy & Security -> Tracking.\n4. To cover data tied to your email address, choose \"Email\", enter it, and click \"Opt Out\" and \"Delete\". Sojern reviews deletion requests before acting and may ask you to confirm your identity.\n5. Opt-outs are per browser and per device. Repeat them after clearing cookies, on new devices, or after resetting your advertising ID.\n6. Alternative: email sojernprivacy@sojern.com asking Sojern to stop selling or sharing your data and to delete it.",
+   "link_status": "unknown"
+  },
+  {
    "id": "stirista-com",
    "name": "Stirista",
    "domain": "stirista.com",
@@ -10033,7 +10064,7 @@
    "tier": "assisted",
    "priority": "high",
    "method": "form",
-   "opt_out_url": "https://www.t-mobile.com/advertising-solutions/opt-out",
+   "opt_out_url": "https://www.t-mobile.com/privacy-hub/privacy-center/advertising-solutions/opt-out",
    "opt_out_email": null,
    "phone": "1-800-937-8997",
    "captcha": false,
@@ -10050,8 +10081,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Authored 2026-11-11 by the daily maintainer from the California data broker registry row for T-Mobile USA, Inc. (rights URL https://www.t-mobile.com/advertising-solutions). Rendered these pages headless, all HTTP 200: (1) https://www.t-mobile.com/advertising-solutions/opt-out ('Mobile Advertising ID Opt Out'). It says T-Mobile Advertising Solutions builds interest- and behavior-based audience segments and sells them keyed to resettable advertising IDs, not names or emails. The opt-out form asks for device type (Android/iOS) and the advertising ID. No CAPTCHA was seen. The page warns that IDs already in active segments are removed with a lag. (2) https://www.t-mobile.com/privacy-center/do-not-sell: logged-out visitors set Do Not Sell or Share with a per-browser cookie toggle, customers log in to each brand (T-Mobile, Metro, Assurance Wireless), and a separate link points back to the advertising-ID opt-out to stop third-party data use on the Magenta Advertising Platform. (3) https://www.t-mobile.com/privacy-center/education/about-personal-data-requests: deletion and access requests go through a request flow that verifies identity. Non-customers may need a government ID and a face photo. Responses come within 45 days. The 1-800 number is the customer-care line from the privacy notice. The ad-ID form has no CAPTCHA or ID gate -> assisted. It's a consumer-facing seller of audience data with a working opt-out -> high. Note that resetting your advertising ID creates a new one that isn't opted out. Nothing was submitted. last_verified left null.",
-   "instructions_md": "1. Find your phone's advertising ID. On Android: Settings -> Google -> Ads (or Settings -> Privacy -> Ads) shows it at the bottom. On iOS the ID isn't shown in Settings, so iPhone users can instead turn off \"Allow Apps to Request to Track\" under Settings -> Privacy & Security -> Tracking.\n2. Go to https://www.t-mobile.com/advertising-solutions/opt-out, choose Android or iOS, paste the advertising ID and select \"Opt out.\" Do this for each phone you use.\n3. On each browser you use, open https://www.t-mobile.com/privacy-center/do-not-sell and switch the \"Do Not Sell or Share\" toggle off. Logged out, this is saved in a cookie, so it's lost if you clear cookies. Turning on Global Privacy Control in your browser has the same effect.\n4. If you're a T-Mobile, Metro or Assurance Wireless customer, log in to each brand's account and set \"Do Not Sell or Share\" in the Privacy Dashboard (https://www.t-mobile.com/privacy-center/dashboard). If you opted in to Personalized Ads and Offers, turn that off too.\n5. To have your data deleted, start a personal data request from https://www.t-mobile.com/privacy-center/education/about-personal-data-requests and pick the category that fits you. T-Mobile verifies your identity, which can include a government ID, and answers within 45 days.\n6. If you reset your advertising ID later, the new ID isn't opted out, so repeat step 2.",
+   "notes": "Authored 2026-11-11 by the daily maintainer from the California data broker registry row for T-Mobile USA, Inc. (rights URL https://www.t-mobile.com/advertising-solutions). Rendered these pages headless, all HTTP 200: (1) https://www.t-mobile.com/advertising-solutions/opt-out ('Mobile Advertising ID Opt Out'). It says T-Mobile Advertising Solutions builds interest- and behavior-based audience segments and sells them keyed to resettable advertising IDs, not names or emails. The opt-out form asks for device type (Android/iOS) and the advertising ID. No CAPTCHA was seen. The page warns that IDs already in active segments are removed with a lag. (2) https://www.t-mobile.com/privacy-center/do-not-sell: logged-out visitors set Do Not Sell or Share with a per-browser cookie toggle, customers log in to each brand (T-Mobile, Metro, Assurance Wireless), and a separate link points back to the advertising-ID opt-out to stop third-party data use on the Magenta Advertising Platform. (3) https://www.t-mobile.com/privacy-center/education/about-personal-data-requests: deletion and access requests go through a request flow that verifies identity. Non-customers may need a government ID and a face photo. Responses come within 45 days. The 1-800 number is the customer-care line from the privacy notice. The ad-ID form has no CAPTCHA or ID gate -> assisted. It's a consumer-facing seller of audience data with a working opt-out -> high. Note that resetting your advertising ID creates a new one that isn't opted out. Nothing was submitted. Update 2026-12-18 (daily maintainer, #431): the old URLs /advertising-solutions/opt-out and /privacy-center/do-not-sell now redirect to /privacy-hub/privacy-center/advertising-solutions/opt-out and /privacy-hub/privacy-center/do-not-sell. Rendered both headless (HTTP 200). The ad-ID form is unchanged (device type plus advertising ID). The Do Not Sell page now also links a non-customer opt-out form (rendered, not submitted): phone number, first and last name required; middle initial, primary/alternate email and address optional; the page loads reCAPTCHA scripts, but no visible challenge was seen headless. Added that as step 4. The dashboard and personal-data-request URLs did not redirect. last_verified left null.",
+   "instructions_md": "1. Find your phone's advertising ID. On Android: Settings -> Google -> Ads (or Settings -> Privacy -> Ads) shows it at the bottom. On iOS the ID isn't shown in Settings, so iPhone users can instead turn off \"Allow Apps to Request to Track\" under Settings -> Privacy & Security -> Tracking.\n2. Go to https://www.t-mobile.com/privacy-hub/privacy-center/advertising-solutions/opt-out, choose Android or iOS, paste the advertising ID and select \"Opt out.\" Do this for each phone you use.\n3. On each browser you use, open https://www.t-mobile.com/privacy-hub/privacy-center/do-not-sell and switch the \"Do Not Sell or Share\" toggle off. Logged out, this is saved in a cookie, so it's lost if you clear cookies. Turning on Global Privacy Control in your browser has the same effect.\n4. If you're not a T-Mobile customer, also use the non-customer opt-out form linked from that page (https://www.t-mobile.com/privacy-hub/privacy-center/non-customer-optout-form). It asks for your phone number, first and last name, and optionally email and postal address, and T-Mobile says it processes these within 15 days. On the same page, the \"Third-party data use on T-Mobile's advertising platform\" opt-out leads back to the advertising-ID form from step 2.\n5. If you're a T-Mobile, Metro or Assurance Wireless customer, log in to each brand's account and set \"Do Not Sell or Share\" in the Privacy Dashboard (https://www.t-mobile.com/privacy-center/dashboard). If you opted in to Personalized Ads and Offers, turn that off too.\n6. To have your data deleted, start a personal data request from https://www.t-mobile.com/privacy-center/education/about-personal-data-requests and pick the category that fits you. T-Mobile verifies your identity, which can include a government ID, and answers within 45 days.\n7. If you reset your advertising ID later, the new ID isn't opted out, so repeat step 2.",
    "link_status": "unknown"
   },
   {
@@ -15751,6 +15782,36 @@
    "source": "dbw+tcp-research",
    "notes": "neilsonmarketing.com (trading as Neilson Marketing Services, corporate entity NMS Data, Inc.) is a Laguna Hills, CA insurance-industry lead generation and marketing data company (telemarketing/digital lead lists, insurance data solutions). Direct WebFetch of the site was blocked by a Sucuri WAF challenge page in this session. Cross-checked via search-engine snippets referencing the company's California data broker registration, which lists operations@neilsonmarketing.com (matches legacy-CSV data) plus a toll-free phone (800) 736-9741 and mailing address (23172 Plaza Pointe Dr #205, Laguna Hills, CA). No dedicated self-serve opt-out form/page was confirmed independently of the registry listing -- treated as a plain CCPA opt-out/deletion request by email, tier:auto. people_search left false (B2B/insurance lead data, not general identity/address lookups); priority:standard given it's a mid-size lead-gen vendor rather than a large-scale identity broker. last_verified left null since the live site could not be rendered directly.",
    "instructions_md": "1. Email operations@neilsonmarketing.com and request that NMS Data, Inc. (Neilson Marketing Services) delete your personal information and opt you out of any sale or sharing of your data under the CCPA.\n2. Include your full name and any known aliases or addresses so they can locate records associated with you.\n3. If you don't get a response within a reasonable time, you can also call their toll-free line at (800) 736-9741 to follow up.\n4. As a registered California data broker, NMS Data is legally required to honor CCPA opt-out and deletion requests from California residents; residents of other states may have similar rights depending on local law.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "ogury-com",
+   "name": "Ogury",
+   "domain": "ogury.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.ogury.com/user-choice-portal/",
+   "opt_out_email": "dpo@ogury.co",
+   "phone": "+1 (855) 590-4158",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-18 by the daily maintainer from the California data broker registry row for Ogury Ltd (rights URL https://privacy.ogury.com/). Ogury is a mobile and web ad network. Rendered these pages headless, both HTTP 200: (1) https://privacy.ogury.com/ ('Ogury Advertising Privacy Policy'). It says Ogury holds no names, emails, phone numbers or addresses, only cookie identifiers and mobile advertising IDs plus device, IP, coarse location, contextual, engagement and post-click data, and it builds audience segments. Its US section says disclosures to ad-tech partners may be a sale or sharing under state laws, that opt-outs are per browser and per device, that California and Colorado residents can use Global Privacy Control, and that access/deletion/correction requests go through the User Choice Portal or the toll-free line +1 (855) 590-4158. Ogury is not an NAI/DAA member, though the policy points to those industry opt-out tools. It reported 1 opt-out and 2 deletion requests for 2025. (2) https://www.ogury.com/user-choice-portal/ (last updated 2026-10-09): find your identifiers (Android Advertising ID, iOS IDFA via a third-party app, or the browser identifier shown by a link on the page), then email dpo@ogury.co with the right you are exercising, each identifier and which device/browser it came from. Ogury may ask you to prove the identifiers are yours. If no browser identifier is shown, the page says third-party cookies are blocked and Ogury holds no cookie data for that browser. A plain email with no form or login -> auto. Pseudonymous device-level ad data only -> standard. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Find the identifiers Ogury may hold. On Android, the Advertising ID is under Settings -> Google -> Ads (or Settings -> Privacy -> Ads). On iPhone, the IDFA isn't shown in Settings, so you can turn off \"Allow Apps to Request to Track\" under Settings -> Privacy & Security -> Tracking instead. For each browser, open https://www.ogury.com/user-choice-portal/ and use the link in Step 1 to see that browser's Ogury identifier. If none is shown, Ogury has no cookie data for that browser.\n2. Email dpo@ogury.co. Say you want Ogury to stop selling or sharing your data (opt out of sale and sharing) and to delete it. List each identifier and say which device or browser it's from (iOS, Android or browser).\n3. Ogury may ask you to show that the identifiers are yours before it acts.\n4. Alternative for access, deletion or correction: call Ogury's toll-free line, +1 (855) 590-4158.\n5. In California or Colorado, also turn on Global Privacy Control in your browser. Opt-outs are per device and per browser, so repeat after resetting your advertising ID or clearing cookies.",
    "link_status": "unknown"
   },
   {
