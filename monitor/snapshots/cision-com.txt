@@ -1,11 +1,10 @@
 Privacy Policy | Cision
-Skip Navigation
-Accessibility Statement
+Cision Privacy Policy
 French Translation
 About Cision
 Cision is a global media intelligence group of companies that enables its customers to understand, influence and amplify their stories.
 To do this we enable customers to identify and connect with journalists, influencers and online authors to listen and understand what is being said about their brands, distribute meaningful public relations, corporate and marketing communications and measure the impact of those communications.
-In this policy, when we refer to "Cision", “we” and “us,” we mean Cision US Inc. but our products and services operate under a number of different brands, including Cision, Brandwatch, PR Newswire and Bulletin.
+In this policy, when we refer to “Cision”, “we” and “us,” we mean Cision US Inc. but our products and services operate under a number of different brands, including Cision, Brandwatch, PR Newswire and Bulletin.
 For the purposes of Data Privacy law, the below relates to when Cision is deciding the purpose and means of processing personal data.
 Introduction to our Privacy Policy
 This Privacy Policy and our related Privacy Notices (see below) describe how we collect, use, protect and share information about you that we obtain when you are part of our products and services, use our services, our websites or otherwise interact with us.
@@ -52,7 +51,7 @@ We will process your personal information in accordance with our Employee Privac
 Relevant third-party terms
 YouTube
 Google
-Cision's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy including the Limited Use requirements
+Cision’s use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy including the Limited Use requirements
 How We Collect Information from You
 Information You Provide to Us
 We collect information that you provide directly to us, including when you register for or order a Service; when a company, organization or individual authorizes you to manage its account or use our Services on its behalf; and/or when you subscribe to a newsletter, provide feedback about our Services or contact us with questions or comments about a Service.
@@ -116,7 +115,7 @@ We will only use your personal data when the law allows us to. Most commonly, we
 · Where we have obtained your consent.
 Your rights
 You have certain rights under data protection laws which include the right to:
-Access your personal information (via what is commonly known as a "data subject access request").
+Access your personal information (via what is commonly known as a “data subject access request”).
 Require us to correct any mistakes in your information which we hold.
 Require the erasure of personal information concerning you in certain situations by submitting a Data Subject Request.
 Receive the personal information concerning you which you have provided to us, in a structured, commonly used and machine-readable format and have the right to transmit those data to a third party in certain situations.

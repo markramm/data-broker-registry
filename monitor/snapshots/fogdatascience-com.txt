@@ -25,6 +25,8 @@ Opt Your Device Out of Fog Data Science Data Services
 You may submit your device's Mobile Advertising ID (MAID) to opt that identifier out of Fog Data Science data services.
 A Mobile Advertising ID is a device identifier assigned by your mobile operating system. Fog uses the identifier you provide to process your opt-out request and prevent associated data from being included in applicable future data updates.
 To submit an opt-out request, you will need your device identifier.
+TEST FORM Enter MAID:
+Submit
 Finding Your Mobile Advertising ID
 A Mobile Advertising ID (MAID) is different from your telephone number, device serial number, or IMEI.
 The location and availability of a MAID depends on your device and operating system. California’s privacy agency provides current consumer guidance for locating advertising identifiers on supported devices:
