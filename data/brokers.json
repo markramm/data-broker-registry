@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.20",
-  "content_hash": "sha256:7726d0cb0b7b68619ea8c0586fcb5d712d61d0bec536078dc887b6b018752a6b",
+  "dataset_version": "0.1.21",
+  "content_hash": "sha256:282d6be9c8c74efbc6fe38a50c23a8a7cbde4f514e823c9b1f100d4ea341885c",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
+   "guided": 348,
    "assisted": 160,
-   "auto": 90
+   "auto": 91
   },
   "priorities": {
-   "crucial": 139,
+   "crucial": 140,
    "high": 219,
-   "standard": 238
+   "standard": 240
   }
  },
  "brokers": [
@@ -1650,6 +1650,36 @@
    "source": "ca-registry+tcp-research",
    "notes": "Authored 2026-10-16 by the daily maintainer from California's data broker registry (Scalable Commerce LLC, listing privacyinfo@kidslivesafe.com and https://www.kidslivesafe.com/help-center/privacy-requests). Fetched https://www.kidslivesafe.com/help-center/privacy-requests directly (HTTP 200, 'Personal Information Privacy Requests'). The form offers Do Not Sell My Info, Delete My Info, or Request a Copy, and asks for first and last name, city, state, ZIP, an age range and a confirmation email (customer ID only for existing customers). It has a Cloudflare Turnstile widget (div.cf-turnstile, 'Please confirm you are human'). Its FAQ says you search the database, pick your record, then click the link in a verification email, and a second email confirms the opt-out. Removal is free, needs no membership and usually takes effect within 24 hours. Daniel's Law covered persons can ask support for manual help. The page layout, fields and FAQ are identical to the publicinfoservices.com, searchpublicrecords.com and kidslivesafe.com privacy pages, so these sites appear to run on one shared platform; their CA registrations list different LLCs, so they are kept as separate entries. Scalable Commerce also registers quickpublicrecords.com under the same entry; that site was not fetched in this pass. People-search reports -> people_search true, priority crucial; CAPTCHA -> guided. Nothing was submitted; last_verified null.",
    "instructions_md": "1. Go to https://www.kidslivesafe.com/help-center/privacy-requests.\n2. Choose \"Do Not Sell My Info\" (or \"Delete My Info\") as the request type.\n3. Enter your first and last name, city, state, ZIP code and age range, plus an email address where you can receive the confirmation. Leave Customer ID blank unless you have an account.\n4. Complete the \"confirm you are human\" check and click Continue.\n5. In the search results, select the record that is you.\n6. Open the verification email from Kids Live Safe and click the link to confirm. If it doesn't arrive within 15 minutes, check spam and the address you typed.\n7. Wait for the second email confirming the opt-out was processed, then check again after about 24 hours that your record is gone. If it is still there, call 1-800-301-5905.\n8. If you are covered by Daniel's Law (judges, prosecutors, law enforcement and their households), you can contact support for help instead of using the automated form.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "learnmore-com",
+   "name": "LearnMore",
+   "domain": "learnmore.com",
+   "category": "people_search",
+   "people_search": true,
+   "tier": "guided",
+   "priority": "crucial",
+   "method": "form",
+   "opt_out_url": "https://learnmore.com/opt-out",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (LearnMore, LLC; registry rights URL https://learnmore.com/privacy-rights/, contact compliance@learnmore.com). WebFetch and curl got HTTP 403, but a headless browser loaded the pages. learnmore.com is a people-search site: its home page has a name/city/state search, and the privacy-rights page says an opt-out 'will remove your data from our people search results, whether or not you are a member of the website' and can take 5-7 days. That page's 'Exert Right to Opt-out' button goes to https://learnmore.com/opt-out, a 'Suppression Center' for 'people search websites owned by LearnMore.com'. Its first step asks only for an email address and a Terms/Privacy consent checkbox, then sends a verification email with a link to continue. The later steps (presumably finding and choosing your listing) sit behind that email link and could not be seen. The page's stylesheet has CAPTCHA classes for the opt-out flow, so captcha is set to true and tier to guided per the when-in-doubt rule. The privacy-rights page also has separate 'Request a Copy of My Data' and 'Delete My User Data' (account deletion) buttons. Priority is crucial because this is a people-search site. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://learnmore.com/opt-out (the LearnMore Suppression Center).\n2. Enter your email address, tick the box agreeing to the Terms of Service and Privacy Policy, and click Continue.\n3. Open the verification email LearnMore sends and follow its link.\n4. Follow the on-screen steps to find your listing and suppress it. Complete a CAPTCHA if one appears. Repeat for each listing that is you.\n5. Allow 5-7 days for the listing to disappear from LearnMore's search results. Search engines may take longer.",
    "link_status": "unknown"
   },
   {
@@ -12505,6 +12535,39 @@
    "link_status": "unknown"
   },
   {
+   "id": "captiv8-io",
+   "name": "Captiv8",
+   "domain": "captiv8.io",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://legal.captiv8.io/dsr/consumers/",
+   "opt_out_email": "privacy@captiv8.io",
+   "phone": "1-833-983-0087",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (Captiv8 Inc.; registry rights URLs https://captiv8.io/policy/ and https://captiv8.io/policy/opt-out/, contact privacy@captiv8.io). Captiv8 is an influencer-marketing platform (a Publicis company) that builds data on social media creators. WebFetch of captiv8.io/policy/opt-out/ ('Your Privacy Rights - Captiv8') only links to https://legal.captiv8.io/dsr, which offers three routes: creators with a Captiv8 contract (/dsr/creators/), consumers without a creator account (/dsr/consumers/), and authorized agents (/dsr/authorized-agents/). The consumer page embeds a OneTrust web form (publicisresources-privacy.my.onetrust.com) and gives 1-833-983-0087 as the phone alternative. Rendering that form headless showed these required fields: country, resident of, state, first name, last name, email, phone number and social media platform handle. It also showed a CAPTCHA code field, an optional file upload, and an attestation that Captiv8 may text your phone to verify your identity. Request-type options weren't visible before a country was chosen. Because of the CAPTCHA the tier is guided. Priority is standard: a creator/marketing data business, not a people-search site. Creators with a contract should use the creator route or email privacy@captiv8.io, and the site asks people not to email identity documents. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://legal.captiv8.io/dsr/consumers/ (if you have a Captiv8 creator account, use https://legal.captiv8.io/dsr/creators/ instead).\n2. In the form, pick your country, place of residence and state, then enter your first and last name, email, phone number, and your social media handle.\n3. Choose the request types you want (opt out of sale/sharing and delete).\n4. Confirm the attestation, enter the CAPTCHA code, and submit.\n5. Captiv8 may text or email you to verify your identity. Follow those instructions.\n6. If the form doesn't load, call 1-833-983-0087 (consumers) or email privacy@captiv8.io (creators). Don't email identity documents.",
+   "link_status": "unknown"
+  },
+  {
    "id": "carneydirect-com",
    "name": "Carney Direct Marketing",
    "domain": "carneydirect.com",
@@ -15751,6 +15814,36 @@
    "source": "dbw+tcp-research",
    "notes": "neilsonmarketing.com (trading as Neilson Marketing Services, corporate entity NMS Data, Inc.) is a Laguna Hills, CA insurance-industry lead generation and marketing data company (telemarketing/digital lead lists, insurance data solutions). Direct WebFetch of the site was blocked by a Sucuri WAF challenge page in this session. Cross-checked via search-engine snippets referencing the company's California data broker registration, which lists operations@neilsonmarketing.com (matches legacy-CSV data) plus a toll-free phone (800) 736-9741 and mailing address (23172 Plaza Pointe Dr #205, Laguna Hills, CA). No dedicated self-serve opt-out form/page was confirmed independently of the registry listing -- treated as a plain CCPA opt-out/deletion request by email, tier:auto. people_search left false (B2B/insurance lead data, not general identity/address lookups); priority:standard given it's a mid-size lead-gen vendor rather than a large-scale identity broker. last_verified left null since the live site could not be rendered directly.",
    "instructions_md": "1. Email operations@neilsonmarketing.com and request that NMS Data, Inc. (Neilson Marketing Services) delete your personal information and opt you out of any sale or sharing of your data under the CCPA.\n2. Include your full name and any known aliases or addresses so they can locate records associated with you.\n3. If you don't get a response within a reasonable time, you can also call their toll-free line at (800) 736-9741 to follow up.\n4. As a registered California data broker, NMS Data is legally required to honor CCPA opt-out and deletion requests from California residents; residents of other states may have similar rights depending on local law.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "nordicdataresources-com",
+   "name": "Nordic Data Resources",
+   "domain": "nordicdataresources.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.nordicdataresources.com/do-not-sell/",
+   "opt_out_email": "privacy@nordicdataresources.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (Nordic Data Resources AS; registry rights URLs https://www.nordicdataresources.com/netprivacypolicy and https://optout.nordicdataresources.net/, contact privacy@nordicdataresources.com). Both registry URLs are stale: netprivacypolicy returns 404, and optout.nordicdataresources.net does not resolve in DNS. The home page (WebFetch) describes NDR as an audience-data seller for programmatic advertising (app, CTV, web). Its footer links /privacy/net/, /privacy/products/, /do-not-sell/ and /opt-out/. The /do-not-sell/ page (headless browser, HTTP 200) says to use the opt-out tools on the opt-out page or email privacy@nordicdataresources.com. It says NDR needs your advertising identifier to process a request, because it doesn't tie name, address or email to that identifier. The /opt-out/ page timed out in a headless browser and its tools could not be checked. Email is the confirmed route, so the tier is auto; the 'other' required field is the device advertising ID. Standard priority: adtech audience data, not people search. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Find your device's advertising ID: on Android it is under Settings > Google > Ads, and on iOS apps can't read it unless you allow tracking, so check your device's privacy settings.\n2. Email privacy@nordicdataresources.com and ask Nordic Data Resources to stop selling your personal information and to delete it. Include the advertising ID for each device you want covered.\n3. You can also try the opt-out tools at https://www.nordicdataresources.com/opt-out/ (see https://www.nordicdataresources.com/do-not-sell/).\n4. To limit ad tracking going forward, reset or delete your advertising ID, or turn on \"Limit Ad Tracking\" / \"Ask App Not to Track\" on each device.",
    "link_status": "unknown"
   },
   {
