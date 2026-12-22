@@ -1,10 +1,9 @@
 Privacy Policy - Enrich Layer | Enrich Layer
 Privacy Policy
 Updated 12/14/2026
-Privacy Policy
 Privacy Policy for enrichlayer.com
 Effective Date: June 9, 2025
-Last Updated: December 14, 2026
+Last Updated: December 21, 2026
 1. Introduction
 This Privacy Policy ("Policy") explains how enrichlayer.com ("enrichlayer.com," "we," "us," or "our") collects, uses, shares, and protects information obtained from and about individuals and companies ("you," "your") when you visit our website (the "Site"), use our data enrichment services, application programming interfaces (APIs), or other offerings (collectively, the "Services"), or otherwise interact with us.
 Enrichlayer.com is committed to protecting the privacy of individuals and the confidentiality of company information. We strive to handle all data responsibly, ethically, and transparently, in accordance with applicable privacy laws and best practices. This Policy outlines our practices and your rights concerning your information.
@@ -117,6 +116,8 @@ Resend
 Delivering email newsletters
 Google LLC (Google Analytics)
 Measuring website usage
+Snitcher
+Identifying the companies that visit our website, based on visitors' IP addresses
 Google LLC (Google Workspace)
 Email, document collaboration and cloud storage
 We use Novu, which we host ourselves, to manage transactional notifications.
@@ -138,7 +139,7 @@ Types of Cookies We Use and Why:
 Necessary/Essential Cookies: These cookies are crucial for the basic functioning of our Site and Services. They enable core functionalities such as user authentication, account management, security features, and ensuring compliance with legal requirements. Our Services may not function properly without these cookies.
 Performance and Analytics Cookies: These cookies collect information about how you use our Site and Services, such as which pages you visit most often, how much time you spend on those pages, and if you encounter any errors. This information is used to improve how our Services work and to understand user engagement (e.g., through services like Google Analytics).
 Functionality Cookies: These cookies allow our Site and Services to remember choices you make (such as your username, language, or the region you are in) and provide enhanced, more personalized features.
-Targeting or Advertising Cookies (if applicable): If we engage in online advertising, these cookies may be used by us or our third-party advertising partners to deliver advertisements that are more relevant to you and your interests. They may also be used to limit the number of times you see an advertisement and to help measure the effectiveness of advertising campaigns.
+Targeting or Advertising Cookies (if applicable): If we engage in online advertising, these cookies may be used by us or our third-party advertising partners to deliver advertisements that are more relevant to you and your interests. They may also be used to limit the number of times you see an advertisement and to help measure the effectiveness of advertising campaigns. We use Snitcher to identify which companies visit our Site, based on visitors' IP addresses, and to recognize returning visitors. Where consent is required, Snitcher only runs after you accept Marketing & Advertising cookies, and it stops recognizing you if you withdraw that consent.
 Your Choices Regarding Cookies:
 Browser Settings: Most web browsers allow you to control cookies through their settings. You can typically set your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept certain cookies, you may not be able to use some parts of our Service, or some features may not function properly.
 Cookie Consent Management: Where required by law, we will obtain your consent before placing non-essential cookies on your device. We may provide a cookie consent banner or a preference center on our Site that allows you to manage your choices for different categories of cookies.
