@@ -59,6 +59,5 @@ Book a Meeting
 The story behind the story. Catch The Why Axis, our weekly series on what’s really driving consumer behavior. Subscribe on YouTube!
 CCPA Opt Out Success
 You have successfully opted out
-In addition, you can opt out from other participating businesses’ by using the opt out tool provided by the Digital Advertising Alliance (“DAA”) at https://optout.privacyrights.info/.
 In addition, you may opt out of collection and use of Web Viewing Data for advertising purposes from us, or by our data partners that participate in industry self-regulatory programs by opting out at https://www.aboutads.info/choices/. Resonate adheres to the DAA Self-Regulatory Principles.
 Choice is device specific. You will need to repeat this process for the other browsers or devices you may use. Please note, however, that opting out will not prevent us or others from delivering advertising to you. This advertising, however, may not be as relevant to you. Opting out will prevent us from identifying you as a user to whom we have previously delivered certain advertising. Additionally, after you exercise choice, we may continue to collect data for analytics, research, reporting and other similar purposes. If you delete your cookies or otherwise reset your identifier you may need to make your choices again.

@@ -19,6 +19,7 @@ Free Consultation
 Opt-out preferences
 Privacy Policy
 Carney Direct Marketing provides marketing and analysis solutions that help businesses market their products and services more efficiently to existing and prospective customers. Carney Direct adheres to the data practices described in this privacy policy. We recognize and respect the privacy interests of the individuals about whom we process information, and about whom we maintain information. We base our policy on your right to 1) make choices to opt out, 2) have your data protected, 3) give you access to the data we collect and the ability to make corrections.
+Carney Direct Marketing does not collect, use, or sell personal data for the purpose of training large language models.
 If you have questions or need to correct your information, you can contact us by email at privacy@carneydirect.com, or write to us at:
 Carney Direct Marketing
 Attn: Privacy Officer

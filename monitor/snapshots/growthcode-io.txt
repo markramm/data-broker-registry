@@ -1,16 +1,16 @@
-Do Not Sell or Share My Personal Information — GrowthCode | GrowthCode
+Do Not Sell or Share My Personal Information — GrowthCode
 Privacy Rights
 Do Not Sell or Share My Personal Information
 GrowthCode LLC — Your privacy rights under CCPA, the Texas Data Broker Act, the Texas Data Privacy and Security Act, and Vermont law
 Your Right to Opt Out
-GrowthCode, LLC is registered as a data broker in California, Texas, and Vermont. This page explains your rights under the California Consumer Privacy Act, as amended by the California Privacy Rights Act (CCPA/CPRA), the Texas Data Broker Act and Texas Data Privacy and Security Act (TDPSA), Vermont’s data broker law, and other applicable state laws.
+GrowthCode, LLC is registered as a data broker in California, Oregon, Texas, and Vermont. This page explains your rights under the California Consumer Privacy Act, as amended by the California Privacy Rights Act (CCPA/CPRA), the Texas Data Broker Act and Texas Data Privacy and Security Act (TDPSA), Vermont’s data broker law, and other applicable state laws.
 Under these laws, you have the right to opt out of the “sale” or “sharing” of personal information collected through publisher networks and partner networks as part of our identity resolution services. This may constitute a “sale” or “sharing” under applicable law.
 How to Opt Out
 You may exercise your right to opt out using any of the following methods.
 Method 1 — Submit the Form Below
 Complete the opt-out request form below. We process requests and confirm completion within 15 business days.
 Method 2 — Email Us Directly
-Send an opt-out or deletion request to delete@growthcode.iowith the subject line “Do Not Sell or Share My Personal Information.” Include enough information for us to verify your identity and locate your data (for example, your email address or other identifiers you believe may be associated with our records).
+Send an opt-out or deletion request to delete@growthcode.io with the subject line “Do Not Sell or Share My Personal Information.” Include enough information for us to verify your identity and locate your data (for example, your email address or other identifiers you believe may be associated with our records).
 This address handles all opt-out and deletion requests. We process opt-outs within 15 business days. Please send all opt-out, deletion, access, correction, and portability requests to delete@growthcode.io. Our general privacy inbox is for other inquiries. See Contact below.
 Method 3 — Use Global Privacy Control (GPC)
 GrowthCode honors the Global Privacy Control (GPC) signal for residents of California, Colorado, Connecticut, Delaware, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, and Texas. If your browser sends a GPC signal, we automatically treat it as an opt-out of the sale or sharing of your personal information, and as an opt-out of targeted advertising and sale under the TDPSA where applicable. No additional action is required on your part. We process GPC opt-outs within 15 business days.
@@ -46,4 +46,4 @@ General Privacy Inquiries: privacy@growthcode.io
 Phone: +1 (607) 414-2633
 Mailing Address: GrowthCode LLC, 47 East 88th Street, New York, New York 10128
 General privacy inquiries sent to privacy@growthcode.io are handled for matters other than opt-out or deletion requests. Opt-out and deletion requests must go to delete@growthcode.io to be processed as such.
-GrowthCode LLC | Do Not Sell or Share | Last Updated December 14, 2026
+GrowthCode LLC | Do Not Sell or Share | Last Updated December 21, 2026

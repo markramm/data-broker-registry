@@ -3,18 +3,11 @@ Skip to content
 US Consumer Opt-Out Form
 US Consumer Opt-Out FormPriya Puri2026-09-17T15:39:03-05:00
 The information provided on this form will be used only for the purpose of removing information about you from SimioCloud’s products and/or marketing and promotional lists. If your state of residence has a consumer data privacy law that grants you the right to request access to your personal information, or the right to request that your personal information be deleted, please visit our Consumer Access Request Form at simiocloud.com/access-form/ and our Consumer Deletion Request Form at simiocloud.com/deletion-form.
-Middle First 1
 Who is submitting this opt-out request? *
 Who is opting out?
 Myself
-Agent acting on behalf of
 An individual for which I have legal guardianship or power of attorney
 A deceased member of my family
-Agent Name *
-First
-Last
-Company Name *
-Email *
 Name On The Account: *
 First Name *
 Middle Name
@@ -22,9 +15,9 @@ Last Name *
 Email: *
 Email
 Confirm Email
-Phone *
 Address: *
 Address Line 1 *
+is this Name
 Ste/Apt/Unit
 City *
 State *
