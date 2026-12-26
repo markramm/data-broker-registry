@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.21",
+  "content_hash": "sha256:282d6be9c8c74efbc6fe38a50c23a8a7cbde4f514e823c9b1f100d4ea341885c",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
+   "guided": 348,
    "assisted": 160,
-   "auto": 90
+   "auto": 91
   },
   "priorities": {
-   "crucial": 139,
+   "crucial": 140,
    "high": 219,
-   "standard": 238
+   "standard": 240
   }
  },
  "brokers": [
@@ -1650,6 +1650,36 @@
    "source": "ca-registry+tcp-research",
    "notes": "Authored 2026-10-16 by the daily maintainer from California's data broker registry (Scalable Commerce LLC, listing privacyinfo@kidslivesafe.com and https://www.kidslivesafe.com/help-center/privacy-requests). Fetched https://www.kidslivesafe.com/help-center/privacy-requests directly (HTTP 200, 'Personal Information Privacy Requests'). The form offers Do Not Sell My Info, Delete My Info, or Request a Copy, and asks for first and last name, city, state, ZIP, an age range and a confirmation email (customer ID only for existing customers). It has a Cloudflare Turnstile widget (div.cf-turnstile, 'Please confirm you are human'). Its FAQ says you search the database, pick your record, then click the link in a verification email, and a second email confirms the opt-out. Removal is free, needs no membership and usually takes effect within 24 hours. Daniel's Law covered persons can ask support for manual help. The page layout, fields and FAQ are identical to the publicinfoservices.com, searchpublicrecords.com and kidslivesafe.com privacy pages, so these sites appear to run on one shared platform; their CA registrations list different LLCs, so they are kept as separate entries. Scalable Commerce also registers quickpublicrecords.com under the same entry; that site was not fetched in this pass. People-search reports -> people_search true, priority crucial; CAPTCHA -> guided. Nothing was submitted; last_verified null.",
    "instructions_md": "1. Go to https://www.kidslivesafe.com/help-center/privacy-requests.\n2. Choose \"Do Not Sell My Info\" (or \"Delete My Info\") as the request type.\n3. Enter your first and last name, city, state, ZIP code and age range, plus an email address where you can receive the confirmation. Leave Customer ID blank unless you have an account.\n4. Complete the \"confirm you are human\" check and click Continue.\n5. In the search results, select the record that is you.\n6. Open the verification email from Kids Live Safe and click the link to confirm. If it doesn't arrive within 15 minutes, check spam and the address you typed.\n7. Wait for the second email confirming the opt-out was processed, then check again after about 24 hours that your record is gone. If it is still there, call 1-800-301-5905.\n8. If you are covered by Daniel's Law (judges, prosecutors, law enforcement and their households), you can contact support for help instead of using the automated form.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "learnmore-com",
+   "name": "LearnMore",
+   "domain": "learnmore.com",
+   "category": "people_search",
+   "people_search": true,
+   "tier": "guided",
+   "priority": "crucial",
+   "method": "form",
+   "opt_out_url": "https://learnmore.com/opt-out",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (LearnMore, LLC; registry rights URL https://learnmore.com/privacy-rights/, contact compliance@learnmore.com). WebFetch and curl got HTTP 403, but a headless browser loaded the pages. learnmore.com is a people-search site: its home page has a name/city/state search, and the privacy-rights page says an opt-out 'will remove your data from our people search results, whether or not you are a member of the website' and can take 5-7 days. That page's 'Exert Right to Opt-out' button goes to https://learnmore.com/opt-out, a 'Suppression Center' for 'people search websites owned by LearnMore.com'. Its first step asks only for an email address and a Terms/Privacy consent checkbox, then sends a verification email with a link to continue. The later steps (presumably finding and choosing your listing) sit behind that email link and could not be seen. The page's stylesheet has CAPTCHA classes for the opt-out flow, so captcha is set to true and tier to guided per the when-in-doubt rule. The privacy-rights page also has separate 'Request a Copy of My Data' and 'Delete My User Data' (account deletion) buttons. Priority is crucial because this is a people-search site. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://learnmore.com/opt-out (the LearnMore Suppression Center).\n2. Enter your email address, tick the box agreeing to the Terms of Service and Privacy Policy, and click Continue.\n3. Open the verification email LearnMore sends and follow its link.\n4. Follow the on-screen steps to find your listing and suppress it. Complete a CAPTCHA if one appears. Repeat for each listing that is you.\n5. Allow 5-7 days for the listing to disappear from LearnMore's search results. Search engines may take longer.",
    "link_status": "unknown"
   },
   {
@@ -12505,6 +12535,39 @@
    "link_status": "unknown"
   },
   {
+   "id": "captiv8-io",
+   "name": "Captiv8",
+   "domain": "captiv8.io",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://legal.captiv8.io/dsr/consumers/",
+   "opt_out_email": "privacy@captiv8.io",
+   "phone": "1-833-983-0087",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (Captiv8 Inc.; registry rights URLs https://captiv8.io/policy/ and https://captiv8.io/policy/opt-out/, contact privacy@captiv8.io). Captiv8 is an influencer-marketing platform (a Publicis company) that builds data on social media creators. WebFetch of captiv8.io/policy/opt-out/ ('Your Privacy Rights - Captiv8') only links to https://legal.captiv8.io/dsr, which offers three routes: creators with a Captiv8 contract (/dsr/creators/), consumers without a creator account (/dsr/consumers/), and authorized agents (/dsr/authorized-agents/). The consumer page embeds a OneTrust web form (publicisresources-privacy.my.onetrust.com) and gives 1-833-983-0087 as the phone alternative. Rendering that form headless showed these required fields: country, resident of, state, first name, last name, email, phone number and social media platform handle. It also showed a CAPTCHA code field, an optional file upload, and an attestation that Captiv8 may text your phone to verify your identity. Request-type options weren't visible before a country was chosen. Because of the CAPTCHA the tier is guided. Priority is standard: a creator/marketing data business, not a people-search site. Creators with a contract should use the creator route or email privacy@captiv8.io, and the site asks people not to email identity documents. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://legal.captiv8.io/dsr/consumers/ (if you have a Captiv8 creator account, use https://legal.captiv8.io/dsr/creators/ instead).\n2. In the form, pick your country, place of residence and state, then enter your first and last name, email, phone number, and your social media handle.\n3. Choose the request types you want (opt out of sale/sharing and delete).\n4. Confirm the attestation, enter the CAPTCHA code, and submit.\n5. Captiv8 may text or email you to verify your identity. Follow those instructions.\n6. If the form doesn't load, call 1-833-983-0087 (consumers) or email privacy@captiv8.io (creators). Don't email identity documents.",
+   "link_status": "unknown"
+  },
+  {
    "id": "carneydirect-com",
    "name": "Carney Direct Marketing",
    "domain": "carneydirect.com",
@@ -15754,6 +15817,36 @@
    "link_status": "unknown"
   },
   {
+   "id": "nordicdataresources-com",
+   "name": "Nordic Data Resources",
+   "domain": "nordicdataresources.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.nordicdataresources.com/do-not-sell/",
+   "opt_out_email": "privacy@nordicdataresources.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-21 by the daily maintainer from California's data broker registry (Nordic Data Resources AS; registry rights URLs https://www.nordicdataresources.com/netprivacypolicy and https://optout.nordicdataresources.net/, contact privacy@nordicdataresources.com). Both registry URLs are stale: netprivacypolicy returns 404, and optout.nordicdataresources.net does not resolve in DNS. The home page (WebFetch) describes NDR as an audience-data seller for programmatic advertising (app, CTV, web). Its footer links /privacy/net/, /privacy/products/, /do-not-sell/ and /opt-out/. The /do-not-sell/ page (headless browser, HTTP 200) says to use the opt-out tools on the opt-out page or email privacy@nordicdataresources.com. It says NDR needs your advertising identifier to process a request, because it doesn't tie name, address or email to that identifier. The /opt-out/ page timed out in a headless browser and its tools could not be checked. Email is the confirmed route, so the tier is auto; the 'other' required field is the device advertising ID. Standard priority: adtech audience data, not people search. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Find your device's advertising ID: on Android it is under Settings > Google > Ads, and on iOS apps can't read it unless you allow tracking, so check your device's privacy settings.\n2. Email privacy@nordicdataresources.com and ask Nordic Data Resources to stop selling your personal information and to delete it. Include the advertising ID for each device you want covered.\n3. You can also try the opt-out tools at https://www.nordicdataresources.com/opt-out/ (see https://www.nordicdataresources.com/do-not-sell/).\n4. To limit ad tracking going forward, reset or delete your advertising ID, or turn on \"Limit Ad Tracking\" / \"Ask App Not to Track\" on each device.",
+   "link_status": "unknown"
+  },
+  {
    "id": "kycdata-com",
    "name": "On Hold-America, Inc. DBA KYC Data",
    "domain": "kycdata.com",
@@ -16937,8 +17030,8 @@
    "people_search": false,
    "tier": "assisted",
    "priority": "standard",
-   "method": "portal",
-   "opt_out_url": "https://skydeo.com/privacy-policy/opt-out/",
+   "method": "form",
+   "opt_out_url": "https://skydeo.com/do-not-sell-my-personal-information/",
    "opt_out_email": "privacy@skydeo.com",
    "phone": null,
    "captcha": false,
@@ -16955,9 +17048,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch on skydeo.com/privacy-policy confirmed Skydeo is a mobile-audience-data company that collects device/location data via SDKs and resells targeted audience segments to advertisers/publishers; the policy states 'Skydeo is a registered data broker with the State of California.' Opt-out channels: a dedicated CCPA opt-out portal at skydeo.com/privacy-policy/opt-out/, email privacy@skydeo.com, a contact form at skydeo.com/contact, plus standard DAA AppChoices / device-level 'Limit Ad Tracking' / aboutads.info routes for interest-based-ad opt-out specifically. No CAPTCHA or ID mentioned in fetched text. Standard priority: mobile adtech audience broker, not a people-search/address product.",
-   "instructions_md": "1. Go to https://skydeo.com/privacy-policy/opt-out/ and follow the CCPA opt-out process described there (submit your email address to request opt-out of sale and/or deletion).\n2. Alternatively, email privacy@skydeo.com directly with your opt-out/deletion request, or use the contact form at skydeo.com/contact.\n3. To specifically stop interest-based mobile advertising (separate from the data-sale opt-out), install the DAA's AppChoices app (iOS/Android/Amazon) or enable \"Limit Ad Tracking\"/\"Opt out of Ads Personalization\" in your device settings.\n4. EU/Swiss residents can also use youronlinechoices.com for the equivalent EU industry opt-out.\n5. Watch for confirmation from Skydeo that your request has been processed.",
-   "link_status": "live"
+   "notes": "WebFetch on skydeo.com/privacy-policy confirmed Skydeo is a mobile-audience-data company that collects device/location data via SDKs and resells targeted audience segments to advertisers/publishers; the policy states 'Skydeo is a registered data broker with the State of California.' Opt-out channels: a dedicated CCPA opt-out portal at skydeo.com/privacy-policy/opt-out/, email privacy@skydeo.com, a contact form at skydeo.com/contact, plus standard DAA AppChoices / device-level 'Limit Ad Tracking' / aboutads.info routes for interest-based-ad opt-out specifically. No CAPTCHA or ID mentioned in fetched text. Standard priority: mobile adtech audience broker, not a people-search/address product. Updated 2026-12-21 by the daily maintainer after page-monitor #44: the old portal URL skydeo.com/privacy-policy/opt-out/ now returns HTTP 404 (Page Not Found), although the privacy policy still links to it for authorized agents. WebFetch of skydeo.com/do-not-sell-my-personal-information/ (titled 'Do Not Sell My Personal Information - Skydeo', the site footer's 'CCPA' link) says to submit an opt-out request by entering your information on that page, but the form is script-injected and its fields and any CAPTCHA could not be seen; curl gets a Cloudflare challenge. skydeo.com/opt-out/ ('Opt-Out - Skydeo') asks you to use Contact Us and include your mobile advertising ID; skydeo.com/contact is a plain form (full name, email, company, message) with no CAPTCHA visible to WebFetch. privacy@skydeo.com is still listed in the privacy policy. A human should check what the Do Not Sell form asks for and whether it shows a CAPTCHA. Nothing was submitted.",
+   "instructions_md": "1. Go to https://skydeo.com/do-not-sell-my-personal-information/ and fill in the opt-out request form there. If it asks for a CAPTCHA, complete it, then submit.\n2. If the form doesn't load or doesn't work, email privacy@skydeo.com (or use the form at https://skydeo.com/contact) and ask Skydeo to opt you out of the sale of your personal information and delete it under the CCPA.\n3. To have Skydeo remove your mobile advertising ID, follow https://skydeo.com/opt-out/: send a message through Contact Us that includes your device's advertising ID.\n4. To stop interest-based mobile advertising more broadly, install the DAA's AppChoices app or turn on \"Limit Ad Tracking\" / \"Delete advertising ID\" in your device settings.\n5. Watch for an email from Skydeo asking you to confirm the request.",
+   "link_status": "unknown"
   },
   {
    "id": "sbfe-org",
