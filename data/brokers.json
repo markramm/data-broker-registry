@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:4ab1ae21cccf13fd63940d5bd253d6615056550c889e10073fbd7c0fcfb3ad17",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 597,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 694,
+  "unverified_count": 561,
   "tiers": {
    "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "assisted": 162,
+   "auto": 89
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 220,
    "standard": 238
   }
  },
@@ -4503,6 +4503,38 @@
    "notes": "Direct WebFetch of advancedbackgroundchecks.com/removal returned HTTP 403 (bot-blocked) in this session. Cross-checked against multiple independent 2026 guides (DeleteMe, Optery, OneRep/wiki.onerep, GuaranteedRemovals, DeleteMyInfo, InternetPrivacy, PrivacyOn, mePrism, Clearnym) that consistently describe: reach the removal page via 'Do Not Sell My Personal Information' in the footer, enter an email and solve a CAPTCHA to begin, then search by name plus city/state or zip (city/state/age can reportedly be left blank per BADBOOL, though the guides above show them as standard search fields), locate the matching record, click through to view details, then click a 'REMOVE MY RECORD' button, then confirm via emailed link. Removal reported within about 72 hours. CAPTCHA-gated multi-step -> guided tier, though marked high rather than crucial since it lacks ID/phone gating and the process is well-documented and consistent across sources.",
    "instructions_md": "1. Go to advancedbackgroundchecks.com, scroll to the footer, and click \"Do Not Sell My Personal Information\" to reach the [removal page](https://www.advancedbackgroundchecks.com/removal).\n2. Enter an email address and solve the CAPTCHA, then click \"Begin Removal Process.\"\n3. Search for your record using your first and last name; city/state or zip and age can help narrow results but aren't strictly required.\n4. Find your matching record, click \"VIEW DETAILS,\" then click the \"REMOVE MY RECORD\" button on your profile.\n5. Check your email for a confirmation message from Advanced Background Checks and click the link to finalize -- removal is reported to complete within about 72 hours.\n6. If you have multiple listings under your name, repeat the process separately for each one.",
    "link_status": "broken"
+  },
+  {
+   "id": "agile-ed-com",
+   "name": "Agile Education Marketing, LLC",
+   "domain": "agile-ed.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://personalinforequest.agile-ed.com/",
+   "opt_out_email": "personal_data_opt_out@agile-ed.com",
+   "phone": "866-783-0241",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "address",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-22 by the daily maintainer from California's data broker registry (Agile Education Marketing, LLC; rights URLs agile-ed.com/california-privacy-rights/ and /privacy-policy/; registry contact personal_data_opt_out@agile-ed.com). The rights URL redirects to agile-ed.com/privacy-choices/ ('Personal Information Rights', rendered headless, HTTP 200). It says Agile keeps an 'Education Database' about people employed by US schools and districts, sourced from public information, schools, districts and government bodies, with professional details appended from third parties. To opt out of sale or sharing, or to delete or correct a record, it points to https://personalinforequest.agile-ed.com/; to find out whether a record exists or get a copy, it points to a separate 'secure Privacy Request Portal'. Appeals go by phone to 866-783-0241 x222. The opt-out page (rendered headless, HTTP 200, 'Personal Information Opt-Out Request') says all fields are required: first name, last name, home mailing address, city, state, ZIP and home email, plus two checkboxes confirming the person is an educator or works in education, and that the submitter is that person or their authorized agent. It also offers a look-up of what is on file by email address. No CAPTCHA widget or script was seen, so tier is assisted. The email is the registry's listed contact, not one the page itself names; it is kept as a fallback. Priority high: home address and email of school staff, with a working opt-out. Nothing was submitted; last_verified null.",
+   "instructions_md": "1. Go to Agile's opt-out form at https://personalinforequest.agile-ed.com/.\n2. Fill in every field: first and last name, home mailing address, city, state, ZIP code and home email. The form says all of them are needed to process the request.\n3. Tick both boxes: that you are an educator or work in education, and that you are the person opting out (or their authorized agent).\n4. Submit the form. This opts your record out of Agile's education database; the same page lets you look up what Agile holds by email address first if you want to check.\n5. To have the record deleted or corrected rather than just opted out, Agile's privacy page (https://agile-ed.com/privacy-choices/) says to use the same form; if it doesn't work, email personal_data_opt_out@agile-ed.com with your name and home address.\n6. If Agile turns down a request, you can appeal by phone at 866-783-0241 ext. 222.",
+   "link_status": "unknown"
   },
   {
    "id": "aidentified-com",
@@ -10432,19 +10464,20 @@
    "domain": "usadata.com",
    "category": "marketing_data_broker",
    "people_search": false,
-   "tier": "auto",
+   "tier": "assisted",
    "priority": "high",
-   "method": "email",
-   "opt_out_url": "https://www.usadata.com/ccpa",
-   "opt_out_email": "privacy@usadata.com",
-   "phone": null,
+   "method": "form",
+   "opt_out_url": "https://privacy.usadata.com/",
+   "opt_out_email": null,
+   "phone": "866-804-6629",
    "captcha": false,
    "id_required": false,
    "phone_required": false,
    "charges_fee": false,
-   "verification": "none",
+   "verification": null,
    "required_fields": [
     "full_name",
+    "address",
     "email"
    ],
    "readd_days": null,
@@ -10453,9 +10486,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch on usadata.com/privacy-policy confirms USADATA describes itself as a marketing and data services provider ('a leader of providing marketing and data services'). The site's /ccpa page (fetched) gives two submission channels for California rights requests: email privacy@usadata.com and postal mail to USADATA, Inc., Attn: CCPA/Privacy, 875 3rd AVE STE 402 FL 4, New York, NY 10022. No CAPTCHA is mentioned; the page states the business verifies identity before complying but does not describe a dedicated web form -- email is the plain self-serve channel, so tier is auto. Notably USADATA's own privacy policy directs consumers to also opt out directly with its underlying data providers Acxiom (isapps.acxiom.com/optout/optout.aspx) and Data Axle (data-axle.com/do-not-sell-my-data), since USADATA states it sources from 'a limited set of reputable third-party data sources' -- both are separately listed brokers in this dataset. Marketing-list aggregator rather than a public people-search tool, so people_search is false and priority is high rather than crucial. last_verified left null (page content reconstructed via WebFetch summarization, not manually rendered).",
-   "instructions_md": "1. Email privacy@usadata.com and state that you are a California resident submitting a CCPA request to opt out of the sale/sharing of your personal information and, if desired, to request deletion or access.\n2. Include your full name and any email address(es) you believe USADATA may have on file for you.\n3. Alternatively, mail your request to: USADATA, Inc., Attn: CCPA/Privacy, 875 3rd AVE, STE 402 FL 4, New York, NY 10022.\n4. Expect a receipt confirmation within about 10 business days and a substantive response within 45 days (extendable to 90).\n5. Because USADATA sources data from third-party providers including Acxiom and Data Axle, also submit separate opt-out requests directly to those companies for more complete coverage.",
-   "link_status": "live"
+   "notes": "WebFetch on usadata.com/privacy-policy confirms USADATA describes itself as a marketing and data services provider ('a leader of providing marketing and data services'). The site's /ccpa page (fetched) gives two submission channels for California rights requests: email privacy@usadata.com and postal mail to USADATA, Inc., Attn: CCPA/Privacy, 875 3rd AVE STE 402 FL 4, New York, NY 10022. No CAPTCHA is mentioned; the page states the business verifies identity before complying but does not describe a dedicated web form -- email is the plain self-serve channel, so tier is auto. Notably USADATA's own privacy policy directs consumers to also opt out directly with its underlying data providers Acxiom (isapps.acxiom.com/optout/optout.aspx) and Data Axle (data-axle.com/do-not-sell-my-data), since USADATA states it sources from 'a limited set of reputable third-party data sources' -- both are separately listed brokers in this dataset. Marketing-list aggregator rather than a public people-search tool, so people_search is false and priority is high rather than crucial. last_verified left null (page content reconstructed via WebFetch summarization, not manually rendered). Update 2026-12-22 (daily maintainer, page-monitor #462): the /ccpa notice was rewritten ('Last updated December 21, 2026'). Its 'Submitting Consumer Rights Requests' section now names two channels for opt-out, delete and know requests: the online privacy request form at privacy.usadata.com and an automated phone line, (866) 804-6629. It no longer lists privacy@usadata.com or a postal address; yourdata@usadata.com is given for privacy questions and Shine the Light requests. The notice now says USADATA is registered as a data broker in California and Texas, applies a request to data passing through its systems but does not pass it on to its data providers, and points to DROP. privacy.usadata.com was rendered headless (HTTP 200): a form with a request-type dropdown (opt out and delete / opt out / delete / know), then first name, last name, street address, state and ZIP (required), city, email (labelled required, used to find records) and optional phone, plus an authorized-agent checkbox. No CAPTCHA widget or script was seen, so method is form and tier assisted. Nothing was submitted; last_verified stays null.",
+   "instructions_md": "1. Go to USADATA's privacy request form at https://privacy.usadata.com/.\n2. Under \"What would you like to do\", choose \"Opt out and delete my information\".\n3. Enter your first and last name, street address, city, state and ZIP code, and your email address (USADATA uses it to find your records). Phone is optional.\n4. Submit the form. USADATA says opt-outs are applied when received and other requests are answered within 45 days, by email.\n5. Alternatively, call USADATA's automated privacy line at (866) 804-6629, which is open at any hour.\n6. USADATA doesn't pass your request on to the companies it gets data from, so also opt out directly with its national providers, such as Acxiom (its own entry here) and Data Axle (listed here under InfoUSA).",
+   "link_status": "unknown"
   },
   {
    "id": "v12data-com",
