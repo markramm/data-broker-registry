@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:0015ad9c37336d82912186f7602c8b54a8b1c71dfc0d0d25b4b6d7ed8b7fea3e",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "guided": 347,
+   "assisted": 161,
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 221,
+   "standard": 239
   }
  },
  "brokers": [
@@ -1219,7 +1219,7 @@
    "tier": "guided",
    "priority": "crucial",
    "method": "portal",
-   "opt_out_url": "https://platform.fullcontact.com/your-privacy-choices",
+   "opt_out_url": "https://app.fullcontact.com/your-privacy-choices",
    "opt_out_email": "privacy@fullcontact.com",
    "phone": null,
    "captcha": false,
@@ -1238,9 +1238,9 @@
    ],
    "last_verified": "2026-08-13",
    "source": "dbw+tcp-research+chrome-verified",
-   "notes": "FullContact is a well-documented identity-resolution/identity-verification data broker that matches contact records (email, phone, social profiles) to a unified identity graph, sold to businesses for enrichment and fraud prevention -- high personal-safety impact given the breadth of matched PII. WebFetch on fullcontact.com/privacy-center/ confirmed a live Privacy Portal at https://platform.fullcontact.com/your-privacy-choices with explicit 'Right to Delete' and 'Right to Opt-Out of Sales and Targeted Advertising' language, plus an interactive webform reachable through that portal and a privacy@fullcontact.com email as an alternate channel. The legacy CSV's dashboard.fullcontact.com/claim URL was checked and does NOT resolve (DNS failure) -- it appears stale/retired, so the current platform.fullcontact.com/your-privacy-choices URL was used instead. Chrome-driven check (2026-08-13): CONFIRMED. Page took ~8s to fully render (loading skeleton before content -- worth knowing if a future automated check gives up too early) but then showed exactly 5 options: Access My Data / Correct My Data / Do Not Sell or Share My Data / Limit Sharing Of My Sensitive Data / Delete My Data. Clicked into 'Do Not Sell or Share My Data': first step is a country selector (defaulted to United States), no CAPTCHA seen through that step. California requests additionally require signed written permission or power of attorney if submitted by an agent.",
-   "instructions_md": "1. Go to https://platform.fullcontact.com/your-privacy-choices, FullContact's Privacy Portal.\n2. Select the option for deleting your personal data (Right to Delete) or opting out of data sales/targeted advertising, depending on what you want.\n3. Complete the interactive webform with your name and email address so FullContact can locate and process your record.\n4. Be ready to verify your identity if asked -- FullContact's policy states it may need to confirm identity/clarify the request before completing it.\n5. If you'd rather not use the portal, email privacy@fullcontact.com directly with your full name, the email addresses associated with your online accounts, and a clear statement that you are requesting deletion of your personal data and opting out of any sale/sharing of it.\n6. If you are a California resident submitting the request through an authorized agent rather than yourself, be aware FullContact requires signed written permission or power-of-attorney documentation from you first.\n7. Watch for a confirmation email and follow up if you don't receive a response within the timeframe required by applicable law (typically 45 days under CCPA/CPRA).",
-   "link_status": "live"
+   "notes": "FullContact is a well-documented identity-resolution/identity-verification data broker that matches contact records (email, phone, social profiles) to a unified identity graph, sold to businesses for enrichment and fraud prevention -- high personal-safety impact given the breadth of matched PII. WebFetch on fullcontact.com/privacy-center/ confirmed a live Privacy Portal at https://platform.fullcontact.com/your-privacy-choices with explicit 'Right to Delete' and 'Right to Opt-Out of Sales and Targeted Advertising' language, plus an interactive webform reachable through that portal and a privacy@fullcontact.com email as an alternate channel. The legacy CSV's dashboard.fullcontact.com/claim URL was checked and does NOT resolve (DNS failure) -- it appears stale/retired, so the current platform.fullcontact.com/your-privacy-choices URL was used instead. Chrome-driven check (2026-08-13): CONFIRMED. Page took ~8s to fully render (loading skeleton before content -- worth knowing if a future automated check gives up too early) but then showed exactly 5 options: Access My Data / Correct My Data / Do Not Sell or Share My Data / Limit Sharing Of My Sensitive Data / Delete My Data. Clicked into 'Do Not Sell or Share My Data': first step is a country selector (defaulted to United States), no CAPTCHA seen through that step. California requests additionally require signed written permission or power of attorney if submitted by an agent. Update 2026-12-02 (maintainer, refs page-monitor #285): the old https://platform.fullcontact.com/your-privacy-choices URL now redirects to https://app.fullcontact.com/your-privacy-choices (confirmed with a plain HTTP fetch, final URL app.fullcontact.com, HTTP 200). The 2026-12-02 snapshot of that page shows the same 'Exercise My Privacy Rights' portal with the same five options (Access / Correct / Do Not Sell or Share / Limit Sharing Of My Sensitive Data / Delete My Data), so opt_out_url and step 1 now point at the new host. The portal itself is unchanged; nothing was submitted, and last_verified (the 2026-08-13 human check of the same portal) is left as it was.",
+   "instructions_md": "1. Go to https://app.fullcontact.com/your-privacy-choices, FullContact's Privacy Portal.\n2. Select the option for deleting your personal data (Right to Delete) or opting out of data sales/targeted advertising, depending on what you want.\n3. Complete the interactive webform with your name and email address so FullContact can locate and process your record.\n4. Be ready to verify your identity if asked -- FullContact's policy states it may need to confirm identity/clarify the request before completing it.\n5. If you'd rather not use the portal, email privacy@fullcontact.com directly with your full name, the email addresses associated with your online accounts, and a clear statement that you are requesting deletion of your personal data and opting out of any sale/sharing of it.\n6. If you are a California resident submitting the request through an authorized agent rather than yourself, be aware FullContact requires signed written permission or power-of-attorney documentation from you first.\n7. Watch for a confirmation email and follow up if you don't receive a response within the timeframe required by applicable law (typically 45 days under CCPA/CPRA).",
+   "link_status": "unknown"
   },
   {
    "id": "hireright-com",
@@ -7988,6 +7988,37 @@
    "link_status": "broken"
   },
   {
+   "id": "irys-us",
+   "name": "Irys, Inc.",
+   "domain": "irys.us",
+   "category": "location_data_broker",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://irys.us/do-not-sell-ccpa",
+   "opt_out_email": "privacy@irys.us",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-02 by the daily maintainer from California's data broker registry (row irys.us, Irys, Inc; rights_url https://irys.us/do-not-sell-ccpa). Rendered that page in a headless browser (HTTP 200, title 'Do Not Sell (CCPA) - irys'; the statement says 'Last Updated January 17, 2026'). Irys says it compiles location-centric data about 'the movement, activities, and places people visit', received from data partners such as mobile app publishers, so it is a device-location broker: people_search false, priority high. The page offers two routes: email privacy@irys.us to opt out of collection and sharing, request deletion or request access, or use the Irys privacy portal at https://dsr.trustsuperset.com/?orgId=0d0512a8-9337-4cb5-9369-acf2ef40a077. Rendered, that portal form asks for first/last name, email (required), request type (erasure, opt-out of sales, and others), country, state and a mobile advertising ID (required), and it shows a Cloudflare Turnstile 'verify you're human' check. The CCPA section says to email your iOS IDFA or Android advertising ID to privacy@irys.us and that Irys confirms removal of the device within one business day. Because the plain email route has no CAPTCHA, tier is auto; 'other' in required_fields is the advertising ID. Nothing was submitted or sent; last_verified is null.",
+   "instructions_md": "1. Find your phone's advertising ID. On Android it is under Settings > Google > Ads (or Settings > Privacy > Ads). iPhone doesn't show it in Settings; Irys's page suggests using a third-party app that displays it. Read that app's terms before installing it.\n2. Email privacy@irys.us. Say you are opting out of the collection, sale and sharing of your data and asking Irys to delete the location and device data it holds about you. If you live in California, say you are making the request under the CCPA.\n3. Paste your advertising ID into the email. Irys matches its records to devices, so the ID is what it needs.\n4. Irys says it confirms within one business day that your device has been removed. Keep that reply.\n5. If you prefer a form, the Irys privacy portal at https://dsr.trustsuperset.com/?orgId=0d0512a8-9337-4cb5-9369-acf2ef40a077 asks for your email, the request type and the advertising ID, and shows a \"verify you're human\" check.\n6. Afterwards, reset or delete your phone's advertising ID and limit app location access, so new data is harder to link to you.",
+   "link_status": "unknown"
+  },
+  {
    "id": "keymarketingadvantage-com",
    "name": "Key Marketing Advantage",
    "domain": "keymarketingadvantage.com",
@@ -9930,6 +9961,37 @@
    "notes": "Replaces a thin legacy stub (source data-brokers-watch, phone-only, opt_out_url null) migrated from data/legacy/data-brokers-watch-source.csv -- this entry supersedes it with a real, verified web opt-out flow. Fetched live 2026-07-29: socialcatfish.com/opt-out/ renders a form with a required state-of-residence dropdown plus first/last name and email as the only mandatory fields; middle initial, age range, extra emails/phones, up to 8 photos, other states lived in, and a direct profile link are all optional but said to speed up matching. A checkbox asks whether you're submitting on your own behalf or as an authorized agent. No CAPTCHA was present in the fetched content and no fee is mentioned. Social Catfish states it will ensure your info isn't for sale within 15 days. They note they may request identity verification if fraud is suspected, and list (844) 422-8347 as a support line. Reverse-image/identity-verification-oriented people-search site -- tier assisted since no CAPTCHA/ID gating was observed, though optional photo upload is a notable data-sharing consideration worth flagging to users. 2026-10-15 maintainer re-check (Refs page-monitor #29): fetched /opt-out/ (HTTP 200, lands on /opt-out/?id=request_optout). The opt-out form (request_optout_form) now contains a Cloudflare Turnstile widget (div.cf-turnstile with a sitekey), so captcha -> true and tier assisted -> guided. The human-verified routing (URL, fields) was not changed, so last_verified is untouched. Nothing was submitted.",
    "instructions_md": "1. Go to the [Social Catfish opt-out form](https://socialcatfish.com/opt-out/) and select your current state of residence from the dropdown.\n2. Fill in the required fields: first name, last name, and email address.\n3. Optionally add details that help them find and remove the right profile faster -- middle initial, age range, other emails/phones, direct link to your Social Catfish profile, or photos -- but you can skip these if you'd rather not share more than necessary.\n4. Confirm whether you're submitting for yourself or as an authorized agent, complete the CAPTCHA, then submit the form.\n5. Social Catfish states it will stop offering your info for sale within 15 days of the request; if you don't see results, call (844) 422-8347.\n6. Be aware the form may ask for identity verification if they suspect a fraudulent request -- that's a Social Catfish anti-abuse step, not something you need to preemptively provide.",
    "link_status": "live"
+  },
+  {
+   "id": "spycloud-com",
+   "name": "SpyCloud Inc.",
+   "domain": "spycloud.com",
+   "category": "identity_verification_services",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "portal",
+   "opt_out_url": "https://spycloud.com/legal/dsar/",
+   "opt_out_email": null,
+   "phone": "512-387-8158",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-02 by the daily maintainer from California's data broker registry (row spycloud.com, SpyCloud Inc.; rights_urls https://spycloud.com/legal/privacy-policy/ and https://spycloud.com/legal/dsar/). SpyCloud collects credentials and identity data recovered from breaches, malware logs and criminal forums and licenses it as threat intelligence; its policy says that licensing may count as a 'sale'. That is personal data about individuals with a real request channel, so priority is high, people_search false. The privacy policy (rendered headless, HTTP 200) says rights requests go only through its Osano-powered 'Privacy Inquiry' portal, that it does not process requests sent by email or phone (the California section separately lists (512) 387-8158 as an option), and that it may refuse deletion or opt-out for data collected from breached or illicit sources for cybersecurity purposes. The DSAR page embeds the portal (my.datasubject.com). Rendered from our US cloud location, the portal auto-detected 'United States' and offered only 'Other' (general inquiry) and 'Appeal a Denied Request'; it did not show a delete or opt-out option for that jurisdiction, and no CAPTCHA was visible. A person in California should check whether choosing California as the jurisdiction shows delete/opt-out request types. Because of that ambiguity and the stated exceptions, tier is guided. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://spycloud.com/legal/dsar/ (the \"Privacy Inquiry\" link in SpyCloud's footer). The request form loads inside the page.\n2. Check that the jurisdiction it detects is where you live, and change it if needed. The request types offered depend on it.\n3. Choose a deletion or opt-out request if one is offered. If only \"Other\" appears, use it and write that you are asking SpyCloud to delete your personal information and to stop selling or licensing it, citing the CCPA if you live in California.\n4. Give the email address(es) you want SpyCloud to search for. Breach data is usually keyed to email addresses and usernames.\n5. California residents can also call (512) 387-8158 to make the request.\n6. SpyCloud says it may decline to delete data it collected from breaches for cybersecurity or fraud-prevention purposes. If it denies your request, the portal offers an \"Appeal a Denied Request\" option.",
+   "link_status": "unknown"
   },
   {
    "id": "stirista-com",
@@ -14015,6 +14077,36 @@
    "notes": "First Orion provides branded-calling and call-verification/anti-spoofing infrastructure (INFORM, ENRICH, SENTRY, PROTECT+, AFFIRM) primarily sold B2B to businesses (16,000+ clients including Fortune 500 companies). It is not a general people-search identity broker, but it does process and monetize consumer phone-number/call-metadata data as part of its caller-ID and branded-calling products, and it maintains a dedicated CCPA 'Do Not Sell My Info' / 'Your Privacy Choices' presence, including a standalone privacy-request portal at privacy.firstorion.com (confirmed live via curl -- a JavaScript single-page app, title 'First Orion Privacy', consistent with a OneTrust-style CCPA request tool) plus a listed privacy contact email and phone number in the main privacy policy fetch. Because the portal is JS-rendered, its exact form fields/CAPTCHA could not be directly observed, so tier kept guided and method set to portal rather than form. people_search left false since this is call/phone metadata for businesses, not individual identity/address lookups; priority standard given the B2B orientation and the real-but-narrow personal-safety relevance of phone metadata.",
    "instructions_md": "1. Go to https://privacy.firstorion.com/, First Orion's dedicated privacy-request portal, and follow the prompts to submit a CCPA \"Do Not Sell My Info\" opt-out or a data-access/deletion request.\n2. If the portal is unclear or does not load, you can instead email privacy@firstorion.com directly with your request, including the phone number(s) you want covered.\n3. You can also call First Orion's privacy line at 1-877-640-4220 (or write to First Orion Corp., Legal Department, 520 Main Street, Suite 400, North Little Rock, AR 72114) to submit the same request.\n4. Note that First Orion primarily serves businesses (branded caller ID, spam/fraud call detection) rather than operating a public people-search product, so this opt-out chiefly affects how your phone number is processed/labeled in their caller-ID and call-verification systems.",
    "link_status": "live"
+  },
+  {
+   "id": "fourcornerhome-com",
+   "name": "Four Corner Media Corp",
+   "domain": "fourcornerhome.com",
+   "category": "lead_generation",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://fourcornerhome.com/data-privacy-form/",
+   "opt_out_email": "john@fourcornerhome.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-02 by the daily maintainer from California's data broker registry (row fourcornerhome.com, Four Corner Media Corp; rights_url https://fourcornerhome.com/data-privacy-form/ and the privacy policy). Both pages rendered in a headless browser (HTTP 200). The privacy policy says Four Corner collects name, address, email, phone and project details from home-service quote requests and shares them with home-service partners, lead marketplaces, partner networks and marketing companies, and that it may sell personal information subject to an opt-out. That makes it a home-improvement lead generator: priority standard. The data privacy form asks who you are submitting for (myself), which right (access, delete, do not sell; at least one required), name fields, email (required) and free-text request details. No CAPTCHA widget rendered on the page (WPForms ships reCAPTCHA/hCaptcha code in its scripts, but no challenge element was present), so captcha is false and tier is assisted. The policy says form requests are verified by a confirmation link sent to the email you enter and processed once you click it, so verification is email_confirm. It also names john@fourcornerhome.com for privacy contact and other-state requests. Opt-outs are prospective: they don't recall leads already sold to partners. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://fourcornerhome.com/data-privacy-form/.\n2. Choose that you are submitting the request for yourself.\n3. Tick \"Delete My Information\" and \"Do Not Sell My Information\" (add \"Access My Information\" if you also want a copy).\n4. Enter your name and an email address you can open, preferably the one you used on any home-service quote form. In the details box, mention the phone number or street address you may have given if you want them to search on that too.\n5. Submit, then click the confirmation link Four Corner emails you. The request isn't processed until you confirm.\n6. If the form doesn't work, email john@fourcornerhome.com with the same request.\n7. Four Corner says an opt-out stops future sales but doesn't recall leads already passed to contractors and lead buyers. Contact any company that has already reached out to you directly.",
+   "link_status": "unknown"
   },
   {
    "id": "grayhairsoftware-com",
