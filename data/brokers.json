@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:d813508d7d519b6c5439b8af91916fc719394e6fd0ca7e859e60a54f20bbf408",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 598,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 695,
+  "unverified_count": 562,
   "tiers": {
-   "guided": 346,
+   "guided": 348,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 221,
    "standard": 238
   }
  },
@@ -5042,6 +5042,36 @@
    "link_status": "live"
   },
   {
+   "id": "bdex-com",
+   "name": "BDEX, LLC",
+   "domain": "bdex.com",
+   "category": "identity_resolution_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://www.bdex.com/privacy-policy/data-sharing-opt-out/",
+   "opt_out_email": "privacy@bdex.com",
+   "phone": "917-410-6616",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Added 2026-12-10 by the daily maintainer from the California data broker registry (BDEX, LLC; registry email privacy@bdex.com, rights URL bdex.com/privacy-policy/). BDEX calls itself 'the US identity layer for brands, agencies and platforms' and sells an identity graph. Its privacy policy (loaded headless, HTTP 200) says that in the last 12 months it sold name, postal and billing address, phone, IP address, email, device advertising IDs (MAID/IDFA/AAID), online identifiers and social-media IDs. Consumer identity and device data, but not a people-search site, so priority is high. The policy's 'Exercising your rights' section lists privacy@bdex.com, (917) 410-6616 and a Miami postal address. Its 'Do Not Sell / Do Not Share' links go to a 'Data Sharing Opt Out Form' at /privacy-policy/data-sharing-opt-out/. Rendered headless (nothing submitted), that form asks for an email address (marked required) and two request checkboxes: 'Opt out of sharing my information on the BDEX platform' and 'Show me what information you have on file about me'. The form markup has a Cloudflare Turnstile response field, but no challenge widget was seen, so it is unclear whether people get a visible challenge. Captcha is set true and tier guided out of caution. What happens after you submit (for example a confirmation email) was not seen. last_verified is null.",
+   "instructions_md": "1. Go to BDEX's Data Sharing Opt Out Form at https://www.bdex.com/privacy-policy/data-sharing-opt-out/ (the \"Do Not Sell or Share My Personal Information\" link in the site footer leads here).\n2. Enter your email address.\n3. Tick \"Opt out of sharing my information on the BDEX platform\". You can also tick \"Show me what information you have on file about me\" if you want to see what BDEX holds.\n4. Complete the security check if one appears, then submit.\n5. BDEX matches on identifiers such as phone, postal address and device IDs as well as email. If you want the opt-out to cover those too, or to ask for deletion, also email privacy@bdex.com or call (917) 410-6616 and say which rights you are using.",
+   "link_status": "unknown"
+  },
+  {
    "id": "bdo-com",
    "name": "BDO USA, LLP (Global Corporate Intelligence / Investigative Due Diligence)",
    "domain": "bdo.com",
@@ -5178,8 +5208,8 @@
    "people_search": false,
    "tier": "assisted",
    "priority": "high",
-   "method": "form",
-   "opt_out_url": "https://thebridgecorp.com/opt-out/",
+   "method": "portal",
+   "opt_out_url": "https://privacy.thebridgecorp.com/",
    "opt_out_email": null,
    "phone": null,
    "captcha": false,
@@ -5187,9 +5217,7 @@
    "phone_required": false,
    "charges_fee": false,
    "required_fields": [
-    "full_name",
-    "email",
-    "other"
+    "email"
    ],
    "readd_days": null,
    "legal_basis": [
@@ -5198,9 +5226,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "BRIDGE (thebridgecorp.com) is a people-based marketing/audience-matching data broker; its own site footer states it is 'a registered data broker in California, Oregon, Texas, and Vermont' and describes a database of '250 million verified humans' matched across offline and digital identifiers -- a real, high-impact broker, though not a public-facing individual people-search/lookup tool. WebFetch on https://thebridgecorp.com/opt-out/ rendered a real 'Do Not Sell or Share My Personal Information' form: fields are state of residency (CA resident / non-CA resident dropdown), email address, advertising ID (appears optional), request type (Request Information / Delete My Record / Opt Out), an attestation checkbox, and full name -- no CAPTCHA and no physical address required. Company also states it honors Global Privacy Control signals. Classified assisted tier given the confirmed no-CAPTCHA/no-ID form; high priority given the scale of the identity-matching database, though not people_search since it isn't a consumer-facing lookup product. last_verified left null since this was model-summarized page content, not a rendering I visually confirmed myself.",
-   "instructions_md": "1. Go to BRIDGE's opt-out form at https://thebridgecorp.com/opt-out/.\n2. Select your state of residency (California resident or non-California resident).\n3. Enter your email address. If you know your mobile advertising ID (IDFA/AAID), you can optionally include it to help match your record.\n4. Choose \"Opt Out\" as the request type (you can also select \"Delete My Record\" for a fuller deletion request).\n5. Check the attestation box confirming the information you submitted is true and correct, and enter your full name.\n6. Submit the form. BRIDGE also states it honors Global Privacy Control (GPC) browser signals, which may suppress sale/sharing automatically if you have GPC enabled.",
-   "link_status": "live"
+   "notes": "BRIDGE (thebridgecorp.com) is a people-based marketing/audience-matching data broker; its own site footer states it is 'a registered data broker in California, Oregon, Texas, and Vermont' and describes a database of '250 million verified humans' matched across offline and digital identifiers -- a real, high-impact broker, though not a public-facing individual people-search/lookup tool. WebFetch on https://thebridgecorp.com/opt-out/ rendered a real 'Do Not Sell or Share My Personal Information' form: fields are state of residency (CA resident / non-CA resident dropdown), email address, advertising ID (appears optional), request type (Request Information / Delete My Record / Opt Out), an attestation checkbox, and full name -- no CAPTCHA and no physical address required. Company also states it honors Global Privacy Control signals. Classified assisted tier given the confirmed no-CAPTCHA/no-ID form; high priority given the scale of the identity-matching database, though not people_search since it isn't a consumer-facing lookup product. last_verified left null since this was model-summarized page content, not a rendering I visually confirmed myself. Updated 2026-12-10 by the daily maintainer after page-monitor #365: https://thebridgecorp.com/opt-out/ now redirects to BRIDGE's own DataGrail 'Privacy Request Center' at https://privacy.thebridgecorp.com/, so the form described above is gone. Rendered headless (nothing submitted): the center asks for country and state of residence (pre-filled to United States / Alabama), then offers four request types: Update Inaccuracies, Access and Transfer, Deletion, and Opt Out ('opt-out of the sale and/or sharing of your personal information'). The Opt Out form (privacy.thebridgecorp.com/form/opt_out) asks whether you are the person or an authorized agent and for your email. First and last name, address, zip, phone, up to three advertising IDs and comments are all marked optional. No CAPTCHA was visible on the form page; the 'Review Request' step and anything after it, such as an email confirmation, were not seen. Tier stays assisted. last_verified left null.",
+   "instructions_md": "1. Go to BRIDGE's Privacy Request Center at https://privacy.thebridgecorp.com/ (the old thebridgecorp.com/opt-out/ link now redirects here).\n2. Set your country and state of residence; the page fills in United States and a default state, so change the state to yours.\n3. Click \"Start Opt Out Request\".\n4. Choose \"Myself\" and enter your email address. Name, address, zip, phone and advertising IDs are optional, but adding your name and your phone's advertising ID (IDFA/AAID) can help BRIDGE match your record.\n5. Click \"Review Request\", check the details, and submit. Watch your inbox in case BRIDGE sends a confirmation link.\n6. For a fuller removal, go back to the Privacy Request Center and also submit a \"Deletion Request\". BRIDGE also says it honors Global Privacy Control (GPC) browser signals.",
+   "link_status": "unknown"
   },
   {
    "id": "brooksim-com",
@@ -6195,8 +6223,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Added 2026-11-14 by the daily maintainer from the California data broker registry (Datafy, LLC; registry email opt-out@datafy.com, rights URL datafy.com/opt-out). Datafy's homepage describes analytics and ad tech built on 'visitation, spending, and behavioral signals'. Its opt-out page ('Datafy - Personal Data Rights Request') says the Mobile Advertising ID (MAID / IDFA / AAID) is 'one of the identifiers that we use most often' and that 'we require this ID in your request, otherwise we will not be able to match your personal data' -- though the form field itself is marked optional. Rendered the form headless (nothing submitted): required first name, last name, primary email, myself/another individual, country, state, a request type (opt out of sale/use, know, limit, delete, correct) and a typed signature; optional MAID, secondary email and notes. A visible Cloudflare Turnstile widget (data-size normal) is on the page, so captcha true and tier guided. The page also mentions a request-status page keyed by request ID. Visitation/device-ID data -> high priority, not people-search. The registry email was not confirmed on Datafy's own page. last_verified left null.",
-   "instructions_md": "1. Find your phone's advertising ID first -- Datafy says it matches records by this ID. On Android: Settings > Privacy > Ads (or Settings > Google > Ads). On iPhone, Apple doesn't show the IDFA directly; Datafy's page says you need a third-party app to view it. If you can't get it, you can still submit, but Datafy may not find your data.\n2. Go to https://www.datafy.com/opt-out.\n3. Enter your first and last name, email, country and state, and choose \"Myself\".\n4. Paste your Mobile Device Advertising ID.\n5. Under the requested action, choose \"Opt-out of the sale and use of my personal data\" (submit a second request choosing the delete option if you also want deletion).\n6. Type your name as the signature, complete the CAPTCHA, and submit. Keep the request ID if one is shown so you can check its status later.\n7. If the form doesn't work, email opt-out@datafy.com (the address in Datafy's California registry filing) with the same details, including your advertising ID.",
+   "notes": "Added 2026-11-14 by the daily maintainer from the California data broker registry (Datafy, LLC; registry email opt-out@datafy.com, rights URL datafy.com/opt-out). Datafy's homepage describes analytics and ad tech built on 'visitation, spending, and behavioral signals'. Its opt-out page ('Datafy - Personal Data Rights Request') says the Mobile Advertising ID (MAID / IDFA / AAID) is 'one of the identifiers that we use most often'. Updated 2026-12-10 by the daily maintainer after page-monitor #361: the page used to say Datafy 'require[s] this ID in your request, otherwise we will not be able to match your personal data'; it now says 'Providing this ID in your request is optional but strongly recommended'. The form field was already marked optional. Rendered the form headless (nothing submitted): required first name, last name, primary email, myself/another individual, country, state, a request type (opt out of sale/use, know, limit, delete, correct) and a typed signature; optional MAID, secondary email and notes. A visible Cloudflare Turnstile widget (data-size normal) is on the page, so captcha true and tier guided. The page also mentions a request-status page keyed by request ID. Visitation/device-ID data -> high priority, not people-search. The registry email was not confirmed on Datafy's own page. last_verified left null.",
+   "instructions_md": "1. If you can, find your phone's advertising ID first. Datafy says the ID is optional but strongly recommended, because it matches most records by it. On Android: Settings > Privacy > Ads (or Settings > Google > Ads). On iPhone, Apple doesn't show the IDFA directly; Datafy's page says you need a third-party app to view it. Without it you can still submit, but Datafy may not find all your data.\n2. Go to https://www.datafy.com/opt-out.\n3. Enter your first and last name, email, country and state, and choose \"Myself\".\n4. Paste your Mobile Device Advertising ID if you have it (optional).\n5. Under the requested action, choose \"Opt-out of the sale and use of my personal data\" (submit a second request choosing the delete option if you also want deletion).\n6. Type your name as the signature, complete the CAPTCHA, and submit. Keep the request ID if one is shown so you can check its status later.\n7. If the form doesn't work, email opt-out@datafy.com (the address in Datafy's California registry filing) with the same details, including your advertising ID if you have it.",
    "link_status": "unknown"
   },
   {
@@ -9051,6 +9079,36 @@
    "notes": "Updated 2026-10-30 by the daily maintainer after page-monitor #151. The page monitor snapshot and a WebFetch of https://www.peopledatalabs.com/do-not-sell-or-share (HTTP 200) both show a redesigned 'Do Not Sell or Share My Personal Information' form, now limited to U.S. opt-outs of sale, sharing and targeted advertising. Required: full name, U.S. state or territory of residence (a list of state-law states, 'Other U.S. state or territory', or 'I do not live in the United States'), and email address. Optional: extra identifiers to help match your record. Three acknowledgement checkboxes say the request only covers records matched by the details you give, PDL keeps those details to honor the opt-out, and submitting does not confirm PDL holds data on you. The old 'Once you submit this form, we will no longer sell your personal information' line and the EU country list are gone. Access, deletion, correction and non-U.S. requests now go to PDL's 'Privacy Request Center' (a JS button; its target was not visible in the fetched HTML, though the site links https://privacy.peopledatalabs.com/ for its policies). No CAPTCHA markup was found in the raw HTML or the rendered text. opt_out_email privacy@peopledatalabs.com carried over from earlier research and not re-confirmed on this page. People Data Labs is a B2B identity-resolution / data-enrichment provider (people_search: false). Nothing was submitted; last_verified null.",
    "instructions_md": "1. Go to https://www.peopledatalabs.com/do-not-sell-or-share.\n2. Enter your full name, pick your U.S. state or territory of residence, and enter your email address.\n3. Optionally add more identifiers (for example other emails, phone numbers or a LinkedIn URL) so PDL can match more of its records about you. The opt-out only covers records it can match to what you enter.\n4. Tick the three acknowledgement boxes and click \"Submit opt-out request\".\n5. This form only opts you out of sale, sharing and targeted advertising, and is for U.S. residents. To have your data deleted, accessed or corrected, or if you live outside the U.S., use the \"Go to Privacy Request Center\" button on the same page, or email privacy@peopledatalabs.com.",
    "link_status": "live"
+  },
+  {
+   "id": "persistent-id",
+   "name": "Persistent.id (Command Precision Inc.)",
+   "domain": "persistent.id",
+   "category": "identity_resolution_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://persistent.id/opt-out",
+   "opt_out_email": "privacy@persistent.id",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Added 2026-12-10 by the daily maintainer from the California data broker registry (Command Precision Inc. d/b/a Persistent.id; registry email privacy@persistent.id, rights URL persistent.id/privacy-policy). Its products include a 'Persistent ID Graph', shopper audiences and intent signals, and the privacy policy (loaded headless, HTTP 200) says it collects data from public databases, marketing partners and other outside sources, including demographic data such as age, date of birth, gender and marital status. Consumer identity and audience data, not a people-search site, so priority is high. The policy says the easiest way to exercise your rights is https://persistent.id/opt-out, or email privacy@persistent.id. That page ('Your privacy choices') embeds a TrustSuperset request form (dsr.trustsuperset.com) and says a Global Privacy Control signal counts as an opt-out of sale/sharing. The page also has a separate 'talk to an expert' sales form; don't use that one. Rendered the embedded form headless (nothing submitted): required email address and request type (options include 'Right to Opt-out of Sales' and 'Right to Erasure'); optional first and last name, state/region, individual-or-agent and country. The form has a Cloudflare Turnstile response field, but no challenge widget was seen, so captcha is set true and tier guided out of caution. The policy says Persistent.id will verify your identity before acting on a request. How it does that was not seen. last_verified is null.",
+   "instructions_md": "1. Go to https://persistent.id/opt-out (\"Your privacy choices\"). Use the privacy request form on that page, not the \"talk to an expert\" sales form. If it doesn't load, use the page's \"Open the request form in a new tab\" link.\n2. Enter your email address; adding your first and last name and state helps them find you.\n3. For \"Request Type\", choose \"Right to Opt-out of Sales\". Choose \"Individual (the data subject)\" and your country.\n4. Complete the security check if one appears and click \"Submit Request\".\n5. To have your data deleted as well, submit a second request choosing \"Right to Erasure\".\n6. Persistent.id says it will verify your identity before acting, so watch your email for a follow-up. You can also send the same request to privacy@persistent.id.",
+   "link_status": "unknown"
   },
   {
    "id": "porchgroupmedia-com",
@@ -17926,14 +17984,14 @@
    "opt_out_url": "https://www.veeva.com/privacy/do-not-sell-share/",
    "opt_out_email": null,
    "phone": "1-877-807-3230",
-   "captcha": false,
+   "captcha": true,
    "id_required": false,
    "phone_required": false,
    "charges_fee": false,
-   "verification": "identity_confirmation",
+   "verification": null,
    "required_fields": [
-    "full_name",
-    "email"
+    "email",
+    "other"
    ],
    "readd_days": null,
    "legal_basis": [
@@ -17941,8 +17999,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch confirms Veeva Systems is fundamentally B2B enterprise software for the life-sciences/pharma industry (clinical trials, regulatory submissions, quality management, commercial CRM) -- matching the hint that it is likely not a consumer broker. However, its privacy notice discloses a secondary consumer-data business: 'healthcare marketing and analytic products' that source 'demographic and consumer information from third-party consumer data partners' to build ad-targeting audience segments, and it explicitly states 'Any U.S. resident may opt out of the sale or sharing of their personal information within our consumer-based advertising products.' The opt-out is via a dedicated page (veeva.com/privacy/do-not-sell-share/) that routes into a OneTrust privacy portal (privacyportal.onetrust.com) where the requester selects a relationship type ('Consumer' vs 'Healthcare Professional or Scientific Expert'), or by calling 1-877-807-3230. Exact form fields/CAPTCHA on the OneTrust portal itself were not directly observed (page summarized rather than fully rendered), and OneTrust portals commonly require email verification -- classified guided out of caution given the multi-step portal + relationship-type branching. Primarily B2B with only a secondary consumer-ad data flow -> priority standard. last_verified left null.",
-   "instructions_md": "1. Go to Veeva's \"Do Not Sell or Share My Personal Information\" page at [veeva.com/privacy/do-not-sell-share](https://www.veeva.com/privacy/do-not-sell-share/).\n2. Click through to the linked privacy-rights portal (hosted on OneTrust).\n3. When prompted to select your relationship to Veeva, choose \"Consumer\" (not \"Healthcare Professional or Scientific Expert\").\n4. Complete the portal's request form with your name and email address, and verify your identity/email if prompted.\n5. Submit the request and watch for a confirmation email; follow any verification link it contains.\n6. Alternatively, call Veeva toll-free at 1-877-807-3230 to request the same opt-out by phone.",
+   "notes": "WebFetch confirms Veeva Systems is fundamentally B2B enterprise software for the life-sciences/pharma industry (clinical trials, regulatory submissions, quality management, commercial CRM) -- matching the hint that it is likely not a consumer broker. However, its privacy notice discloses a secondary consumer-data business: 'healthcare marketing and analytic products' that source 'demographic and consumer information from third-party consumer data partners' to build ad-targeting audience segments, and it explicitly states 'Any U.S. resident may opt out of the sale or sharing of their personal information within our consumer-based advertising products.' The opt-out is via a dedicated page (veeva.com/privacy/do-not-sell-share/) that routes into a OneTrust privacy portal (privacyportal.onetrust.com) where the requester selects a relationship type ('Consumer' vs 'Healthcare Professional or Scientific Expert'), or by calling 1-877-807-3230. Exact form fields/CAPTCHA on the OneTrust portal itself were not directly observed (page summarized rather than fully rendered), and OneTrust portals commonly require email verification -- classified guided out of caution given the multi-step portal + relationship-type branching. Primarily B2B with only a secondary consumer-ad data flow -> priority standard. last_verified left null. Updated 2026-12-10 by the daily maintainer after page-monitor #368: the page (updated December 9, 2026) now has a separate opt-out link for consumers. It goes straight to a OneTrust form titled 'Opt-Out Requests for U.S. Residents' (privacyportal.onetrust.com/webform/3d676ed2-16b1-4c48-97f8-a911923a3adf/e1a39f8c-9e04-4f85-8e6a-0dcd84642b13). Consumers no longer pick a relationship type; only healthcare professionals are told to. Rendered headless (nothing submitted): the only required fields are State of Residence and Email. 'Provide Additional Information' shows optional first name, last name, zip code and date of birth, and the form says email alone may not be enough to find your records. A visible reCAPTCHA (size=normal) is on the form, so captcha is now true. Whether a confirmation email follows wasn't seen, so verification is null. The toll-free line 1 (877) 807-3230 is still offered. last_verified left null.",
+   "instructions_md": "1. Go to Veeva's \"Do Not Sell or Share My Personal Information\" page at [veeva.com/privacy/do-not-sell-share](https://www.veeva.com/privacy/do-not-sell-share/).\n2. Under the consumer section, click the link to opt out of the sale of your personal information. It opens Veeva's \"Opt-Out Requests for U.S. Residents\" form, hosted on OneTrust. (The separate healthcare-professional link is for doctors and scientific experts, not consumers.)\n3. Choose your state of residence and enter your email address.\n4. Veeva says email alone may not be enough to find you. Click \"Provide Additional Information\" to add your first and last name, zip code and date of birth if you're comfortable sharing them.\n5. Complete the reCAPTCHA and submit. Watch for a confirmation email and follow any link it contains.\n6. Alternatively, call Veeva toll-free at 1 (877) 807-3230 to request the same opt-out by phone.",
    "link_status": "live"
   },
   {
