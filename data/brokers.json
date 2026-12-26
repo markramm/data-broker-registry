@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:09f355fd646ed7e5e590b59f4bc8b267c5f2153ed21be1f6777d822362aadc98",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
-  "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "authored_count": 598,
+  "backlog_count": 98,
+  "total_known": 696,
+  "unverified_count": 562,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
+   "guided": 347,
+   "assisted": 161,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 239
   }
  },
  "brokers": [
@@ -3427,15 +3427,15 @@
    "tier": "guided",
    "priority": "crucial",
    "method": "form",
-   "opt_out_url": "https://www.smartbackgroundchecks.com/optout",
+   "opt_out_url": "https://www.smartbackgroundchecks.com/remove",
    "opt_out_email": null,
    "phone": null,
    "captcha": true,
    "id_required": false,
    "phone_required": false,
    "charges_fee": false,
+   "verification": "email_confirm",
    "required_fields": [
-    "listing_url",
     "email",
     "full_name",
     "address"
@@ -3446,9 +3446,9 @@
    ],
    "last_verified": null,
    "source": "badbool",
-   "notes": "Direct WebFetch of smartbackgroundchecks.com/optout returned HTTP 403 (bot-blocked) in this session. Cross-checked against multiple independent 2026 guides (OneRep, Optery, NewReputation, Incogni, mePrism, Clearnym, CrabClear) that consistently describe: enter email, agree to terms, solve CAPTCHA to start; then search by name+city+state to find your record; open it and click a removal button; then confirm via emailed link, with removal completing within about 72 hours. Several guides note SmartBackgroundChecks shares backend data with PeopleFinders, so opting out here may also clear a related PeopleFinders listing -- worth checking separately since that's a distinct site with its own opt-out. CAPTCHA-gated multi-step flow -> guided tier.",
-   "instructions_md": "1. Go to the [SmartBackgroundChecks opt-out page](https://www.smartbackgroundchecks.com/optout) (or click \"Do Not Sell My Info\" in the site footer).\n2. Enter an email address, agree to the terms, solve the CAPTCHA, and click through to begin the removal process.\n3. Search for your record using your first and last name plus city/state.\n4. Open the matching record and click the removal button on your profile page.\n5. Check your email for a confirmation message and click the validation link -- SmartBackgroundChecks says removal typically completes within about 72 hours.\n6. This site shares data with the related broker PeopleFinders; after your SmartBackgroundChecks listing clears, check PeopleFinders separately in case a linked listing remains.",
-   "link_status": "live"
+   "notes": "Direct WebFetch of smartbackgroundchecks.com/optout returned HTTP 403 (bot-blocked) in this session. Cross-checked against multiple independent 2026 guides (OneRep, Optery, NewReputation, Incogni, mePrism, Clearnym, CrabClear) that consistently describe: enter email, agree to terms, solve CAPTCHA to start; then search by name+city+state to find your record; open it and click a removal button; then confirm via emailed link, with removal completing within about 72 hours. Several guides note SmartBackgroundChecks shares backend data with PeopleFinders, so opting out here may also clear a related PeopleFinders listing -- worth checking separately since that's a distinct site with its own opt-out. CAPTCHA-gated multi-step flow -> guided tier. 2026-12-11 maintainer update (Fixes #372): the page monitor's 2026-12-11 snapshot and a live fetch the same day (HTTP 200; /optout now redirects to /remove) show a different flow from the one above. Step one is a short form: first and last name (middle optional), the subject's email, an 'I authorize...' consent checkbox and a Cloudflare Turnstile 'security check'. Authorized agents give their own name and email too. SmartBackgroundChecks then emails a link to the actual opt-out form. The link must be used within 24 hours. That form asks for details that should match the record you want removed. Its fields weren't visible without the emailed link, so 'address' in required_fields is inferred from that wording and the earlier name+city/state search. listing_url was dropped because the page no longer mentions a profile URL or a removal button. After submitting you get a confirmation page and email, and the page says to allow 3 days for removal. The page now opens with 'Depending on your state of residence and applicable law, you may have the right to opt-out', so whether requests from every state are honored is unclear (see #340 for the same question on related sites). Nothing was submitted; last_verified stays null.",
+   "instructions_md": "1. Go to the [SmartBackgroundChecks opt-out page](https://www.smartbackgroundchecks.com/remove) (the old /optout address redirects there).\n2. Choose \"The subject of the request\", then enter your first and last name and an email address you can check.\n3. Tick the authorization box, complete the security check, and submit.\n4. Open the link SmartBackgroundChecks emails you within 24 hours. If it expires, request a new one.\n5. On the opt-out form, enter your details exactly as they appear on the record you want removed. Missing or inaccurate details can make the removal fail.\n6. You'll see a confirmation page and get a confirmation email. Allow about 3 days, then search the site again to make sure the record is gone.\n7. SmartBackgroundChecks shares data with the related broker PeopleFinders. Once this listing clears, check PeopleFinders separately in case a linked listing remains.",
+   "link_status": "unknown"
   },
   {
    "id": "snoopstation-com",
@@ -4914,6 +4914,37 @@
    "notes": "WebFetch confirmed Arity (an Allstate subsidiary; telematics/mobility-data company collecting driving behavior and location data via mobile apps and connected cars, used for insurance risk-scoring and advertising) states 'We do not sell personal information for monetary value' while still offering an opt-out of targeted-advertising 'sharing' at arity.com/yourprivacychoices/ and a CA notice-at-collection page. The opt-out form itself matches records via hashed email address or phone number, or a mobile ad ID (MAID) via the DAA AppChoices app; language references 'verifying your name and email address' for some requests. No SSN/gov-ID/CAPTCHA/fee found in the fetched text. Because it's a webform without CAPTCHA or ID gating, classified assisted rather than guided. last_verified left null -- process reconstructed from fetched privacy-choices/notice-at-collection pages, not a live end-to-end run of the form.",
    "instructions_md": "1. Go to Arity's privacy choices page at https://arity.com/yourprivacychoices/.\n2. Follow the form's instructions to opt out of targeted-advertising data sharing, providing your email address and/or phone number so Arity can match your record (it uses hashed versions of these, not raw values, to find your profile).\n3. If you want to opt out at the mobile-device level (advertising ID used by apps that share data with Arity), use the Digital Advertising Alliance's AppChoices app instead, following Arity's linked instructions.\n4. Alternatively, email privacy@arity.com or call 1-800-654-1412 to request opt-out or deletion directly.\n5. If a request is denied, Arity provides a separate appeals webform -- check the privacy choices page for the current link.",
    "link_status": "live"
+  },
+  {
+   "id": "astoriacompany-com",
+   "name": "Astoria Company",
+   "domain": "astoriacompany.com",
+   "category": "lead_generation",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://astoriacompany.com/do-not-sell-share",
+   "opt_out_email": "privacy@astoriacompany.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-11 by the daily maintainer from California's data broker registry (Astoria Company; registry rights URL https://astoriacompany.com, contact bizdev@astoriacompany.com). Astoria runs a lead exchange and pay-per-call business. Its network of consumer sites (MortgageLeads.com, MedicareLeads.com, NewHealthInsurance.com, LegalCaseReview.com, ExpressCash.com and others, all listed on its forms) collects people's inquiries and sells them as leads. That makes it a consumer lead-generation broker with mortgage, insurance, legal and health-adjacent data: priority high, not people-search. I fetched the homepage and the privacy policy (HTTP 200), and rendered both privacy forms in a headless browser without submitting anything. 'Your Privacy Choices' (/do-not-sell-share) is an opt-out form. It requires the opt-out scope (sell, share or both), state of residence, country, an authorized-agent yes/no and a certification checkbox. Name, email, phone, mailing address and the Astoria sites you used are optional but help record matching, and the form has a scope choice that includes 'All information Astoria can reasonably match'. 'Privacy Request' (/privacy-request) handles delete, access, correct and the other rights. It requires a request type, first and last name, email (entered twice), state, country, your relationship to Astoria, a preferred response method and two consent checkboxes. Both forms show a visible Cloudflare Turnstile 'Verification' widget, so captcha is true and the tier is guided. Required fields are a mix that doesn't fit the enum, so required_fields is [other]. The privacy policy (section 31) names privacy@astoriacompany.com as the dedicated privacy email for opt-out, deletion and data broker requests, and says Astoria may verify identity before fulfilling some requests. The policy also mentions California's DROP platform. verification null because the confirmation step wasn't observed. last_verified null.",
+   "instructions_md": "1. Go to [Astoria Company's \"Your Privacy Choices\" page](https://astoriacompany.com/do-not-sell-share).\n2. Under \"Opt-out scope\", choose \"Both\" so Astoria stops selling and sharing your information.\n3. Enter your state and country, and answer \"No\" to \"Authorized agent?\" if you're submitting for yourself.\n4. Add the name, email, phone number and mailing address you may have used on mortgage, insurance, Medicare, legal or cash-loan quote sites, and tick any Astoria sites you remember using. These fields are optional, but Astoria can only suppress records it can match.\n5. Under \"Opt-out applies to\", choose \"All information Astoria can reasonably match\".\n6. Tick the certification box, complete the \"Verification\" check, and submit.\n7. To have your records deleted as well, use the [Privacy Request form](https://astoriacompany.com/privacy-request) and tick \"Delete\". It requires your name, email, state and preferred response method, and Astoria may ask you to verify your identity.\n8. If the forms don't work, email privacy@astoriacompany.com asking Astoria to stop selling or sharing your personal information and to delete it.",
+   "link_status": "unknown"
   },
   {
    "id": "atdata-com",
@@ -16561,6 +16592,37 @@
    "source": "dbw+tcp-research",
    "notes": "Fetched reonomy.com and reonomy.com/legal/privacy-policy/. Reonomy is a commercial real-estate data platform (property ownership records, LLC/holding-company structures, business decision-maker contacts) for CRE professionals, not a consumer people-search site. Its own privacy policy's CCPA disclosure table marks 'identifiers,' 'commercial information,' and 'professional data' as having been sold in the past 12 months, and directs consumers to a separate 'Location-Based Rights Notice' for the actual opt-out mechanism -- that notice page was not located at a stable URL during this session (searches for /legal/privacy-policy/ and /privacy-policy/ returned inconsistent results), so opt_out_url is a verify-placeholder and last_verified is null. The policy does give a working contact address (support@reonomy.com) for rights requests, which is what this entry uses as the actionable channel meanwhile. Standard priority: B2B commercial-property data, not personal address/identity resale to the public, despite the technical 'sale of identifiers' disclosure.",
    "instructions_md": "1. Email support@reonomy.com and request a CCPA data-subject rights action (access, deletion, or opt-out of sale) for your personal information.\n2. Include your full name and the email address(es)/contact details you believe Reonomy holds (e.g., as a property owner, LLC member, or business contact surfaced in their commercial real estate data).\n3. Reonomy's privacy policy references a separate \"Location-Based Rights Notice\" with more specific opt-out instructions for California and other state residents; look for a link to this notice from the privacy policy page at reonomy.com/legal/privacy-policy/ and follow its process if found, since it may supersede the email-only path above.\n4. Note that Reonomy's data is primarily about commercial properties and the business entities/decision-makers tied to them, not general consumer address/phone lookups -- expect a slower, human-processed response rather than a self-serve form.\n5. Follow up if you do not receive a response within a reasonable time, since no fixed response SLA was found in the fetched policy text.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "responseamerica-net",
+   "name": "Response America",
+   "domain": "responseamerica.net",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://app.termly.io/dsar/5a62679e-bd8e-46f9-8fb6-e483af449537",
+   "opt_out_email": "ncoa@responseamerica.net",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email",
+    "full_name"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-11 by the daily maintainer from California's data broker registry (Response America, Inc.; registry rights URL https://responseamerica.net/privacy_dec.html, contact ncoa@responseamerica.net). The homepage (fetched, HTTP 200) describes a business-facing data collection, integration and analytics company in Altoona, PA. It doesn't say what consumer data it sells, so priority is standard. The privacy notice (fetched, HTTP 200) lists names, phone numbers, emails, mailing addresses and date of birth among the data it processes. It says the easiest way to exercise privacy rights is responseamerica.net/ved.html, but that page returns HTTP 404. The notice also links to a Termly-hosted DSAR form, which I rendered in a headless browser without submitting. It asks for your name, email, whether you're the consumer or an authorized agent, the law you're requesting under, optional details, and three confirmation checkboxes. One of those says you'll have to validate the request by email, hence verification email_confirm. No CAPTCHA was visible, so tier is assisted. The form still carries Termly's placeholder site name ('My Great New Website / App'), which suggests it was set up hastily, so the steps also give the notice's email, ncoa@responseamerica.net (also listed in the CA registry), and its postal address. last_verified null.",
+   "instructions_md": "1. Open [Response America's privacy request form](https://app.termly.io/dsar/5a62679e-bd8e-46f9-8fb6-e483af449537). It's hosted by Termly and linked from Response America's privacy notice.\n2. Enter your name and an email address you can check, and choose that you're the person the request is about.\n3. Under \"Under the rights of which law are you making this request?\", pick the one for your state (for example the CCPA if you live in California).\n4. In the details box, ask Response America to delete your personal information and to stop selling or sharing it.\n5. Tick the three confirmation boxes and submit, then open the validation email Termly sends you and confirm the request.\n6. If the form doesn't work, email ncoa@responseamerica.net with the same request, or write to Response America Inc., 301 Union Ave, Unit 375, Altoona, PA 16602.",
    "link_status": "unknown"
   },
   {
