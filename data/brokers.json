@@ -1,21 +1,21 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:71076441293f7eb19864623997262b34e9d6e7044bbf5690af3f3742d745643d",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
-   "assisted": 160,
+   "guided": 347,
+   "assisted": 162,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
+   "high": 222,
    "standard": 238
   }
  },
@@ -4664,6 +4664,37 @@
    "link_status": "bot-blocked"
   },
   {
+   "id": "alpinedigitalgroup-com",
+   "name": "Alpine Digital Group, Inc.",
+   "domain": "alpinedigitalgroup.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://selectmypolicy.com/data-request",
+   "opt_out_email": "privacy@mg.alpinedigitalgroup.com",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "phone",
+    "email",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-26 by the daily maintainer from the California data broker registry row for Alpine Digital Group, Inc. (rights URL https://alpinedigitalgroup.com/privacy-rights). Rendered that page headless (HTTP 200, 'Last updated: December 19, 2026'). It covers deletion, correction, access, knowing what is sold or shared, opting out of sale or sharing, and limiting sensitive data. It sends people to a Privacy Request Form or the email privacy@mg.alpinedigitalgroup.com, and lists four consumer lead-generation sites it runs: SelectMyPolicy, SelectMyQuotes, SelectYourInsurance (insurance quotes) and Remodel Guru (home remodeling). Each has its own /data-request form. People who asked for a quote on these sites, or on a partner's site, end up in its consumer lead data, so priority is high. Rendered https://selectmypolicy.com/data-request headless (HTTP 200): it is titled 'Alpine Digital Group, Inc. or SelectMyPolicy / SelectMyQuotes / SelectYourInsurance -- Do Not Sell or Share My Personal Information Form'. It asks for phone number, email address and state (a drop-down), entered exactly as given when the quote was requested. It finds a record only when all three match, and then emails a secure link to view, delete or opt out. No CAPTCHA frame or widget was seen -> captcha false, assisted. phone_required is true because the form needs the phone number; state is recorded as 'other'. The remodel-guru.com form was listed but not opened. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://selectmypolicy.com/data-request. This one form covers Alpine Digital Group and its SelectMyPolicy, SelectMyQuotes and SelectYourInsurance sites.\n2. Enter the phone number, email address and state you gave when you asked for a quote. They must match what you entered then, or no record is found.\n3. Submit the form.\n4. If a record matches, Alpine Digital Group emails you a secure link. Open it and choose to delete your data and opt out of its sale or sharing.\n5. If you used Remodel Guru, also submit the form at https://remodel-guru.com/data-request.\n6. If you're not sure which details you used, or the form finds nothing, email privacy@mg.alpinedigitalgroup.com and ask for deletion and an opt-out of sale and sharing.",
+   "link_status": "unknown"
+  },
+  {
    "id": "altairdata-com",
    "name": "Altair Data Resources",
    "domain": "altairdata.com",
@@ -8084,6 +8115,39 @@
    "link_status": "unknown"
   },
   {
+   "id": "lsmapps-com",
+   "name": "L.S Mobile Apps Holdings LTD (LSM Apps)",
+   "domain": "lsmapps.com",
+   "category": "other",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://lsmapps.com/opt-out",
+   "opt_out_email": "dpo@lsmapps.com",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": true,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email",
+    "phone",
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-26 by the daily maintainer from the California data broker registry row for L.S Mobile Apps Holdings LTD (rights URL https://www.lsmapps.com/ccpa, which redirects to lsmapps.com/ccpa). Rendered the home page, CCPA notice, Privacy Center and opt-out page headless (all HTTP 200). LSM Apps makes contact apps (Easy Caller ID, Easy Backup, Easy Cleaner). Easy Caller ID 'identifies unknown callers'. The CCPA notice (last updated October 10, 2024) says it collects names, phone numbers, email addresses, employment history and approximate location, including about users' contacts, from users, third parties, data brokers and public sources. It also says it shares all of that with its affiliate Lusha Systems. Someone who never installed the app can still be named to callers from other people's address books, so priority is high. The Privacy Center says you can opt out of the caller ID feature on the opt-out page. That page (https://lsmapps.com/opt-out, a 'Data Subject Request' form) requires full name, email, phone number in international format, whether you use the app, territory (EU / US / Other) and which right to exercise (the options load after territory is picked). It also needs an accuracy confirmation and a reCAPTCHA 'Security check' -> captcha true, guided. It says it may contact you to verify identity before acting. Other routes: dpo@lsmapps.com (named on the opt-out page), a downloadable form (https://lsmapps.com/data-subject-request-form.pdf), and privacy@lsmapps.com (named in the CCPA notice). people_search is false: this is an app, not a search site. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://lsmapps.com/opt-out (LSM Apps' \"Data Subject Request\" form, the opt-out its Privacy Center names for the Easy Caller ID feature).\n2. Enter your full name, your email address and the phone number you want removed, in international format starting with the country code (for example +1 for the US).\n3. Answer whether you use one of its apps, choose \"US\" (or your territory), then pick the opt-out or deletion right from the list that appears.\n4. Optionally add a note asking that your number and name be removed from caller ID and not shared with its affiliate Lusha.\n5. Tick the accuracy confirmation, complete the reCAPTCHA security check, and click \"Submit request.\"\n6. If you can't use the form, fill in https://lsmapps.com/data-subject-request-form.pdf and email it to dpo@lsmapps.com instead. Expect a reply that may ask you to verify your identity.",
+   "link_status": "unknown"
+  },
+  {
    "id": "l2political-com",
    "name": "L2, Inc.",
    "domain": "l2political.com",
@@ -9930,6 +9994,36 @@
    "notes": "Replaces a thin legacy stub (source data-brokers-watch, phone-only, opt_out_url null) migrated from data/legacy/data-brokers-watch-source.csv -- this entry supersedes it with a real, verified web opt-out flow. Fetched live 2026-07-29: socialcatfish.com/opt-out/ renders a form with a required state-of-residence dropdown plus first/last name and email as the only mandatory fields; middle initial, age range, extra emails/phones, up to 8 photos, other states lived in, and a direct profile link are all optional but said to speed up matching. A checkbox asks whether you're submitting on your own behalf or as an authorized agent. No CAPTCHA was present in the fetched content and no fee is mentioned. Social Catfish states it will ensure your info isn't for sale within 15 days. They note they may request identity verification if fraud is suspected, and list (844) 422-8347 as a support line. Reverse-image/identity-verification-oriented people-search site -- tier assisted since no CAPTCHA/ID gating was observed, though optional photo upload is a notable data-sharing consideration worth flagging to users. 2026-10-15 maintainer re-check (Refs page-monitor #29): fetched /opt-out/ (HTTP 200, lands on /opt-out/?id=request_optout). The opt-out form (request_optout_form) now contains a Cloudflare Turnstile widget (div.cf-turnstile with a sitekey), so captcha -> true and tier assisted -> guided. The human-verified routing (URL, fields) was not changed, so last_verified is untouched. Nothing was submitted.",
    "instructions_md": "1. Go to the [Social Catfish opt-out form](https://socialcatfish.com/opt-out/) and select your current state of residence from the dropdown.\n2. Fill in the required fields: first name, last name, and email address.\n3. Optionally add details that help them find and remove the right profile faster -- middle initial, age range, other emails/phones, direct link to your Social Catfish profile, or photos -- but you can skip these if you'd rather not share more than necessary.\n4. Confirm whether you're submitting for yourself or as an authorized agent, complete the CAPTCHA, then submit the form.\n5. Social Catfish states it will stop offering your info for sale within 15 days of the request; if you don't see results, call (844) 422-8347.\n6. Be aware the form may ask for identity verification if they suspect a fraudulent request -- that's a Social Catfish anti-abuse step, not something you need to preemptively provide.",
    "link_status": "live"
+  },
+  {
+   "id": "sportsilab-com",
+   "name": "Sports Innovation Lab, inc.",
+   "domain": "sportsilab.com",
+   "category": "marketing_data_broker",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://privacy-opt-out.media.geniussports.com/",
+   "opt_out_email": "privacy@sportsilab.com",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-26 by the daily maintainer from the California data broker registry row for Sports Innovation Lab, inc. (rights URL https://www.sportsilab.com/privacy-choices). Plain curl got HTTP 429. The headless render got HTTP 200, but the embedded form didn't show: the page says 'If you are unable to view the form above, please click HERE' and links to https://privacy-opt-out.media.geniussports.com/ (Genius Sports media). Rendered that page headless (HTTP 200). Titled 'Privacy & Data Opt-Out', it says Sports Innovation Lab lets consumers nationwide access or delete their data, or opt out of its sale or sharing for advertising. The form needs a request type ('What would you like to do?'), first name, last name and email. It says only those are needed to delete your information, and that it may verify your identity. No CAPTCHA frame or widget was seen -> captcha false, assisted. The request-type list didn't show its options to the headless browser, so the exact wording of the choices isn't recorded. Sports Innovation Lab sells sports-fan audience data ('Fluid Fan Graph') for marketing, so this is consumer data and priority is high. privacy@sportsilab.com is the contact the form page names. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Go to https://privacy-opt-out.media.geniussports.com/ (Sports Innovation Lab's \"Privacy & Data Opt-Out\" form; its \"Your Privacy Choices\" page links here).\n2. Under \"What would you like to do?\", choose the delete option.\n3. Enter your first name, last name and email address, and click \"Submit Request.\"\n4. Submit the form a second time with the opt-out-of-sale-or-sharing option if it's listed separately.\n5. Watch your email in case Sports Innovation Lab asks you to verify your identity. If the form won't load, email privacy@sportsilab.com with the same request.",
+   "link_status": "unknown"
   },
   {
    "id": "stirista-com",
@@ -15613,7 +15707,7 @@
    "method": "form",
    "opt_out_url": "https://agedleadstore.com/privacy-policy/",
    "opt_out_email": "troy@nextwavemarketingstrategies.com",
-   "phone": "9492802548",
+   "phone": "8882389283",
    "captcha": false,
    "id_required": false,
    "phone_required": false,
@@ -15628,8 +15722,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Confirmed via WebFetch of nextwavemarketingstrategies.com: the company operates as a lead-generation / data broker selling 'aged' consumer lead lists (auto insurance, health insurance, and other verticals) under the brand AgedLeadStore, with 16 years in the space. Their privacy policy (hosted at agedleadstore.com/privacy-policy/, the company's consumer-facing brand site) describes 'Limit the Use of My Sensitive Personal Information' and 'Do Not Sell or Share My Personal Information' request forms plus a Texas Data Broker Notice, i.e. real CCPA-style rights infrastructure. Could not independently render the privacy-policy page itself in this session (only the corporate site) to confirm whether the forms are CAPTCHA-gated, so treated conservatively as assisted rather than auto despite having a direct opt-out email (troy@nextwavemarketingstrategies.com, matches legacy-CSV) as a fallback. people_search false -- this is lead/list data, not general identity lookups. last_verified left null.",
-   "instructions_md": "1. Go to https://agedleadstore.com/privacy-policy/ (the consumer-facing privacy policy for Next Wave Marketing Strategies / AgedLeadStore) and look for the \"Do Not Sell or Share My Personal Information\" and \"Limit the Use of My Sensitive Personal Information\" request forms.\n2. Submit the relevant form with your full name and a valid email address.\n3. If the form isn't available or you'd rather use email, send a CCPA opt-out/deletion request directly to troy@nextwavemarketingstrategies.com, including your full name and any known addresses.\n4. You can also call (949) 280-2548 to follow up if you don't receive confirmation.",
+   "notes": "Confirmed via WebFetch of nextwavemarketingstrategies.com: the company operates as a lead-generation / data broker selling 'aged' consumer lead lists (auto insurance, health insurance, and other verticals) under the brand AgedLeadStore, with 16 years in the space. Their privacy policy (hosted at agedleadstore.com/privacy-policy/, the company's consumer-facing brand site) describes 'Limit the Use of My Sensitive Personal Information' and 'Do Not Sell or Share My Personal Information' request forms plus a Texas Data Broker Notice, i.e. real CCPA-style rights infrastructure. Could not independently render the privacy-policy page itself in this session (only the corporate site) to confirm whether the forms are CAPTCHA-gated, so treated conservatively as assisted rather than auto despite having a direct opt-out email (troy@nextwavemarketingstrategies.com, matches legacy-CSV) as a fallback. people_search false -- this is lead/list data, not general identity lookups. last_verified left null. Update 2026-12-26 (daily maintainer, #486): the page monitor's 2026-12-25 snapshot of agedleadstore.com/privacy-policy/ shows the policy updated December 21, 2026, and every 'Calling us at' contact and the opt-out-of-sale paragraph now give 888-238-9283 instead of 949-280-2548, so the phone number was changed. The policy's main privacy email is privacy_requests@nextwavemarketingstrategies.com. troy@ still appears once on the page, so opt_out_email was left as is. Nothing was submitted.",
+   "instructions_md": "1. Go to https://agedleadstore.com/privacy-policy/ (the consumer-facing privacy policy for Next Wave Marketing Strategies / AgedLeadStore) and look for the \"Do Not Sell or Share My Personal Information\" and \"Limit the Use of My Sensitive Personal Information\" request forms.\n2. Submit the relevant form with your full name and a valid email address.\n3. If the form isn't available or you'd rather use email, send a CCPA opt-out/deletion request directly to troy@nextwavemarketingstrategies.com, including your full name and any known addresses.\n4. You can also call (888) 238-9283 to follow up if you don't receive confirmation.",
    "link_status": "live"
   },
   {
