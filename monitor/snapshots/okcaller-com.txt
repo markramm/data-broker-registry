@@ -21,12 +21,11 @@ Caller-name information is not available for every number, and a missing result 
 Available caller-name records, historical directory information and user reports provide context for the number you enter. A returned name does not authenticate the caller, because caller ID can be spoofed. The Terms of Service contain the site’s patent and permitted-use statements.
 Opt-Out
 1. How do I remove my phone number from your website?
-Detailed Opt-Out Procedure
-To manage your own listing, start with a number you control and use the available verification process:
-Via Carrier: Ask your telecommunications provider about its caller-name settings. A carrier change does not guarantee removal from every directory or an update to previously saved records.
-Via SMS System: Open your number's listing, choose SMS or phone-call verification, request a PIN, and enter the received PIN on the website to complete the available listing-update or opt-out steps. Only request a PIN for a number you control.
-If the verification process fails, email info@okcaller.com with the number’s listing address and a description of the error. Support requests do not replace verification that you control the number.
-Keep verification PINs and account passwords private. When requesting help, include the listing address and the problem you encountered, but do not email a PIN or password.
+Open the opt-out form and enter your number. You can also choose “Unlist this number” on its listing.
+Check the number carefully. Tick the box to certify that you own it and want it unlisted.
+Complete the CAPTCHA and submit the form.
+You can unlist a number without an account, text message or call. You can no longer enter a replacement name. To change your outgoing caller ID, contact your phone carrier.
+If the form asks you to try later, wait for the hourly limit to clear. For help with an IP address limit or another error, email info@okcaller.com with the listing address and the error message. Never send a password.
 Payment & Fees
 1. How much does OkCaller cost to use?
 OkCaller is a free service. We work hard to maintain free Web Caller Name ID, and the service is sponsored by Google AdSense.
@@ -35,4 +34,4 @@ OkCaller provides available Web Caller Name ID for United States and Canadian nu
 Contact Us
 1. I have a question not answered in the FAQ. How do I contact someone at OkCaller?
 Our email address is support@OkCaller.com
-Include the page address and a clear description of your question so support can review it. Opt-outs are handled by our automated verification system.
+Include the page address and a clear description of your question so support can review it. To unlist your own number, use the opt-out form.
