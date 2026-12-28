@@ -1,12 +1,10 @@
-Privacy Request | Cuebiq Group, LLC
+Privacy Request | Opt Out, Access or Delete | Cuebiq
 Press enter to begin your search
 Search
 Close Search
 Privacy Request
 Exercise Your Privacy Choice
 You have the right to request that Cuebiq opt you out of data collection involving your personal information, provide you with access to your personal information, or delete your personal information from our records. To make any of these requests, please use the request form located here.
-Or
-You have the right to opt out of Cuebiq’s data collection, as well as request access to or deletion of your personal information.
 I wish to:(Required)
 opt-out/do not sell or share my personal information
 get access to or a copy of my personal information
@@ -27,14 +25,6 @@ Yes
 If yes, you must provide us with a copy of the signed designation form giving you as the authorized agent the right to submit the request on the California resident's behalf. You must also verify your own identity directly with us. The form can be found here.
 Accepted file types: pdf, doc, docx, jpg, Max. file size: 128 MB.
 Submit My Request
-Unlock Location Intelligence
-Email(Required)
-First Name(Required)
-Last Name(Required)
-Title(Required)
-Phone(Required)
-Company Name(Required)
-Request Live Demo
 Privacy
 Privacy Center
 Privacy Policy (Updated on 10/22/26)
@@ -61,18 +51,18 @@ Close Menu
 Existing clients: Log in and access your dashboard here.
 Solutions
 Footfall Measurement
-Target Audiences
+ARCHIVED 2026: Target Audiences
 Data Platform
 Resources
-Privacy Center
-Blog
-Case Studies
-Press
+ARCHIVED 2026: Privacy Center
+ARCHIVED 2026: Blog
+ARCHIVED 2026: Case Studies
+ARCHIVED 2026: Press
 Footfall Benchmarking
-Optimal Ad Exposure
+ARCHIVED 2026: Optimal Ad Exposure
 Social Impact
 Program
-Publications
+ARCHIVED 2026: Publications
 Data Platform
-Social Impact Resources
+ARCHIVED 2026: Social Impact Resources
 Book Demo
