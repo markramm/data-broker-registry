@@ -10,7 +10,7 @@ Delete my personal information*
 “Opt Out” and Do Not Sell my personal information*
 Remove my personal information from your cross-contextual behavioral advertising activities**
 Correct my personal information (we will delete your information if you request this)
-* Note that when we receive a request to “opt out”, “delete”, or “do not sell” a consumer’s personal information, we interpret these requests all as “do not sell requests”. This information allows us to prevent that information from being added to our database at a later time. If this is NOT what you intended for us to do, please notify us by emailing us at privacy.officer@datalinedata.com. Your “opt out” request will be effective within 15 days of the receipt of your request.
+* Note that when we receive a request to “opt out”, “delete”, or “do not sell” a consumer’s personal information, we interpret these requests all as “do not sell requests” as well as a request to delete, limit use of sensitive information (were we to ever have such information, which we currently do not) or limit use or sale for large learning models or automated decision-making leading to significant legal effects (were we to ever engage in such activities, which we do not). This information allows us to prevent that information from being added to our database at a later time. If this is NOT what you intended for us to do, please notify us by emailing us at privacy.officer@datalinedata.com. Your “opt out” request will be effective within 15 days of the receipt of your request.
 ** If you request removal from this type of advertising, we also recommend that you view the "opt out" industry-wide pages of the NAI and DAA, which may have more comprehensive "opt out" options.
 Full Legal Name(Required)
 Email(Required)
