@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:203bb05c2e444fbd8acb3926b5bcdc14304bde68838d4d29870e5b25788b0105",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
    "guided": 346,
    "assisted": 160,
-   "auto": 90
+   "auto": 93
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 221,
+   "standard": 239
   }
  },
  "brokers": [
@@ -1584,8 +1584,8 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "WebFetch on ididata.com/idis-privacy-statement/ confirmed IDI (Interactive Data) compiles identity-intelligence products (idiCORE, coreIDENTITY, idiVERIFIED) pulling from 'credit bureaus, government and public record repositories... data aggregators, brokers, compilers, marketing companies, third-party resellers' and sells access to investigators, law enforcement, financial services, and real estate -- a genuine people-search/identity-lookup broker on individuals, so people_search true and priority crucial. Confirmed separate dedicated pages for do-not-sell (https://www.ididata.com/do-not-sell-my-personal-information/), deletion, correction, and personal-information-request, plus a dedicated privacy email (statebasedprivacy@ididata.com) and phone (888-376-6659) covering CA, VA, CO, CT, UT, OR, TX, MT, IA, DE, NE, NH, NJ, TN, MN, MD, IN, KY, and RI residents. Could not confirm exact form fields/CAPTCHA on the do-not-sell page itself via fetch (only the privacy-statement page rendered), so listed plausible required fields based on the industry-standard identity-verification pattern for opt-out requests and left tier assisted rather than guided since no ID/CAPTCHA was reported; note this is a lower-confidence field guess and should be double-checked against the live form. 2026-10-14 maintainer: fetched https://www.ididata.com/do-not-sell-my-personal-information/ (HTTP 200); the form carries a visible reCAPTCHA v2 widget (div.g-recaptcha with a site key, no invisible size), confirming the page monitor's flag. captcha set true and tier moved assisted -> guided per CONTRIBUTING (CAPTCHA-gated). The email and phone routes in the steps are unaffected. last_verified unchanged.",
-   "instructions_md": "1. Go to the [IDI do-not-sell page](https://www.ididata.com/do-not-sell-my-personal-information/) and follow the opt-out request form.\n2. Provide your full name, email address, and mailing address as prompted so IDI can locate your record.\n3. Submit the request; alternatively, email statebasedprivacy@ididata.com directly and state you are requesting IDI stop selling/sharing your personal information under applicable state privacy law (CCPA/CPRA or your state's equivalent).\n4. You can also call 888-376-6659 to make the same request by phone.\n5. If you also want your existing record corrected or deleted, use IDI's separate correction request (https://www.ididata.com/correction-request/) or deletion request (https://www.ididata.com/deletion-request/) pages.\n6. Watch for a confirmation email and follow any verification link IDI sends before the request is finalized.",
+   "notes": "WebFetch on ididata.com/idis-privacy-statement/ confirmed IDI (Interactive Data) compiles identity-intelligence products (idiCORE, coreIDENTITY, idiVERIFIED) pulling from 'credit bureaus, government and public record repositories... data aggregators, brokers, compilers, marketing companies, third-party resellers' and sells access to investigators, law enforcement, financial services, and real estate -- a genuine people-search/identity-lookup broker on individuals, so people_search true and priority crucial. Confirmed separate dedicated pages for do-not-sell (https://www.ididata.com/do-not-sell-my-personal-information/), deletion, correction, and personal-information-request, plus a dedicated privacy email (statebasedprivacy@ididata.com) and phone (888-376-6659) covering CA, VA, CO, CT, UT, OR, TX, MT, IA, DE, NE, NH, NJ, TN, MN, MD, IN, KY, and RI residents. Could not confirm exact form fields/CAPTCHA on the do-not-sell page itself via fetch (only the privacy-statement page rendered), so listed plausible required fields based on the industry-standard identity-verification pattern for opt-out requests and left tier assisted rather than guided since no ID/CAPTCHA was reported; note this is a lower-confidence field guess and should be double-checked against the live form. 2026-10-14 maintainer: fetched https://www.ididata.com/do-not-sell-my-personal-information/ (HTTP 200); the form carries a visible reCAPTCHA v2 widget (div.g-recaptcha with a site key, no invisible size), confirming the page monitor's flag. captcha set true and tier moved assisted -> guided per CONTRIBUTING (CAPTCHA-gated). The email and phone routes in the steps are unaffected. last_verified unchanged. 2026-12-15 maintainer, after page-monitor #407: the page monitor's 2026-12-15 snapshot and a direct fetch of https://www.ididata.com/do-not-sell-my-personal-information/ (HTTP 200) both show the form's eligibility list now adds Louisiana and Oklahoma: it reads 'FOR CALIFORNIA, VIRGINIA, COLORADO, CONNECTICUT, UTAH, OREGON, TEXAS, MONTANA, IOWA, DELAWARE, NEBRASKA, NEW HAMPSHIRE, NEW JERSEY, TENNESSEE, MINNESOTA, MARYLAND, INDIANA, KENTUCKY, RHODE ISLAND, LOUISIANA AND OKLAHOMA RESIDENTS ONLY', and it still rejects addresses outside those states. The reCAPTCHA (div.g-recaptcha) is still there. Step 1 now names the eligible states. Nothing was submitted; last_verified unchanged (null).",
+   "instructions_md": "1. Go to the [IDI do-not-sell page](https://www.ididata.com/do-not-sell-my-personal-information/) and follow the opt-out request form. IDI only accepts this form from residents of California, Virginia, Colorado, Connecticut, Utah, Oregon, Texas, Montana, Iowa, Delaware, Nebraska, New Hampshire, New Jersey, Tennessee, Minnesota, Maryland, Indiana, Kentucky, Rhode Island, Louisiana and Oklahoma (as of December 2026), and rejects requests with an address in any other state.\n2. Provide your full name, email address, and mailing address as prompted so IDI can locate your record.\n3. Submit the request; alternatively, email statebasedprivacy@ididata.com directly and state you are requesting IDI stop selling/sharing your personal information under applicable state privacy law (CCPA/CPRA or your state's equivalent).\n4. You can also call 888-376-6659 to make the same request by phone.\n5. If you also want your existing record corrected or deleted, use IDI's separate correction request (https://www.ididata.com/correction-request/) or deletion request (https://www.ididata.com/deletion-request/) pages.\n6. Watch for a confirmation email and follow any verification link IDI sends before the request is finalized.",
    "link_status": "live"
   },
   {
@@ -4978,6 +4978,39 @@
    "link_status": "unknown"
   },
   {
+   "id": "aviato-co",
+   "name": "Aviato",
+   "domain": "aviato.co",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://www.aviato.co/legal/privacy#do-not-sell-or-share",
+   "opt_out_email": "privacy@aviato.co",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "Aviato matches the details you give against its records and may ask you to confirm you control an email address on the record.",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-15 by the daily maintainer from California's data broker registry (Bachmanity, Inc., DBA Aviato; rights URL https://www.aviato.co/legal/privacy). A plain fetch of that page returned HTTP 200 ('Last updated: November 11, 2026'). Part 1 of the policy covers people in Aviato's professional database whether or not they ever used the service. It lists names, business and personal email addresses, phone numbers, employment and education history, estimated gender and year of birth, public profile photos and inferences such as estimated compensation, and says Aviato sells every category to business customers, some of whom build ad audiences from it. Because it holds personal emails and phone numbers, priority is high. The 'Do Not Sell or Share My Personal Information' section says no account is needed: email privacy@aviato.co with your full name and one detail to find your record (an email address, your public professional profile link, or your employer), and Aviato replies to confirm. The same address handles access, deletion and correction requests, and EU/UK objections remove the record. California residents can also use DROP. Aviato says it cannot match Global Privacy Control signals to its database. No form, so tier auto. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Email privacy@aviato.co with the subject \"Do not sell or share my personal information, and delete it\".\n2. Ask Aviato to stop selling and sharing your personal information and to delete your record. Give your full name and at least one detail that identifies your record: an email address (work or personal), the link to your public professional profile, or your employer. Listing every email address and phone number you use helps it find all of them.\n3. Aviato may ask you to confirm that you control an email address on the record. Reply to that email if it comes.\n4. Aviato says it replies to confirm once the opt-out is done. Keep a copy of your request.\n5. California residents can instead include Aviato in one deletion request through the state's DROP platform (https://privacy.ca.gov/drop/). Browser Global Privacy Control signals don't reach Aviato's database.",
+   "link_status": "unknown"
+  },
+  {
    "id": "batchleads-io",
    "name": "BatchLeads (Equimine Inc., d/b/a PropStream)",
    "domain": "batchleads.io",
@@ -7295,6 +7328,39 @@
    "source": "ca-registry+tcp-research",
    "notes": "Authored 2026-10-31 by the daily maintainer from California's data broker registry (Fog Data Science LLC; rights URL https://www.fogdatascience.com/opt-out). Fog sells commercially available device location data; its 'Your Privacy Choices' page (curl and WebFetch, HTTP 200; rendered in headless Chromium) says its Data Services are 'organized by Mobile Advertising ID (MAID), not by consumer name, home address', and that names, addresses, phone numbers or dates of birth will not let it find a MAID-indexed record. The page has two Squarespace forms: 'Opt-Out My Device', whose only field is the device identifier, and a 'California Privacy Request' form requiring first and last name, email, a California-residency yes/no, a message, the MAID and the right requested (know / access / delete / opt-out / limit). Both forms load reCAPTCHA Enterprise in invisible mode (size=invisible), so captcha: false; a challenge could still appear on submit, which was not tested. The page says the MAID is used to 'prevent associated data from being included in applicable future data updates' and does not say data already held is deleted, so the steps add the delete request. Contacts on the page: privacy@fogdatascience.com and +1 (888) 834-3202. It also points California residents to the CPPA's DROP platform. Priority high: precise location data tied to a device. Nothing was submitted; last_verified null.",
    "instructions_md": "1. Find your phone's mobile advertising ID (MAID). On Android it is under Settings > Google > Ads; iPhone settings don't display it, so use the \"suggested links\" on Fog's form for how to find it. Fog's records are indexed only by this ID, so your name or address won't find them.\n2. Go to https://www.fogdatascience.com/opt-out and open \"Opt-Out My Device\".\n3. Paste your advertising ID into the Identifier field and submit. Repeat for each phone or tablet you use.\n4. To also have data already held deleted, California residents can use \"Submit a California Privacy Request\" on the same page: enter your name, email, confirm residency, paste the advertising ID, choose \"Right to Delete\" (and \"Right to Opt-out\"), and add a short message.\n5. If the forms don't work, email privacy@fogdatascience.com or call +1 (888) 834-3202 with your advertising ID and the request.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "forager-ai",
+   "name": "Forager.ai",
+   "domain": "forager.ai",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "high",
+   "method": "email",
+   "opt_out_url": "https://www.forager.ai/privacy",
+   "opt_out_email": "privacy@forager.ai",
+   "phone": "866-467-8688",
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-15 by the daily maintainer from California's data broker registry (Forager.ai, LLC; rights URLs https://app.forager.ai/privacy and https://www.forager.ai/privacy). A plain fetch of https://www.forager.ai/privacy returned HTTP 200. Forager sells contact and profile data through an API and data feeds; its site advertises mobile numbers, personal emails, reverse email lookup and people search for sales and recruiting platforms, so priority is high even though it calls the data 'Business Contact Data'. The policy's Business Contact Data section says removing your record counts as an opt-out of sale, needs no identity verification, and asks only for what it needs to find you (name, business email or business phone). It lists four routes: the Consumer Rights Contact Form (https://www.forager.ai/consumer-rights-form, not fetched), email to privacy@forager.ai, calling 1-866-I-OPT-OUT (866-467-8688) with service code 2135, or an opt-out form that sends a one-time code to your email or phone (optional; the policy says the other routes need no code). The policy also lists a privacy phone line, (888) 874-9521 option 6, which takes messages and replies by email. Email needs no form or login, so tier auto. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Email privacy@forager.ai with the subject \"Opt out of sale and delete my record\".\n2. Ask Forager to remove your record from its contact database and stop selling it. Give your full name and every email address (work and personal) and phone number (including mobile) it might hold, so it can find all of them. Forager says removal needs no identity verification.\n3. Alternatively, call 1-866-I-OPT-OUT (866-467-8688) and enter service code 2135, or use the Consumer Rights Contact Form linked from https://www.forager.ai/privacy.\n4. Keep a copy of your request. If you hear nothing back, you can leave a message on Forager's privacy line, (888) 874-9521, option 6.",
    "link_status": "unknown"
   },
   {
@@ -14073,8 +14139,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Written 2026-11-26 by the daily maintainer from California's data broker registry (GrowthCode, LLC). The registry's rights URL https://growthcode.io/do-not-sell-or-share-my-personal-information now returns a 404 page. The site footer's 'Do Not Sell or Share My Personal Information' link goes to https://www.growthcode.io/do-not-sell, which a plain fetch returned with HTTP 200. That page says GrowthCode is a registered data broker in California, Texas and Vermont, and sells or shares identity-resolution data collected through publisher and partner networks. It lists four opt-out methods. (1) A request form; it is rendered by JavaScript and not in the static HTML, so its fields were not seen. (2) Email delete@growthcode.io with the subject 'Do Not Sell or Share My Personal Information' and enough identifiers to find your data, such as your email address. The page says requests sent to privacy@growthcode.io will NOT be handled as opt-outs. (3) Global Privacy Control, honored for California and Texas residents. (4) California's DROP platform (cppa.ca.gov), which the page says GrowthCode checks weekly. Requests are confirmed within 15 business days. The plain email route needs no login or form, so tier is auto. The registry lists a staff member's personal address as its contact; it was not used because the page names delete@growthcode.io. Adtech identity graph with no people-search product, so priority is standard. Nothing was sent; last_verified is null.",
-   "instructions_md": "1. Email delete@growthcode.io with the subject line \"Do Not Sell or Share My Personal Information\". Don't use privacy@growthcode.io. GrowthCode says that inbox doesn't handle opt-outs.\n2. In the email, ask GrowthCode to stop selling and sharing your personal information and to delete it. Include the email address(es) and any other identifiers you think its records may have.\n3. GrowthCode says it confirms requests within 15 business days. You can also use the request form on https://www.growthcode.io/do-not-sell instead of emailing.\n4. Turn on Global Privacy Control in your browser. GrowthCode treats it as an opt-out for California and Texas residents.\n5. California residents can instead file one deletion request through the state's DROP platform at cppa.ca.gov, which GrowthCode says it checks every week.",
+   "notes": "Written 2026-11-26 by the daily maintainer from California's data broker registry (GrowthCode, LLC). The registry's rights URL https://growthcode.io/do-not-sell-or-share-my-personal-information now returns a 404 page. The site footer's 'Do Not Sell or Share My Personal Information' link goes to https://www.growthcode.io/do-not-sell, which a plain fetch returned with HTTP 200. That page says GrowthCode is a registered data broker in California, Texas and Vermont, and sells or shares identity-resolution data collected through publisher and partner networks. It lists four opt-out methods. (1) A request form; it is rendered by JavaScript and not in the static HTML, so its fields were not seen. (2) Email delete@growthcode.io with the subject 'Do Not Sell or Share My Personal Information' and enough identifiers to find your data, such as your email address. The page says requests sent to privacy@growthcode.io will NOT be handled as opt-outs. (3) Global Privacy Control, honored for California and Texas residents. (4) California's DROP platform (cppa.ca.gov), which the page says GrowthCode checks weekly. Requests are confirmed within 15 business days. The plain email route needs no login or form, so tier is auto. The registry lists a staff member's personal address as its contact; it was not used because the page names delete@growthcode.io. Adtech identity graph with no people-search product, so priority is standard. Nothing was sent; last_verified is null. 2026-12-15 maintainer, after page-monitor #413: the monitor's 2026-12-15 snapshot and a direct fetch of https://www.growthcode.io/do-not-sell (HTTP 200, 'Last Updated December 14, 2026') show two changes. GrowthCode now honors Global Privacy Control for residents of California, Colorado, Connecticut, Delaware, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon and Texas (it used to say California and Texas only). The page now asks for all opt-out, deletion, access, correction and portability requests to go to delete@growthcode.io and says privacy@growthcode.io is for other inquiries. It also says that after an opt-out GrowthCode keeps only a suppression record and deletes other data about you within 13 months of last receiving it. Step 4 updated; the email route is unchanged.",
+   "instructions_md": "1. Email delete@growthcode.io with the subject line \"Do Not Sell or Share My Personal Information\". Don't use privacy@growthcode.io. GrowthCode says that inbox is for other inquiries, not opt-out or deletion requests.\n2. In the email, ask GrowthCode to stop selling and sharing your personal information and to delete it. Include the email address(es) and any other identifiers you think its records may have.\n3. GrowthCode says it confirms requests within 15 business days. You can also use the request form on https://www.growthcode.io/do-not-sell instead of emailing.\n4. Turn on Global Privacy Control in your browser. GrowthCode treats it as an opt-out for residents of California, Colorado, Connecticut, Delaware, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon and Texas.\n5. California residents can instead file one deletion request through the state's DROP platform at cppa.ca.gov, which GrowthCode says it checks every week.",
    "link_status": "unknown"
   },
   {
@@ -17172,6 +17238,38 @@
    "link_status": "live"
   },
   {
+   "id": "steppingblocks-com",
+   "name": "Steppingblocks",
+   "domain": "steppingblocks.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.steppingblocks.com/privacy-ccpa",
+   "opt_out_email": "privacy@steppingblocks.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "Steppingblocks says it may require you to verify your identity before acting on a request.",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-15 by the daily maintainer from California's data broker registry (Steppingblocks, Inc.; rights URL https://www.steppingblocks.com/privacy-ccpa). A plain fetch of that page returned HTTP 200 ('Privacy Statement - California and Other Applicable State Laws', last updated 11/10/2026). Steppingblocks sells education and career-outcome data to universities and other business customers. The page says it discloses profile data in its database (name, email address, education, professional qualifications, work history) to business customers, and may sell identifiers, age or gender, employment and education information and inferences, including for cross-context behavioral advertising. It lists rights to know, correct, delete and opt out of sale, sharing, targeted advertising and profiling, and says to use its personal information request form (https://www.steppingblocks.com/personal-information-inquiry, not fetched) or email privacy@steppingblocks.com. It honors Global Privacy Control where the law requires and answers within 45 days (plus one possible 45-day extension), and may verify identity first. A B2B data product with no people-search lookup, so priority standard. The email route needs no form or login, so tier auto. Nothing was sent; last_verified is null.",
+   "instructions_md": "1. Email privacy@steppingblocks.com with the subject \"Privacy request: delete and opt out of sale and sharing\".\n2. Ask Steppingblocks to delete the profile it holds about you and to stop selling, sharing or using your personal information for targeted advertising or profiling. Give your full name, the email addresses you have used, and the schools and employers on your record so it can find you.\n3. You can instead use the personal information request form linked from https://www.steppingblocks.com/privacy-ccpa.\n4. Steppingblocks may ask you to verify your identity. It says it answers within 45 days, or up to 90 with notice.\n5. If it turns down your request, you can appeal by emailing privacy@steppingblocks.com.",
+   "link_status": "unknown"
+  },
+  {
    "id": "sterlingcheck-com",
    "name": "Sterling",
    "domain": "sterlingcheck.com",
@@ -17707,7 +17805,7 @@
    "tier": "assisted",
    "priority": "standard",
    "method": "form",
-   "opt_out_url": "https://www.upcell.io/data-claim",
+   "opt_out_url": "https://www.upcell.io/legal/data-claim",
    "opt_out_email": null,
    "phone": null,
    "captcha": false,
@@ -17725,8 +17823,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Listed in the California data broker registry (upcell, LLC), whose rights URL is upcell.io/data-claim. On 2026-11-24 I fetched that page with curl and rendered it in a headless browser without typing anything or submitting. The page, 'Data Rights & Removal Request', says that after you submit the form 'your record will be permanently suppressed and will no longer be available through our platform', that opt-out and deletion requests are handled the same way, and that upcell responds within 30 days. The form has required First Name, Last Name and Business Email fields, an optional Phone Number field, and a required 'Request Type' select with 'Opt-Out / Delete My Information', 'Data Access' and 'Other Privacy Request'. No CAPTCHA widget or captcha script loaded, so tier assisted. The page says nothing about a confirmation email, so verification is left null rather than guessed. upcell is a B2B sales-prospecting and contact-enrichment platform (its site compares itself with ZoomInfo, Apollo, Lusha and RocketReach), so priority standard. Not walked through by a human: last_verified null.",
-   "instructions_md": "1. Open upcell's removal form at https://www.upcell.io/data-claim.\n2. Enter your first name, last name and the business email address upcell might hold for you. Phone number is optional.\n3. Under \"Request Type\", choose \"Opt-Out / Delete My Information\".\n4. Click \"Submit\". upcell says your record will be permanently suppressed and that it responds within 30 days.\n5. Repeat for each work email address you have used.",
+   "notes": "Listed in the California data broker registry (upcell, LLC), whose rights URL is upcell.io/data-claim. On 2026-11-24 I fetched that page with curl and rendered it in a headless browser without typing anything or submitting. The page, 'Data Rights & Removal Request', says that after you submit the form 'your record will be permanently suppressed and will no longer be available through our platform', that opt-out and deletion requests are handled the same way, and that upcell responds within 30 days. The form has required First Name, Last Name and Business Email fields, an optional Phone Number field, and a required 'Request Type' select with 'Opt-Out / Delete My Information', 'Data Access' and 'Other Privacy Request'. No CAPTCHA widget or captcha script loaded, so tier assisted. The page says nothing about a confirmation email, so verification is left null rather than guessed. upcell is a B2B sales-prospecting and contact-enrichment platform (its site compares itself with ZoomInfo, Apollo, Lusha and RocketReach), so priority standard. Not walked through by a human: last_verified null. 2026-12-15 maintainer, after page-monitor #414: https://www.upcell.io/data-claim now redirects to https://www.upcell.io/legal/data-claim (curl -L, HTTP 200), the same 'Data Rights & Removal Request' page on upcell's own domain, so opt_out_url now points there. The form is unchanged apart from wording: First Name, Last Name, Business Email and Request Type are still required, Phone Number is optional, and the button now reads 'Submit request'. Still no CAPTCHA widget or script. Nothing was submitted.",
+   "instructions_md": "1. Open upcell's removal form at https://www.upcell.io/legal/data-claim.\n2. Enter your first name, last name and the business email address upcell might hold for you. Phone number is optional.\n3. Under \"Request Type\", choose \"Opt-Out / Delete My Information\".\n4. Click \"Submit request\". upcell says your record will be permanently suppressed and that it responds within 30 days.\n5. Repeat for each work email address you have used.",
    "link_status": "unknown"
   },
   {
