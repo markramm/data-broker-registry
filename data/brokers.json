@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.21",
+  "content_hash": "sha256:c07148dab79981596331484e7d3969f575654ed400cb877bff47c27d45dbaaf2",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 599,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 696,
+  "unverified_count": 563,
   "tiers": {
-   "guided": 346,
+   "guided": 349,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 240
   }
  },
  "brokers": [
@@ -2027,16 +2027,15 @@
    "tier": "guided",
    "priority": "crucial",
    "method": "form",
-   "opt_out_url": "https://okcaller.com/faq.php",
+   "opt_out_url": "https://www.okcaller.com/optout.php",
    "opt_out_email": "info@okcaller.com",
    "phone": null,
-   "captcha": false,
+   "captcha": true,
    "id_required": false,
-   "phone_required": true,
+   "phone_required": false,
    "charges_fee": false,
-   "verification": "sms_confirm",
+   "verification": "none",
    "required_fields": [
-    "listing_url",
     "phone"
    ],
    "readd_days": null,
@@ -2045,9 +2044,9 @@
    ],
    "last_verified": null,
    "source": "dbw+tcp-research",
-   "notes": "Confirmed via WebFetch on okcaller.com homepage and okcaller.com/faq.php: OkCaller is a caller-ID/reverse-phone-lookup site publishing name-to-number listings ('Reliable, verifiable contact information', 300M+ Caller Name IDs given away) -- genuine people-search-adjacent broker, so priority crucial. The FAQ describes an SMS-based opt-out you trigger from the phone number being removed, plus CNAM blocking via your carrier as an alternative, and an escalation path (certified mail to their PO or emailing support@okcaller.com with subject 'OPTOUT FAILURE AFTER COMPLIANCE WITH TOS') if the SMS method fails. The exact SMS short code/keyword was not shown in the fetched content, so the process below is described at the level of detail confirmed; phone-verification-gated so tier guided, phone_required true. last_verified left null since no live render of the removal flow itself was captured. 2026-11-23 maintainer update (Fixes #259): the page monitor snapshot of okcaller.com/faq.php taken 2026-11-22 (now served from www.okcaller.com) shows a rewritten opt-out FAQ. You now open your number's listing, choose SMS or phone-call verification, request a PIN, and enter the PIN on the website to finish the opt-out. The certified-mail address and the 'OPTOUT FAILURE AFTER COMPLIANCE WITH TOS' email subject are gone. If verification fails, the FAQ now says to email info@okcaller.com with the listing address and a description of the error, and not to email the PIN. support@okcaller.com is still listed for general questions. Carrier CNAM settings are still mentioned, with a caveat that they may not remove every directory listing. opt_out_email moved to info@okcaller.com; verification stays sms_confirm (a PIN by text or call). A live re-fetch on 2026-11-23 got HTTP 429, so this rests on the monitor snapshot. The listing-page flow was not walked through; last_verified stays null.",
-   "instructions_md": "1. Look up your own phone number on okcaller.com and open that number's listing page. Note its exact URL.\n2. On the listing page, start the opt-out and choose SMS or phone-call verification. Only do this for a number you control.\n3. OkCaller sends a PIN to that number. Enter the PIN on the website to finish removing or updating the listing. Keep the PIN private.\n4. If verification fails, email info@okcaller.com with the listing's URL and a description of the error. Don't include the PIN or any password.\n5. You can also ask your phone carrier about its caller-name (CNAM) settings. OkCaller notes this may not remove every directory listing or records already saved.\n6. Re-check your listing from time to time, since caller-ID data can be re-aggregated from carrier and public sources.",
-   "link_status": "live"
+   "notes": "Confirmed via WebFetch on okcaller.com homepage and okcaller.com/faq.php: OkCaller is a caller-ID/reverse-phone-lookup site publishing name-to-number listings ('Reliable, verifiable contact information', 300M+ Caller Name IDs given away) -- genuine people-search-adjacent broker, so priority crucial. The FAQ describes an SMS-based opt-out you trigger from the phone number being removed, plus CNAM blocking via your carrier as an alternative, and an escalation path (certified mail to their PO or emailing support@okcaller.com with subject 'OPTOUT FAILURE AFTER COMPLIANCE WITH TOS') if the SMS method fails. The exact SMS short code/keyword was not shown in the fetched content, so the process below is described at the level of detail confirmed; phone-verification-gated so tier guided, phone_required true. last_verified left null since no live render of the removal flow itself was captured. 2026-11-23 maintainer update (Fixes #259): the page monitor snapshot of okcaller.com/faq.php taken 2026-11-22 (now served from www.okcaller.com) shows a rewritten opt-out FAQ. You now open your number's listing, choose SMS or phone-call verification, request a PIN, and enter the PIN on the website to finish the opt-out. The certified-mail address and the 'OPTOUT FAILURE AFTER COMPLIANCE WITH TOS' email subject are gone. If verification fails, the FAQ now says to email info@okcaller.com with the listing address and a description of the error, and not to email the PIN. support@okcaller.com is still listed for general questions. Carrier CNAM settings are still mentioned, with a caveat that they may not remove every directory listing. opt_out_email moved to info@okcaller.com; verification stays sms_confirm (a PIN by text or call). A live re-fetch on 2026-11-23 got HTTP 429, so this rests on the monitor snapshot. The listing-page flow was not walked through; last_verified stays null. 2026-12-28 maintainer update (Fixes #493): the page monitor snapshot of www.okcaller.com/faq.php taken 2026-12-27 shows the SMS/phone-call PIN flow is gone; the FAQ now points to an opt-out form and says no account, text message or call is needed. A plain HTTP fetch of https://www.okcaller.com/optout.php on 2026-12-28 returned the 'Unlist my number' form: a phone number field, a six-digit image/audio CAPTCHA code (each code lasts 10 minutes, one attempt), and a required checkbox certifying you own the number. It says a successful removal shows 'Number unlisted' and the listing then shows 'Restricted'; removals are limited to 20 per IP address. You can no longer set a replacement name. opt_out_url moved to optout.php, captcha true, verification none, phone_required false (no call needed), required_fields just phone. info@okcaller.com stays the help address. The form was read only, not submitted; last_verified stays null.",
+   "instructions_md": "1. Open https://www.okcaller.com/optout.php (or choose \"Unlist this number\" on your number's listing page).\n2. Enter your 10-digit US or Canadian number, including the area code. Check every digit. Only do this for a number you own.\n3. Type the six-digit code shown in the image (there is an audio option). Choose \"Get a different code\" if it is hard to read; each code lasts 10 minutes and works once.\n4. Tick the box certifying that you own the number and want it unlisted, then select \"Unlist my number\". No account, text message or phone call is needed.\n5. Look for \"Number unlisted\", then search for your number again: the listing should show \"Restricted\" instead of your name and details.\n6. If the form errors or you hit the removal limit, email info@okcaller.com with the listing's URL and the error message. Never send a password.\n7. To change the caller-ID name people see when you call, contact your phone carrier; OkCaller's form only unlists numbers.",
+   "link_status": "unknown"
   },
   {
    "id": "onlinesearches-com",
@@ -5168,6 +5167,36 @@
    "source": "dbw+tcp-research",
    "notes": "WebFetch on liftengine.com's privacy policy confirmed: consumer data broker operating multiple named consumer databases (LiftBase, American Pre-Movers, American New Movers, American WeddingBase) that sell targeted consumer/household audience data to brands for marketing. This is consumer (not B2B) data at the household/individual level -- movers, newlyweds -- which is more sensitive than typical B2B contact brokering, so bumped to high priority (not crucial, since it's marketing-segment audience data rather than a people-search identity/address lookup tool). LiftEngine's own policy defers CCPA handling to its parent/affiliate LiftBase, pointing to https://www.liftbasedata.com/privacy-policy/ and a 'Do Not Sell My Personal Information' link at https://www.liftbasedata.com/request-to-know/, plus an email contact dataprivacy@liftbasedata.com. Legacy CSV's emailprivacy@liftbasedata.com was not corroborated by the fetched text, which surfaced dataprivacy@liftbasedata.com instead; used the corroborated address. No CAPTCHA/ID mentioned. last_verified left null since the request-to-know form itself wasn't independently rendered. 2026-10-15 maintainer re-check (Refs page-monitor #25): liftbasedata.com/request-to-know/ now redirects to /your-privacy-choices/ (HTTP 200), which hosts the consumer request form; opt_out_url updated. The form says it is protected by Cloudflare Turnstile and reCAPTCHA (a cf-turnstile widget plus invisible reCAPTCHA v3), so captcha -> true and tier assisted -> guided. Required fields: yes/no choices for delete / opt-out / correct / tell-me, first and last name, email (entered twice), date of birth (month/day/year), US residential address, and an 'I am the individual identified above' checkbox. A mail-in form to LiftEngine, Attn: LiftBase Data Privacy, P.O. Box 1110, Pearl River, NY 10965 is offered as the alternative. Nothing was submitted.",
    "instructions_md": "1. Go to https://www.liftbasedata.com/your-privacy-choices/ (LiftEngine's privacy request page, hosted on its LiftBase data site; the old /request-to-know/ link redirects here). The form needs JavaScript and an up-to-date browser.\n2. Answer \"No\" to \"Are you acting as an agency on behalf of a consumer?\".\n3. Choose \"Yes\" for the actions you want: Delete My Data and/or Opt-Out (Stop Selling or Sharing my Personal Information).\n4. Enter your first and last name, your email address (twice), your date of birth, and your US residential address. LiftBase organizes its records by residential address, so use the address you want removed.\n5. Tick the box confirming you are the person identified, complete the CAPTCHA if one is shown, and submit.\n6. If the form doesn't work for you, print LiftBase's mail-in form from the same page and mail it to LiftEngine, Attn: LiftBase Data Privacy, P.O. Box 1110, Pearl River, NY 10965, or email dataprivacy@liftbasedata.com.\n7. Watch for a confirmation once your request is processed. The request covers all of Blue Hill Marketing Solutions' brands, including LiftEngine and LaunchPad.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "bookyourdata-com",
+   "name": "Bookyourdata (A Direct Marketing Inc.)",
+   "domain": "bookyourdata.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://optout.bookyourdata.com/",
+   "opt_out_email": "data@bookyourdata.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "email_confirm",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-28 by the daily maintainer from the California data broker registry row for A Direct Marketing Inc. (d/b/a Bookyourdata, rights URL https://www.bookyourdata.com, email data@bookyourdata.com). Rendered https://www.bookyourdata.com headless (HTTP 200): it sells email marketing lists ('500M+ profiles, 250M+ contacts'), and also offers data appending that adds missing work emails and mobile numbers to a customer's file, plus direct-dial and mobile-number lookups for named people. Because it sells personal mobile numbers as well as business emails, priority high rather than standard. The homepage footer links https://optout.bookyourdata.com/. Rendered that page headless (HTTP 200, 'Do Not Sell or Share My Personal Information'): required Email address, optional Full name and State/region, and checkboxes for 'Do not sell or share my personal information' (suppression list) and 'Delete my personal information' (pick one or both). The page loads a Cloudflare Turnstile widget -> captcha true, guided. It says a sale/share opt-out is honored without email confirmation within 15 business days, and a deletion request is confirmed by an emailed link (verification email_confirm). It names the operator as A Direct Marketing Inc., CA registry #538157, and gives data@bookyourdata.com for questions. Nothing was submitted or sent. last_verified left null.",
+   "instructions_md": "1. Go to https://optout.bookyourdata.com/.\n2. Enter the email address you want removed. Adding your full name and state is optional but helps them match your record. If they might hold more than one of your addresses (work and personal), submit a request for each.\n3. Tick both \"Do not sell or share my personal information\" and \"Delete my personal information.\"\n4. Complete the Cloudflare check and select \"Submit my request.\"\n5. The sale/share opt-out needs no confirmation. For the deletion, open the email Bookyourdata sends and click the confirmation link.\n6. If the form won't load, email data@bookyourdata.com asking them to stop selling or sharing and to delete your information, and include the email address(es) to remove.",
    "link_status": "unknown"
   },
   {
@@ -14523,6 +14552,37 @@
    "link_status": "live"
   },
   {
+   "id": "intentsify-io",
+   "name": "Intentsify",
+   "domain": "intentsify.io",
+   "category": "b2b_marketing_data_broker",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://app.intentsify.io/opt-out",
+   "opt_out_email": "privacy@intentsify.io",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-28 by the daily maintainer from the California data broker registry row for Intentsify, LLC (rights URLs https://intentsify.io/privacy-policy/consumer-data-privacy-policy/ and https://app.intentsify.io/opt-out, email privacy@intentsify.io). Rendered the consumer data privacy policy headless (HTTP 200, last updated June 16, 2025): Intentsify is a B2B intent-data and lead-generation company that collects name, job title, postal address, email and phone from lead-generation forms, third-party enrichment services and partners, plus IP/cookie data through a client-placed pixel. B2B-focused, so priority standard. The policy points to the opt-out form and privacy@intentsify.io. Rendered https://app.intentsify.io/opt-out headless (HTTP 200, 'Have full control of your privacy'): required Email, First Name, Last Name, Residence - Country and Request (Do not sell or share / Do not process for targeted advertising / Delete / Correct / Know), an optional authorized-agent email, and a Cloudflare Turnstile widget -> captcha true, guided. The page says the email is used to communicate about the request and offers a printable mail-in form; it doesn't say whether the email is confirmed, so verification is left null. Pixel data can also be blocked by disabling cookies in your browser, per the policy. Nothing was submitted or sent. last_verified left null.",
+   "instructions_md": "1. Go to https://app.intentsify.io/opt-out.\n2. Enter your email address (use your work email if that's where you'd get their marketing), first name and last name, and pick your country of residence. Leave the authorized-third-party email blank if you're filing for yourself.\n3. Under \"Request,\" choose \"Request to delete/erase my personal information.\" Submit the form again with \"Do not sell or share my personal information\" if you also want the sale opt-out recorded.\n4. Complete the Cloudflare check and submit.\n5. Watch for an email from Intentsify about your request and reply if they ask you to confirm.\n6. If the form won't load, email privacy@intentsify.io with your name, email and the request, or use the printable mail-in form linked on the opt-out page.",
+   "link_status": "unknown"
+  },
+  {
    "id": "jdmlistservices-com",
    "name": "JDM List Services, LLC",
    "domain": "jdmlistservices.com",
@@ -16294,6 +16354,37 @@
    "notes": "Confirmed via two WebFetch passes: propertyshark.com homepage and resources.yardi.com/legal/propertyshark/propertyshark-privacy-policy/ (both rendered successfully). PropertyShark is a property/real-estate data platform (owned by Yardi) aimed at real estate professionals, investors, appraisers, and homebuyers -- primarily NYC-area but broader coverage -- offering sales history, tax records, liens, zoning, and beneficial-owner-behind-LLC data, not a general people-search engine. The privacy policy (hosted on Yardi's site, since PropertyShark is a Yardi brand) provides a CCPA opt-out-of-sale right exercised via a general Yardi privacy web form, phone line (1-800-866-1124), or postal mail (Attn: Privacy Manager, 430 S. Fairview, Santa Barbara, CA 93117); no dedicated PropertyShark-specific 'Do Not Sell' portal was found -- requests route through Yardi's shared privacy-feedback form. opt_out_email uses the support@propertyshark.com address supplied in the CSV research head-start (not independently re-confirmed as a privacy-specific inbox, but consistent with PropertyShark's general support contact and the policy's 'contact us via any listed method' framing). people_search false / priority standard: property-data product for professionals, not a consumer identity-lookup site, though owner names/addresses are exposed which has some personal-safety relevance for property owners specifically. last_verified null.",
    "instructions_md": "1. Go to the Yardi privacy-request/feedback form at https://www.yardi.com/about-us/privacy-statement-feedback/ (PropertyShark is a Yardi-owned brand and privacy requests route through Yardi).\n2. State that you are a California resident (or otherwise covered) exercising your right to opt out of the sale of your personal information as it appears on PropertyShark, and identify the property/listing showing your name.\n3. Alternatively, email support@propertyshark.com directly with the same request, including your full name and the property address in question.\n4. Or call 1-800-866-1124, or mail a written request to: Attn: Privacy Manager, Yardi Systems, 430 S. Fairview, Santa Barbara, CA 93117, USA.\n5. Expect a response within about 45 days per CCPA timelines.\n6. Note that most of the personal information PropertyShark/Yardi holds is drawn from public government property records or maintained on behalf of Yardi's business clients -- removal from PropertyShark's own listing does not remove the underlying record from the county/municipal source it was drawn from.",
    "link_status": "bot-blocked"
+  },
+  {
+   "id": "prospectbase-com",
+   "name": "ProspectBase (ProspectBase UK Limited)",
+   "domain": "prospectbase.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "form",
+   "opt_out_url": "https://www.prospectbase.com/opt-out",
+   "opt_out_email": "privacy@prospectbase.com",
+   "phone": null,
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-28 by the daily maintainer from the California data broker registry row for ProspectBase UK Limited (rights URLs https://www.prospectbase.com and https://www.prospectbase.com/ccpa, email privacy@prospectbase.com). ProspectBase sells B2B lead generation (content syndication, display/audio/CTV/social advertising, email marketing) to business contacts. Both of its forms say it holds only business email addresses, not personal ones, so priority standard. Rendered https://www.prospectbase.com/ccpa headless (HTTP 200): a 'Do not sell or share my personal information' form for California residents with required First name, Surname and Business Email, an optional phone number, a required checkbox confirming you are a California resident, and a Google reCAPTCHA -> captcha true, guided. It says submitting opts you out and has your details removed from its databases. It links residents of other states to https://www.prospectbase.com/opt-out, which was also rendered headless (HTTP 200): the same fields plus optional Company, a required Country (and a State list), a required 'information is true' checkbox and the same reCAPTCHA; it says the request removes you from the database. The general form works for everyone, so it is opt_out_url. Neither page mentions a confirmation email, so verification is left null. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to https://www.prospectbase.com/opt-out (California residents can use https://www.prospectbase.com/ccpa instead; it asks the same things).\n2. Enter your first name, surname and business email address. ProspectBase says it holds only business emails, so a personal address won't match. Phone and company are optional.\n3. Choose your country (and state, if in the US).\n4. Tick the box confirming the information is true, complete the reCAPTCHA and submit.\n5. If you have worked at more than one company, submit a request for each business email.\n6. For questions or if the form fails, email privacy@prospectbase.com with your name, business email and a request to opt out and be removed from their database.",
+   "link_status": "unknown"
   },
   {
    "id": "publicrecordschecks-com",
