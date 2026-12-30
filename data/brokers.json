@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:d3ff170b0271de3e2425fb26a921afdde01141fca08a2cfbb091f90e20441a5a",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
+  "authored_count": 598,
   "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "total_known": 695,
+  "unverified_count": 562,
   "tiers": {
    "guided": 346,
-   "assisted": 160,
-   "auto": 90
+   "assisted": 161,
+   "auto": 91
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 239
   }
  },
  "brokers": [
@@ -4662,6 +4662,37 @@
    "notes": "Legacy CSV only had a 'privacyduck.com' source_url with no other fields -- independently researched via WebSearch/WebFetch on third-party opt-out guides (DeleteMe/JoinDeleteMe writeup) since allpeople.com itself wasn't directly fetchable in this session. Site aggregates professional/business contact profiles (name, position, email, phone, employer, address) searchable by name -- functions as a people-search/contact-lookup broker even though guides describe it as oriented toward B2B contacts, so people_search is true given it exposes individual contact details. Process per guide: search your name, open your profile, click Remove, fill a reason dropdown, and pass an 'I'm not a robot' checkbox CAPTCHA. CAPTCHA-gated -> guided tier. Not independently confirmed against the live site; last_verified left null and priority kept high rather than crucial since matches skew toward business/professional contact info rather than home-address people-search.",
    "instructions_md": "1. Go to [allpeople.com](https://allpeople.com) and search for your name (you can add city/state to narrow results).\n2. Open the profile matching you and click \"Details,\" then find and click the \"Remove\" (or similar) button on your profile page.\n3. Select a reason for removal from the dropdown, add any needed details, and complete the \"I'm not a robot\" CAPTCHA checkbox.\n4. Submit the removal request. Per third-party guides this typically clears within about 24 hours.\n5. If you have more than one matching profile, repeat the search-and-remove steps for each one -- AllPeople does not appear to offer a single request that covers every listing.",
    "link_status": "bot-blocked"
+  },
+  {
+   "id": "alphonso-tv",
+   "name": "Alphonso",
+   "domain": "alphonso.tv",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "assisted",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://choice.alphonso.tv/donotsell",
+   "opt_out_email": null,
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "other",
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-29 by the daily maintainer from California's data broker registry (Alphonso Inc., alphonso.tv, rights URL https://alphonso.tv/privacy/consumer). Alphonso collects smart-TV viewing data (which shows and ads a household watches) and uses and sells it for advertising. Fetched https://alphonso.tv/privacy/consumer/ (HTTP 200): it links 'Do Not Sell My Personal Information' to https://choice.alphonso.tv/donotsell and 'Other Requests' to https://choice.alphonso.tv/otherccparequests (redirects to /otherconsumerrequests). Rendered both in a headless browser. The Do Not Sell page says Alphonso keys its data to the household's IP address, not to names or emails, so it verifies a request by capturing the IP address the form is submitted from and matching it against its records (verification: other). It asks you to submit while connected to the same Wi-Fi or router as the smart TV, and asks for one email address only so it can reply; that is the only visible field. No CAPTCHA was seen on either page. The Other Requests page has the same IP-based check plus a free-text box (for access or deletion). https://alphonso.tv/privacy/user-opt-out/ says collection on the TV itself is switched off in the TV's settings menu, and points browser and mobile ad opt-outs to the DAA/NAI tools. info@alphonso.tv is listed for general questions only, so opt_out_email is null. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Connect your computer or phone to the same home Wi-Fi network (or router) your smart TV uses. Alphonso matches your request to its data by the IP address the form is sent from, so a request from mobile data, a VPN or another network will not match.\n2. Go to https://choice.alphonso.tv/donotsell.\n3. Enter one email address so Alphonso can confirm the opt-out, then click Submit. No name or address is asked for.\n4. For access or deletion instead, use https://choice.alphonso.tv/otherconsumerrequests from the same network, describe your request in the text box, and give one email address.\n5. To stop the TV from collecting viewing data in the first place, open your TV's settings menu and turn off viewing-information or content-recognition sharing (menu names vary by brand).\n6. Repeat from each home network that has a TV, if you have more than one.",
+   "link_status": "unknown"
   },
   {
    "id": "altairdata-com",
@@ -13984,6 +14015,37 @@
    "source": "dbw+tcp-research",
    "notes": "Findmypast is a well-established UK/US genealogy and family-history records company (historical census, birth/marriage/death, military and immigration records), which publishes records that can include personal information about living relatives found in more recent record sets -- genealogy sites of this kind are commonly included in data-broker/opt-out registries alongside Ancestry.com. However, I was not able to independently confirm the live opt-out mechanism: WebFetch of both the .co.uk and .com privacy-policy URLs returned HTTP 403 (bot-blocked), and a direct curl fetch only retrieved the client-side-rendered app shell (a 'titan' SPA) with no privacy-policy text, CCPA section, or contact email present in the initial HTML. The legacy CSV supplied support@findmypast.com as a contact email, but I could not verify this is the correct address for a privacy/opt-out request specifically (vs. general customer support) and am not using an unconfirmed email for an auto-tier entry. Classified as method:form/tier:guided conservatively pending human verification of the actual request path; opt_out_url is a verify-placeholder and last_verified is null accordingly. people_search left false -- this is a genealogy records archive, not a general identity/address lookup service, though it does publish personal information about named individuals.",
    "instructions_md": "1. Findmypast is a genealogy/family-history records service; it publishes historical records (census, vital records, military records) that can include information about relatives, some of whom may still be living.\n2. This entry could not be independently verified: attempts to fetch findmypast's live privacy policy pages returned bot-blocked (403) or client-rendered content with no visible text.\n3. To pursue a removal or opt-out request, look for a \"Privacy Policy\" or \"Your Privacy Choices\" link in the footer of findmypast.co.uk or findmypast.com, which should describe how to contact their privacy/support team.\n4. If you find a specific record about yourself (rather than a historical relative) that you want removed, most genealogy sites handle this as a \"living person\" record-suppression request rather than a full account opt-out -- look for a \"report this record\" or similar link on the record page itself.\n5. Given the uncertainty here, consider contacting Findmypast's general customer support channel and asking them to route your request to their privacy/data-protection team; confirm any email address independently before sending personal information.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "findymail-com",
+   "name": "Findymail",
+   "domain": "findymail.com",
+   "category": "b2b_contact_data",
+   "people_search": false,
+   "tier": "auto",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.findymail.com/ccpa/",
+   "opt_out_email": "privacy@findymail.com",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Authored 2026-12-29 by the daily maintainer from California's data broker registry (Peanuts SaaS Studio SAS, d/b/a Findymail; rights URL https://www.findymail.com/ccpa/). Findymail is a B2B contact search engine (work emails and phone numbers for sales prospecting). A plain fetch of the CCPA page got a Cloudflare challenge (HTTP 403); a headless browser loaded it (HTTP 200, 'California Privacy Rights', last updated 12 Aug. 2026). It lists three equal routes for every right: the request form at https://app.findymail.com/optout (no account or payment), email to privacy@findymail.com naming the right and the email address or phone number to look up, and post to Peanuts SaaS Studio (Findymail), 3 ruelle des Carmelites, 59160 Capinghem, France. It says deletion removes the record from the search index and adds the identifier to a suppression list so it is not re-collected, and that California's DROP platform also reaches it. The app.findymail.com/optout form itself could not be loaded from here: it stopped at a Cloudflare Turnstile 'Performing security verification' page, so its fields and any CAPTCHA are unconfirmed. The entry therefore uses the email route (tier auto). B2B-only data, so priority is standard. Nothing was submitted; last_verified is null.",
+   "instructions_md": "1. Email privacy@findymail.com. Say you are a California resident (if you are) and want your personal information deleted and suppressed, and that they should not sell or share it.\n2. List each email address and phone number you want looked up and removed. Findymail indexes work contact details, so include your work email.\n3. Reply to any follow-up asking you to confirm the request.\n4. Alternatively, use the request form at https://app.findymail.com/optout (no account needed), which the CCPA page calls the fastest route. California residents can also send one deletion request to every registered broker through DROP at https://privacy.ca.gov.",
    "link_status": "unknown"
   },
   {
