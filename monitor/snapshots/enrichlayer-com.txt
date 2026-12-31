@@ -1,9 +1,9 @@
 Privacy Policy - Enrich Layer | Enrich Layer
 Privacy Policy
-Updated 12/14/2026
+Updated 12/31/2026
 Privacy Policy for enrichlayer.com
 Effective Date: June 9, 2025
-Last Updated: December 21, 2026
+Last Updated: December 31, 2026
 1. Introduction
 This Privacy Policy ("Policy") explains how enrichlayer.com ("enrichlayer.com," "we," "us," or "our") collects, uses, shares, and protects information obtained from and about individuals and companies ("you," "your") when you visit our website (the "Site"), use our data enrichment services, application programming interfaces (APIs), or other offerings (collectively, the "Services"), or otherwise interact with us.
 Enrichlayer.com is committed to protecting the privacy of individuals and the confidentiality of company information. We strive to handle all data responsibly, ethically, and transparently, in accordance with applicable privacy laws and best practices. This Policy outlines our practices and your rights concerning your information.
@@ -59,6 +59,15 @@ Our Commitment to Source Compliance: Enrichlayer.com is committed to ethical dat
 We may also generate new information by analyzing and processing the data we collect. This includes:
 Inferences and Derived Data: We may create profiles, scores, or other attributes by making inferences from existing data points (e.g., inferring a company's likely industry based on its activities, or an individual's professional skills based on their job history).
 Aggregated and Anonymized Data: We may aggregate and anonymize data for statistical analysis, research, and service improvement. This data does not identify individual persons or specific companies.
+4.5. Signing In with Google
+You can use your Google account to sign in to Enrichlayer.com or to create an account. If you do:
+What we use: Your name, your email address, whether Google has verified that address, whether it belongs to a company's Google account, and the permanent ID that Google gives your account. We ask Google only for your basic profile and email address (openid, email, profile). Google may also send your picture and language. We do not keep those, and we do not store any Google access or refresh tokens (or any other key that would let us read your Google account later).
+Why: To sign you in, to create your account, to connect Google to it, and to email you when that connection changes. If you create an account this way, your name and email address become your account details, as if you had typed them in, and we use them to manage your account, provide support, keep our own customer records, and send you emails about our products, which you can opt out of. We do not use your Google account information for third-party marketing or to build the data we provide to clients. We use your Google ID only to sign you in and to keep the connection.
+How we share it: We share this information with service providers that help us run sign-in, your account, customer support, and our emails to you, and for the legal, safety, consent, or business-transfer reasons described in Section 6. We do not sell your Google account information (except as part of a business transfer described in Section 6), and we do not provide it to clients as part of our data enrichment services.
+What we keep for the connection: Your Google ID and the email address your Google account had when you connected it.
+If you do not finish signing up or connecting: We keep your email address in a record of an unfinished sign-up, and we may keep an encrypted copy of your name, email address, and Google ID from an unfinished sign-up, sign-in, or connection attempt. We do not use the encrypted copy after the attempt ends, and we do not use these records for marketing or data enrichment. You can ask us to delete both, subject to Section 9 (see Section 10).
+How to disconnect: While your account is open, you can disconnect Google in your profile at any time. We then delete the Google ID and email address we kept for the connection, subject to Section 9. Your account stays open and keeps its own name and email address, and you can sign in with a link sent to that email address (plus your two-step code, if enabled). You can also remove our access in your Google Account at myaccount.google.com/permissions. That does not delete the details we keep; to do that, disconnect Google in your profile.
+When it is deleted: We keep the connection until you disconnect it or until after your account data is erased following a request under Section 10, subject to Section 9. If you close or delete your account in your profile, we keep the connection with your account record, because we can reopen the account if you ask. Closing it does not erase your data. To have your data erased, see Section 10.
 5. How We Use Your Information
 Enrichlayer.com uses the information we collect for various purposes, grounded in lawful bases such as the necessity to perform our Services, our legitimate business interests, compliance with legal obligations, or your consent where required.
 To Provide, Maintain, and Improve Our Services:
@@ -114,6 +123,8 @@ Mailgun
 Delivering transactional emails
 Resend
 Delivering email newsletters
+Loops
+Delivering account, authentication, and product emails
 Google LLC (Google Analytics)
 Measuring website usage
 Snitcher
@@ -166,6 +177,7 @@ Resolution of disputes and enforcement of agreements: We may retain information 
 The nature and sensitivity of the information: More sensitive information may be subject to shorter retention periods or more stringent anonymization/deletion protocols.
 Legitimate business needs: We may retain data for legitimate business needs, such as for archival, audit, and analytical purposes, provided these needs are balanced against the privacy interests of individuals.
 When information is no longer needed for these purposes, we will take reasonable steps to securely delete or anonymize it in accordance with applicable laws and our internal data disposal policies.
+Copies of deleted data may remain in routine backups until those backups expire. We use backups only to restore our systems.
 10. Your Privacy Rights and Choices
 Enrichlayer.com is committed to providing you with control over your Personal Data. Depending on your jurisdiction and our relationship with you, you may have certain rights regarding the Personal Data we hold about you. We aim to provide a high standard of privacy protection consistent with principles found in major data privacy laws.
 Rights Available to You May Include:
