@@ -1,22 +1,22 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "dataset_version": "0.1.19",
-  "content_hash": "sha256:a6efd216e17548e4bda233521e232d4b40a385c74e16259a8838e32bb948be13",
+  "dataset_version": "0.1.20",
+  "content_hash": "sha256:5322b1787523ccb1e0ac2877325da2d0a37799cfbcc9c5909e3815bf555ed9c3",
   "attribution": "Broker facts drawn from Data Brokers Watch, Privacy Rights Clearinghouse, and Yael Grauer's Big Ass Data Broker Opt-Out List (BADBOOL). Verification research, tiering, and instructions are original work by Transparency Cascade Press. See LICENSE-DATA for the full attribution and licensing notes.",
-  "authored_count": 596,
-  "backlog_count": 97,
-  "total_known": 693,
-  "unverified_count": 560,
+  "authored_count": 598,
+  "backlog_count": 98,
+  "total_known": 696,
+  "unverified_count": 562,
   "tiers": {
-   "guided": 346,
+   "guided": 348,
    "assisted": 160,
    "auto": 90
   },
   "priorities": {
    "crucial": 139,
-   "high": 219,
-   "standard": 238
+   "high": 220,
+   "standard": 239
   }
  },
  "brokers": [
@@ -4341,8 +4341,8 @@
    ],
    "last_verified": null,
    "source": "ca-registry+tcp-research",
-   "notes": "Registered California data broker (CA registry row abovedata.io, rights_url /opt-out/ and /privacy-policy/). Above Data markets a 'signal layer' / signal network of data for ad targeting. Loaded https://www.abovedata.io/opt-out/ in a headless browser on 2026-11-18. It redirected to /opt-out, a 'Data Subject & Opt Out Request Form' with required first name, last name and email; optional company and country; and checkboxes for Opt Out of Targeted Advertising, Access, Deletion and Correction. The page says Above Data will verify identity from what you provide and respond within 30 days. The form loads Google reCAPTCHA Enterprise ('Protected by reCAPTCHA' badge, invisible mode). No challenge was shown on load, but one can appear on submit, so captcha is set to true and tier guided per the 'when in doubt, guided' rule. The page also gives privacy@abovedata.io. Nothing was submitted. last_verified left null.",
-   "instructions_md": "1. Go to the [Above Data opt-out request form](https://www.abovedata.io/opt-out).\n2. Enter your first name, last name and email address. Company and country are optional.\n3. Tick **Opt out of targeted advertising**, and also **Request deletion of information about me** if you want your data removed.\n4. Submit the form. It is protected by reCAPTCHA, so you may be asked to solve a challenge.\n5. Above Data says it will verify your identity from the information you gave and respond within 30 days. If you can't get through the form, email privacy@abovedata.io with the same request.",
+   "notes": "Registered California data broker (CA registry row abovedata.io, rights_url /opt-out/ and /privacy-policy/). Above Data markets a 'signal layer' / signal network of data for ad targeting. Loaded https://www.abovedata.io/opt-out/ in a headless browser on 2026-11-18. It redirected to /opt-out, a 'Data Subject & Opt Out Request Form' with required first name, last name and email; optional company and country; and checkboxes for Opt Out of Targeted Advertising, Access, Deletion and Correction. The page says Above Data will verify identity from what you provide and respond within 30 days. The form loads Google reCAPTCHA Enterprise ('Protected by reCAPTCHA' badge, invisible mode). No challenge was shown on load, but one can appear on submit, so captcha is set to true and tier guided per the 'when in doubt, guided' rule. The page also gives privacy@abovedata.io. Nothing was submitted. last_verified left null. Re-checked 2026-12-31 after the page monitor flagged a change (#508): the page is now titled 'Do Not Sell or Share My Personal Information', the opt-out checkbox is renamed 'Do not sell or share my personal information' (noted as including targeted-advertising opt-out), and the page now says Above Data does not verify identity for opt-outs (it may for other requests) and will respond within the time the law requires instead of 30 days. The fields (first name, last name, email, optional company, country) and the reCAPTCHA badge are unchanged. The page also adds a Texas data broker notice and names privacy@abovedata.io for appeals and authorized-agent requests. Fetched the live page with WebFetch; nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Go to the [Above Data opt-out request form](https://www.abovedata.io/opt-out).\n2. Enter your first name, last name, email address and country. Company is optional.\n3. Tick **Do not sell or share my personal information** (this also covers targeted advertising), and also **Request deletion of information about me** if you want your data removed.\n4. Submit the form. It is protected by reCAPTCHA, so you may be asked to solve a challenge.\n5. Above Data says it does not verify your identity for an opt-out (it may for deletion or access requests) and will respond within the time the law requires. If you can't get through the form, email privacy@abovedata.io with the same request.",
    "link_status": "unknown"
   },
   {
@@ -6775,6 +6775,38 @@
    "source": "dbw+tcp-research",
    "notes": "Confirmed via California AG data broker registration (oag.ca.gov/data-broker/registration/186562): registered name 'DSA Direct, LLC', opt-out contact Lsantaite@dsagraphics.com, physical address 431 East Main Street #3, Denville, NJ 07834 -- matches legacy CSV exactly. DSA Direct's own site states it is a reseller of data for marketing communications and does not own or house databases itself; on request it flags records 'DO NOT RENT' with its data source(s) so future orders exclude that record. No dedicated opt-out web form found on dsadirectllc.com; contact/phone number (973) 954-2649 found on the live site.",
    "instructions_md": "1. Email Lsantaite@dsagraphics.com and request removal from any mailing list supplied by DSA Direct, LLC, citing your name and mailing address.\n2. Alternatively call (973) 954-2649, or write to DSA Direct, LLC, 431 East Main Street #3, Denville, NJ 07834.\n3. DSA Direct states it will flag your record as \"DO NOT RENT\" with its underlying data source so future orders it processes exclude you -- since DSA Direct is a reseller rather than a data owner, you may also need to opt out separately with the original list source if you know it.\n4. There is no self-service web form; email or phone is the only channel found.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "dspolitical-com",
+   "name": "DSPolitical, LLC",
+   "domain": "dspolitical.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "high",
+   "method": "form",
+   "opt_out_url": "https://privacyportal.onetrust.com/webform/2de5f42a-3bbb-4bcf-867b-251b00739ee1/bb167314-4629-4065-9492-420b573884bd",
+   "opt_out_email": null,
+   "phone": "888-860-2476",
+   "captcha": true,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": "none",
+   "required_fields": [
+    "full_name",
+    "email"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "cpra"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (CA registry row dspolitical.com, rights_url /privacy-policy/). DSPolitical runs a programmatic ad platform for political and advocacy campaigns: it collects cookie IDs, mobile ad IDs and IP addresses through real-time bidding, discloses them to advertisers (which its policy says may be a sale or share), and buys third-party audience segments. Fetched https://www.dspolitical.com/privacy-policy/ with WebFetch on 2026-12-31. The policy offers three channels for opting out of sale, sharing or targeted advertising: a OneTrust web form (the opt_out_url), an email address the page obfuscates (so it isn't recorded here), and phone 888-860-2476. For an opt-out it asks only for first name, last name and the email or phone number tied to your interactions, says it will not require extra proof of identity, and says it will act within 15 business days; with no matching record the request is denied. Deletion and access requests are verified by an emailed link or a texted PIN and a match on two data points, with a 45-day response target. Loaded the OneTrust form in a headless browser the same day: it redirected to a sibling form id (\u2026/a8b3a307-cdeb-46d5-bb3c-7733424b01ff) titled 'Privacy Web Form', with required choices 'Myself / My Household' and 'Access / Delete / Do Not Sell My Information', fields for first and last name, date of birth, address, city, state, ZIP, country, email and phone, a free-text question about which ad you saw, an acknowledgement, and a Google reCAPTCHA, so captcha is true and tier guided. The page markup flags many fields as required, which conflicts with the policy's 'name plus email or phone' for opt-outs; a human should check which fields the form actually enforces. The policy also mentions a browser-cookie opt-out at https://www.dspolitical.com/opt-out/, which timed out in the headless browser. Political ads are a high-impact use, so priority high. Nothing was submitted. last_verified left null.",
+   "instructions_md": "1. Open the [DSPolitical privacy web form](https://privacyportal.onetrust.com/webform/2de5f42a-3bbb-4bcf-867b-251b00739ee1/bb167314-4629-4065-9492-420b573884bd).\n2. Choose **Myself**, then **Do Not Sell My Information** (choose **Delete My Information** in a separate request if you also want deletion).\n3. Enter your first name, last name and email address. DSPolitical's policy says an opt-out needs only your name plus the email or phone number it may hold, so share only what the form insists on.\n4. If you remember a political ad you think came through DSPolitical, mention it in the free-text box; the company says it often doesn't keep client data after a campaign ends.\n5. Tick the acknowledgement, complete the reCAPTCHA if shown, and submit. DSPolitical says it doesn't ask for further proof of identity for opt-outs and will act within 15 business days.\n6. If the form doesn't work, call 888-860-2476 and ask to opt out of the sale and sharing of your personal information.",
    "link_status": "unknown"
   },
   {
@@ -12502,6 +12534,37 @@
    "source": "dbw+tcp-research",
    "notes": "This domain was not in the assigned batch's structured fields, so I researched from scratch. WebFetch confirmed dentistscalifornia.org is a searchable directory of ~102,000 California-licensed dentists, compiled from 'official government records, in some cases supplemented by other data sources' and offering reviews/license-status lookups -- a public-records people-search-style site scoped to one licensed profession, operated as part of a larger network (its removal/contact email domain is licensedata.org, not dentistscalifornia.org, indicating a shared platform behind multiple state/profession directory sites e.g. presumably 'California Brokers,' 'Contractors,' 'Notaries' etc. mentioned in its footer). Its About page (fetched) explicitly describes a removal process: email the record's ID (shown on the listing page) to a removal address, though the site actively discourages delisting ('doing so will prevent others from verifying your license'). The removal/contact addresses are Cloudflare email-obfuscated in the page HTML; I decoded the obfuscation cipher directly from the fetched HTML's data-cfemail attributes to recover the literal addresses: removals@licensedata.org and contact@licensedata.org. people_search:true because this resells identity/professional-license lookups on named individuals; priority standard rather than crucial since it's a narrow professional-license registry (not general address/phone reselling) with comparatively lower personal-safety stakes, consistent with the professional_license_registry category guidance.",
    "instructions_md": "1. Find your listing on dentistscalifornia.org and open your record's details page.\n2. Note the record ID shown in the bottom-right corner of the license-details block on your listing.\n3. Email removals@licensedata.org, including that record ID and a request to have your listing removed.\n4. Be aware the site explicitly discourages delisting, arguing it prevents others from verifying your license status -- decide whether that tradeoff matters to you before requesting removal.\n5. If you don't get a response, follow up using the general contact address, contact@licensedata.org, referencing your original removal request.",
+   "link_status": "unknown"
+  },
+  {
+   "id": "captifytechnologies-com",
+   "name": "Captify Technologies",
+   "domain": "captifytechnologies.com",
+   "category": "advertising_adtech",
+   "people_search": false,
+   "tier": "guided",
+   "priority": "standard",
+   "method": "email",
+   "opt_out_url": "https://www.captifytechnologies.com/data-subject-rights-request/",
+   "opt_out_email": "data.requests@captify.co.uk",
+   "phone": null,
+   "captcha": false,
+   "id_required": false,
+   "phone_required": false,
+   "charges_fee": false,
+   "verification": null,
+   "required_fields": [
+    "other"
+   ],
+   "readd_days": null,
+   "legal_basis": [
+    "ccpa",
+    "gdpr"
+   ],
+   "last_verified": null,
+   "source": "ca-registry+tcp-research",
+   "notes": "Registered California data broker (CA registry row captifytechnologies.com, rights_url /data-subject-rights-request/). Captify is a search-intent advertising company that targets ads using cookie IDs. Fetched the rights page with WebFetch on 2026-12-31. There is no web form: requests (copy, delete, copy-and-delete, opt out of sale/sharing/targeted ads where state law gives that right, limit sensitive data) go by email to data.requests@captify.co.uk, stating the request type and your Captify cookie ID. The page says Captify holds limited data about individuals and handles deletion mostly by de-identifying it; opt-outs apply only to the browser and device the cookie ID came from, and clearing cookies undoes them. To find the cookie ID it points to cookies on the .cpx.to domain named dsp_app_nexus, dsp_dbm, dsp_TTD, dsp_rubicon, dsp_pubmatic, dsp_pub_common or dsp_OPENX. No CAPTCHA, verification process or response time is given. The site's 'Do Not Sell or Share' footer link goes back to this page. Tier guided because the user has to dig a cookie value out of their browser before emailing, which a tool can't do for them. Ad-tech only, no people-search product, so priority standard. Nothing was sent. last_verified left null.",
+   "instructions_md": "1. In the browser you normally use, open its cookie viewer (for example Chrome's Settings > Privacy and security > Third-party cookies > See all site data) and look for the **cpx.to** domain.\n2. Copy the value of one of its cookies named `dsp_app_nexus`, `dsp_dbm`, `dsp_TTD`, `dsp_rubicon`, `dsp_pubmatic`, `dsp_pub_common` or `dsp_OPENX`. That is your Captify cookie ID. If there is no cpx.to cookie, Captify likely holds nothing tied to this browser.\n3. Email data.requests@captify.co.uk. Say which request you are making (opt out of sale/sharing and targeted advertising, DELETE, or COPY) and paste the cookie ID.\n4. Repeat for each browser or device you use. Captify says an opt-out covers only the browser it came from, and clearing your cookies undoes it.",
    "link_status": "unknown"
   },
   {
