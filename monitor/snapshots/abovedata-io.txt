@@ -1,5 +1,7 @@
 Do Not Sell or Share My Personal Information — Above Data
-Use this form to exercise your privacy rights with respect to information processed by Above Data. We will respond within the time the law requires. We do not verify your identity for opt-outs, but may need to for other requests. You can also email privacy@abovedata.io, including to appeal a decision or make a request for someone else.
+Some of the ways Above Data licenses its data products count as selling or sharing personal information under privacy laws. You can use this page to opt out, to make another privacy request, or to appeal a decision. You do not need an account. Our Data Product Privacy Policy covers the information in our data products. Our Website & Services Privacy Policy covers website visitors, business contacts and customer accounts.
+You can use the form below or email privacy@abovedata.io. Read about your rights and how requests work.
+Make a request
 Leave this field empty
 First Name
 Last Name
@@ -16,6 +18,33 @@ Submit Request
 Protected by reCAPTCHA. Google Privacy & Terms apply. Information you submit will be handled in accordance with our Privacy Policy.
 Thank you. We received your request.
 We will respond within the time the law requires and contact you if we need more information. To check on your request, email privacy@abovedata.io.
+Your rights
+If the form does not list your request, email privacy@abovedata.io. Depending on where you live, and subject to exceptions in the law, you may have the right to:
+Opt out of the sale or sharing of your personal information, and of its use for targeted advertising.
+Confirm whether we process your personal information and access it, including inferences about you, or get a portable copy.
+Delete personal information you provided or that we obtained about you.
+Correct inaccurate personal information.
+Get a list of the third parties to which we sold personal information.
+Limit the use or disclosure of sensitive personal information.
+Opt out of profiling used in automated decisions with legal or similarly significant effects. Where such a decision has been made about you, you may also be able to question the result, learn the reason for it, review the information used and, for housing decisions, correct that information and have the decision reevaluated.
+Appeal if we decline your request.
+Not be discriminated against for using these rights.
+What an opt-out covers
+You can opt out of the sale and sharing of personal information in our databases, and its use for targeted advertising. This applies to our commercial databases, licensing and targeted advertising.
+We look for records that match the email address you give us. If you want us to look for a mobile advertising ID, email it to privacy@abovedata.io. An opt-out does not apply to:
+Information we cannot match to the identifiers you give us.
+De-identified or aggregated information, or other information the law excludes.
+Information held by other companies, or their collection of it. We receive information from other companies, so you may also want to contact them directly.
+We honor Global Privacy Control signals on this website. A signal applies to the browser that sends it and does not tell us who you are, so please also use the form to opt out of the sale of information in our data products.
+Deletion
+You can ask us to delete personal information about you, including information we got from others. The law lets us keep some information, such as what we need to honor your request, meet legal obligations or protect security.
+California residents can also use the state’s Delete Request and Opt-Out Platform (DROP) to send one deletion request to all registered data brokers.
+Timing and verification
+We respond within the time required by the law that applies to your request. We do not require you to verify your identity to opt out of sale or sharing, but may ask for information we need to find your records. We may need to verify your identity for access, deletion and correction requests.
+Authorized agents
+You can have an authorized agent opt out or make another request for you where the law allows it. The agent should email privacy@abovedata.io with your name and email address and what you are asking for. We may ask for proof that you authorized them.
+Appeals
+If we decline your request, you can appeal by emailing privacy@abovedata.io. We will answer in writing within the time the law requires and explain our decision. If we deny your appeal, we will tell you how to contact your state attorney general to submit a complaint.
 Texas data broker notice
 The entity maintaining this website is a data broker under Texas law. To conduct business in Texas, a data broker must register with the Texas Secretary of State (Texas SOS). Information about data broker registrants is available on the Texas SOS website.
-Texas residents can exercise their privacy rights by using the form on this page or emailing privacy@abovedata.io.
+Texas residents can exercise their privacy rights by using the request form on this page.

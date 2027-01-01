@@ -1,14 +1,17 @@
 Privacy Center: Manage Data | Juicebox
-features
-agents
-pricing
+JuiceCon is coming to San Francisco on March 23. Get your ticket →
+Product
+customers
 resources
 Company
+pricing
 Sign In
 book a demo
 try for free
+JuiceCon is coming to San Francisco on March 23. Get your ticket →
 book a demo
 try for free
+JuiceCon is coming to San Francisco on March 23 →
 try for free
 Privacy Center
 Privacy Center
@@ -63,30 +66,32 @@ ATTN: I364
 Belfast
 Antrim
 BT1 - 5EF
-The future of recruiting
-starts with Juicebox
+The future of recruiting starts with Juicebox
 Try Juicebox for free and explore AI-powered search today.
 try for free
 book a demo
+4.8 Rating
 Product
-candidate search
+search
 outreach
-juicebox agent
+crm
+juicebox agents
 chrome extension
 Resources
-docs
-pricing
-referral
-help center
-search library
-More Info
-Partners
-customers
-Hire for Good
-Company
 blog
+reports
+events & webinars
+community
+help center
+docs
+search library
+customers
+pricing
+Company
 careers
-press
+newsroom
+Partners
+Hire for Good
 linkedin
 x / twitter
 Security
@@ -95,10 +100,10 @@ trust center
 ai audit center
 privacy choices
 responsible disclosure
-Try Juicebox Now
+Try Juicebox
 free trial
 Sign in
-watch demo
+book a demo
 Privacy policy
 Terms of Service
 Cookie Policy
@@ -107,30 +112,34 @@ GDPR & CCPA
 Do Not Sell or Share
 My Personal Information
 Status
-The future of recruiting
-starts with Juicebox
+SOC 2 Type II
+GDPR
+The future of recruiting starts with Juicebox
 Try Juicebox for free and explore AI-powered search today.
 try for free
 book a demo
+4.8 Rating
 Product
-candidate search
+search
 outreach
-juicebox agent
+crm
+juicebox agents
 chrome extension
 Resources
-docs
-pricing
-referral
-help center
-search library
-More Info
-Partners
-customers
-Hire for Good
-Company
 blog
+reports
+events & webinars
+community
+help center
+docs
+search library
+customers
+pricing
+Company
 careers
-press
+newsroom
+Partners
+Hire for Good
 linkedin
 x / twitter
 Security
@@ -139,10 +148,10 @@ trust center
 ai audit center
 privacy choices
 responsible disclosure
-Try Juicebox Now
+Try Juicebox
 free trial
 Sign in
-watch demo
+book a demo
 Privacy policy
 Terms of Service
 Cookie Policy
@@ -151,30 +160,34 @@ GDPR & CCPA
 Do Not Sell or Share
 My Personal Information
 Status
-The future of recruiting
-starts with Juicebox
+SOC 2 Type II
+GDPR
+The future of recruiting starts with Juicebox
 Try Juicebox for free and explore AI-powered search today.
 try for free
 book a demo
+4.8 Rating
 Product
-candidate search
+search
 outreach
-juicebox agent
+crm
+juicebox agents
 chrome extension
 Resources
-docs
-pricing
-referral
-help center
-search library
-More Info
-Partners
-customers
-Hire for Good
-Company
 blog
+reports
+events & webinars
+community
+help center
+docs
+search library
+customers
+pricing
+Company
 careers
-press
+newsroom
+Partners
+Hire for Good
 linkedin
 x / twitter
 Security
@@ -183,10 +196,10 @@ trust center
 ai audit center
 privacy choices
 responsible disclosure
-Try Juicebox Now
+Try Juicebox
 free trial
 Sign in
-watch demo
+book a demo
 Privacy policy
 Terms of Service
 Cookie Policy
@@ -195,3 +208,5 @@ GDPR & CCPA
 Do Not Sell or Share
 My Personal Information
 Status
+SOC 2 Type II
+GDPR
